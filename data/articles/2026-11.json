@@ -1,6 +1,165 @@
 [
  {
   "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "agents": 0.41,
+   "ai-ml": 0.312,
+   "enterprise": 0.381,
+   "genai-llm": 0.889,
+   "open-source": 0.343,
+   "research": 0.377,
+   "robotics": 0.382,
+   "security": 0.45,
+   "tools-launches": 0.381
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798"
+  },
+  "fetched": "2026-11-28T23:44:35Z",
+  "focus": "off",
+  "id": "7441c59b5063",
+  "kind": "news",
+  "published": "2026-11-28T20:45:00Z",
+  "score": 24.0,
+  "source_id": "techcrunch",
+  "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+  "tags": [],
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+ },
+ {
+  "categories": [
+   "tools-launches"
+  ],
+  "category_scores": {
+   "computer-vision": 0.45,
+   "tools-launches": 0.832
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Terrence O’Brien"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-11-28T23:44:35Z",
+  "focus": "tech",
+  "id": "7a8cc6af6d53",
+  "kind": "news",
+  "published": "2026-11-28T18:54:58Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [. ]",
+  "tags": [
+   "Preview"
+  ],
+  "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+ },
+ {
+  "categories": [
+   "security",
+   "research",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.654,
+   "ai-ml": 0.352,
+   "genai-llm": 0.377,
+   "open-source": 0.269,
+   "research": 0.679,
+   "security": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
+  },
+  "fetched": "2026-11-28T23:44:35Z",
+  "focus": "tech",
+  "id": "53ed084752fd",
+  "kind": "news",
+  "published": "2026-11-28T18:46:09Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods.",
+  "tags": [
+   "Research"
+  ],
+  "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+  "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "ai-ml": 0.277,
+   "enterprise": 0.268,
+   "open-source": 0.381,
+   "research": 0.285,
+   "security": 0.45,
+   "tools-launches": 0.433
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+  },
+  "fetched": "2026-11-28T23:44:35Z",
+  "focus": "off",
+  "id": "da0dc6110f11",
+  "kind": "news",
+  "published": "2026-11-28T17:46:47Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+  "tags": [],
+  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+  "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.653,
+   "computer-vision": 0.769,
+   "genai-llm": 1.0,
+   "open-source": 0.296,
+   "tools-launches": 0.607
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp"
+  },
+  "fetched": "2026-11-28T23:44:35Z",
+  "focus": "tech",
+  "id": "71c7aad5f1d4",
+  "kind": "news",
+  "published": "2026-11-28T17:45:40Z",
+  "score": 16.0,
+  "source_id": "simon-willison",
+  "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+  "tags": [
+   "Available now"
+  ],
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -6843,14 +7002,14 @@
     "Yu-Hsuan Tseng",
     "Paul Furgale"
    ],
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-11-26T03:38:35Z",
   "focus": "tech",
   "id": "5ddc80c89f83",
   "kind": "paper",
   "published": "2026-11-25T10:44:04Z",
-  "score": 32.2,
+  "score": 32.8,
   "source_id": "arxiv",
   "summary": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, \\emph{model-driven} context management, in which the model itself decides when and what to compact through a context API.",
   "tags": [
@@ -10523,14 +10682,14 @@
    "github": "https://github.com/NVlabs/LongLive",
    "hf_url": "https://huggingface.co/papers/2611.34907",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34907.png",
-   "upvotes": 25
+   "upvotes": 26
   },
   "fetched": "2026-11-26T17:02:40Z",
   "focus": "tech",
   "id": "fb70fae50c8d",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 52.2,
+  "score": 52.5,
   "source_id": "hf-papers",
   "summary": "Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot before generating it, and regenerate failed shots, which a live stream does not allow.",
   "tags": [
@@ -10606,14 +10765,14 @@
    "github": "https://github.com/aim-uofa/WorldReforge",
    "hf_url": "https://huggingface.co/papers/2611.33925",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.33925.png",
-   "upvotes": 13
+   "upvotes": 14
   },
   "fetched": "2026-11-26T17:02:40Z",
   "focus": "tech",
   "id": "f320574d45af",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 48.8,
+  "score": 49.4,
   "source_id": "hf-papers",
   "summary": "Robot world models are increasingly used to evaluate and plan policies, yet robot training data are dominated by successful demonstrations. Off the happy path, when a grasp is misaligned or mistimed and the object is pushed, tilted, or slips, their predictions break down.",
   "tags": [
@@ -11164,7 +11323,7 @@
    "github": "https://github.com/OS-Copilot/OS-Omni",
    "hf_url": "https://huggingface.co/papers/2611.34232",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34232.png",
-   "upvotes": 113
+   "upvotes": 114
   },
   "fetched": "2026-11-27T12:41:52Z",
   "focus": "tech",
@@ -11568,7 +11727,7 @@
    "github": "https://github.com/2kxx/ProxyGenBench",
    "hf_url": "https://huggingface.co/papers/2611.34457",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34457.png",
-   "upvotes": 36
+   "upvotes": 37
   },
   "fetched": "2026-11-27T12:41:52Z",
   "focus": "tech",
@@ -15936,14 +16095,14 @@
     "Yilong Hu",
     "Yunhao Bai"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-11-25T08:47:04Z",
   "focus": "tech",
   "id": "bbd9d8a8e5b5",
   "kind": "paper",
   "published": "2026-11-24T17:23:36Z",
-  "score": 14.0,
+  "score": 17.5,
   "source_id": "arxiv",
   "summary": "Structured clinical decisions from volumetric computed tomography (CT) require anatomically grounded predictions and calibrated confidence estimates. However, existing 3D medical multimodal models often suffer from uncalibrated autoregressive decoding and shortcut reliance on irrelevant anatomical regions.",
   "tags": [
@@ -32674,14 +32833,14 @@
    "github": "https://github.com/xiaoqian-UQ/CARE-3D",
    "hf_url": "https://huggingface.co/papers/2611.29969",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.29969.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-11-27T01:47:50Z",
   "focus": "tech",
   "id": "46107334bd07",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 30.0,
+  "score": 33.5,
   "source_id": "hf-papers",
   "summary": "Situated 3D reasoning requires embodied agents to interpret objects, scene geometry, and viewpoint dependent spatial relations. Existing methods learn grounded interactions from supervised traces, but largely imitate prescribed evidence acquisition patterns rather than optimizing the support that the returned evidence provides for the correct answer.",
   "tags": [

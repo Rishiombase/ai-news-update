@@ -1,13 +1,13 @@
 {
  "2026-11": {
-  "as_of": "2026-11-28T17:38:51Z",
+  "as_of": "2026-11-28T23:44:35Z",
   "gems": [
    {
     "created": "2026-09-29T11:53:37Z",
-    "day": 0,
+    "day": 7,
     "desc": "Open decision models from 0.8B to 27B: a calibrated probability for every option in one pass, and a short thought only when unsure. Engine for vLLM, llama.cpp and MLX.",
     "est": false,
-    "forks": 171,
+    "forks": 172,
     "full": "StartLuxLabs/StartLux-Decision",
     "home": "https://decision.startlux.com/",
     "id": "startluxlabs/startlux-decision",
@@ -22,7 +22,7 @@
      "date": "2026-10-14T07:15:55Z",
      "tag": "v1.1.0"
     },
-    "stars": 1799,
+    "stars": 1806,
     "topics": [
      "agents",
      "calibration",
@@ -41,10 +41,10 @@
    },
    {
     "created": "2026-10-16T00:41:59Z",
-    "day": 0,
+    "day": -21,
     "desc": "Blazing fast Apple Silicon inference engine optimized for Qwen & Nemotron. OpenAI + Anthropic API compatible. Built by folks from nace.ai",
     "est": false,
-    "forks": 127,
+    "forks": 126,
     "full": "nace-ai/kapitsa",
     "home": "https://kapitsa.vercel.app",
     "id": "nace-ai/kapitsa",
@@ -52,14 +52,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-11-27T16:08:11Z",
+    "pushed": "2026-11-28T12:00:31Z",
     "quickstart": "brew install nace-ai/tap/kapitsa",
-    "reason": "Small but healthy: updated yesterday, release v0.2.40, about 618 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.2.40, about 600 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-11-24T11:29:26Z",
      "tag": "v0.2.40"
     },
-    "stars": 901,
+    "stars": 880,
     "topics": [
      "apple-silicon",
      "clover",
@@ -79,10 +79,10 @@
    },
    {
     "created": "2026-08-01T02:13:37Z",
-    "day": 0,
+    "day": 2,
     "desc": "A memory plugin for AI coding that turns engineering experience, repository knowledge, and your way of working into memory that remains useful in future tasks.",
     "est": false,
-    "forks": 78,
+    "forks": 77,
     "full": "memorax-ai/memorax-code",
     "home": "https://code.memoraxai.com/",
     "id": "memorax-ai/memorax-code",
@@ -97,7 +97,7 @@
      "date": "2026-11-24T08:06:35Z",
      "tag": "v0.1.24"
     },
-    "stars": 2281,
+    "stars": 2283,
     "topics": [
      "ai-agents",
      "coding-memory",
@@ -115,38 +115,37 @@
     "why": null
    },
    {
-    "created": "2026-10-08T19:24:10Z",
-    "day": 0,
-    "desc": "WebRouter is an open source standard that connects your agent to the web",
+    "created": "2026-09-25T03:58:19Z",
+    "day": 19,
+    "desc": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
     "est": false,
-    "forks": 82,
-    "full": "Nimbleway/webrouter",
-    "home": "https://docs.webrouter.net",
-    "id": "nimbleway/webrouter",
-    "lang": "Python",
+    "forks": 175,
+    "full": "respanai/respan-gateway",
+    "home": "https://respan.ai/ai-gateway",
+    "id": "respanai/respan-gateway",
+    "lang": "Rust",
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-11-27T20:10:20Z",
-    "quickstart": "pip install \"webrouter[all]\"",
-    "reason": "Small but healthy: updated today, release v0.16.0, about 523 new stars a month, Apache-2.0 license",
+    "pushed": "2026-11-26T19:31:02Z",
+    "quickstart": "pip install respan-gateway",
+    "reason": "Small but healthy: updated 2 days ago, release v0.3.0, about 517 new stars a month, Apache-2.0 license",
     "release": {
-     "date": "2026-11-26T10:24:26Z",
-     "tag": "v0.16.0"
+     "date": "2026-10-25T06:27:24Z",
+     "tag": "v0.3.0"
     },
-    "stars": 889,
+    "stars": 1119,
     "topics": [
      "ai-agents",
-     "llm-tools",
-     "mcp",
-     "web-search",
-     "router"
+     "ai-gateway",
+     "llm-gateway",
+     "llm-proxy",
+     "llmops"
     ],
     "unverified": false,
-    "url": "https://github.com/Nimbleway/webrouter",
+    "url": "https://github.com/respanai/respan-gateway",
     "uses": [
-     "Agents",
-     "MCP"
+     "Agents"
     ],
     "week": null,
     "why": null
@@ -155,10 +154,10 @@
   "new": [
    {
     "created": "2026-09-23T16:22:35Z",
-    "day": 0,
+    "day": 370,
     "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "est": false,
-    "forks": 3910,
+    "forks": 3935,
     "full": "yetone/magpie",
     "home": "https://usemagpie.ai",
     "id": "yetone/magpie",
@@ -166,14 +165,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-11-27T21:01:52Z",
+    "pushed": "2026-11-28T23:30:09Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "66 days old with 42,520 stars",
+    "reason": "66 days old with 42,890 stars",
     "release": {
-     "date": "2026-11-27T21:22:56Z",
-     "tag": "v0.1.4985"
+     "date": "2026-11-28T23:42:56Z",
+     "tag": "v0.1.5061"
     },
-    "stars": 42520,
+    "stars": 42890,
     "topics": [
      "ai-agents"
     ],
@@ -188,10 +187,10 @@
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 0,
+    "day": 1128,
     "desc": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 8720,
+    "forks": 9107,
     "full": "BaaRai/ARTEX",
     "home": null,
     "id": "baarai/artex",
@@ -199,14 +198,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-11-27T21:57:22Z",
+    "pushed": "2026-11-28T23:19:18Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "50 days old with 23,518 stars",
+    "reason": "51 days old with 24,646 stars",
     "release": {
      "date": "2026-11-21T08:44:23Z",
      "tag": "v0.7.0"
     },
-    "stars": 23518,
+    "stars": 24646,
     "topics": [
      "rea",
      "ai-agents",
@@ -223,10 +222,10 @@
    },
    {
     "created": "2026-10-29T16:15:01Z",
-    "day": 0,
+    "day": 265,
     "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
     "est": false,
-    "forks": 2029,
+    "forks": 2065,
     "full": "JuneYaooo/rea-video",
     "home": "https://www.reavideo.ai/",
     "id": "juneyaooo/rea-video",
@@ -234,14 +233,14 @@
     "license": "Apache-2.0",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-11-26T12:39:13Z",
+    "pushed": "2026-11-28T01:46:42Z",
     "quickstart": null,
-    "reason": "30 days old with 13,964 stars",
+    "reason": "30 days old with 14,229 stars",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"
     },
-    "stars": 13964,
+    "stars": 14229,
     "topics": [
      "agent-skills",
      "ai-video",
@@ -261,10 +260,10 @@
    },
    {
     "created": "2026-09-26T10:10:41Z",
-    "day": 0,
+    "day": 461,
     "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
     "est": false,
-    "forks": 2858,
+    "forks": 2937,
     "full": "lemomo-ai/lemo-opuscar",
     "home": "https://lemomo-ai.github.io/lemo-opuscar/",
     "id": "lemomo-ai/lemo-opuscar",
@@ -274,12 +273,12 @@
     "permissive": false,
     "pushed": "2026-11-26T09:48:06Z",
     "quickstart": null,
-    "reason": "63 days old with 21,981 stars",
+    "reason": "63 days old with 22,442 stars",
     "release": {
      "date": "2026-11-12T08:07:11Z",
      "tag": "v2.0.0"
     },
-    "stars": 21981,
+    "stars": 22442,
     "topics": [
      "ai-agents",
      "ai-video",
@@ -301,10 +300,10 @@
   "trending": [
    {
     "created": "2026-11-16T12:10:36Z",
-    "day": 0,
+    "day": 377,
     "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
     "est": true,
-    "forks": 879,
+    "forks": 913,
     "full": "erkamyaman/rust-anything",
     "home": "https://rustanything.ai",
     "id": "erkamyaman/rust-anything",
@@ -312,14 +311,14 @@
     "license": "Apache-2.0",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-11-27T21:25:43Z",
+    "pushed": "2026-11-28T23:47:39Z",
     "quickstart": "npm install -g eslint-rs",
-    "reason": "+6,162 stars this week (average since launch)",
+    "reason": "+6,248 stars this week (average since launch), +377 today",
     "release": {
-     "date": "2026-11-26T02:12:46Z",
-     "tag": "v5.0.1"
+     "date": "2026-11-28T07:03:58Z",
+     "tag": "v5.0.2"
     },
-    "stars": 10765,
+    "stars": 11142,
     "topics": [
      "agent-skills",
      "ffi",
@@ -334,15 +333,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 6162,
+    "week": 6248,
     "why": null
    },
    {
     "created": "2026-11-21T14:40:27Z",
-    "day": 0,
+    "day": 238,
     "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
     "est": true,
-    "forks": 318,
+    "forks": 337,
     "full": "EL4CTEO/fast-anything",
     "home": "https://www.npmjs.com/package/@el4cteo/fast-anything",
     "id": "el4cteo/fast-anything",
@@ -352,12 +351,12 @@
     "permissive": true,
     "pushed": "2026-11-27T19:01:24Z",
     "quickstart": "npm i -g @el4cteo/fast-anything",
-    "reason": "+4,380 stars this week (average since launch)",
+    "reason": "+4,455 stars this week (average since launch), +238 today",
     "release": {
      "date": "2026-11-27T16:24:08Z",
      "tag": "v0.9.0"
     },
-    "stars": 4458,
+    "stars": 4696,
     "topics": [
      "agent-skills",
      "ai-agents",
@@ -372,15 +371,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 4380,
+    "week": 4455,
     "why": null
    },
    {
     "created": "2026-11-07T16:45:16Z",
-    "day": 0,
+    "day": 654,
     "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
     "est": true,
-    "forks": 869,
+    "forks": 923,
     "full": "ersinkoc/phonebox",
     "home": "https://ersinkoc.github.io/phonebox/",
     "id": "ersinkoc/phonebox",
@@ -388,14 +387,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-11-27T23:36:11Z",
+    "pushed": "2026-11-28T23:28:08Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash",
-    "reason": "+2,556 stars this week (average since launch)",
+    "reason": "+2,740 stars this week (average since launch), +654 today",
     "release": {
      "date": "2026-11-27T17:25:21Z",
      "tag": "v0.9.32"
     },
-    "stars": 7683,
+    "stars": 8337,
     "topics": [
      "dotnet",
      "stream-deck",
@@ -408,15 +407,15 @@
     "uses": [
      "Coding tools"
     ],
-    "week": 2556,
+    "week": 2740,
     "why": null
    },
    {
     "created": "2026-11-19T10:00:43Z",
-    "day": 0,
+    "day": 92,
     "desc": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
     "est": true,
-    "forks": 194,
+    "forks": 203,
     "full": "iamajmeena/neonclipping",
     "home": null,
     "id": "iamajmeena/neonclipping",
@@ -426,12 +425,12 @@
     "permissive": false,
     "pushed": "2026-11-24T13:27:46Z",
     "quickstart": null,
-    "reason": "+2,198 stars this week (average since launch)",
+    "reason": "+2,207 stars this week (average since launch), +92 today",
     "release": {
      "date": "2026-11-21T22:39:28Z",
      "tag": "v1.1.0"
     },
-    "stars": 2927,
+    "stars": 3019,
     "topics": [
      "clipping",
      "ffmpeg",
@@ -445,20 +444,20 @@
      "Local & inference",
      "Multimodal"
     ],
-    "week": 2198,
+    "week": 2207,
     "why": null
    }
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-11-28T17:38:51Z",
+  "as_of": "2026-11-28T23:44:35Z",
   "gems": [
    {
     "created": "2026-09-29T11:53:37Z",
-    "day": 0,
+    "day": 7,
     "desc": "Open decision models from 0.8B to 27B: a calibrated probability for every option in one pass, and a short thought only when unsure. Engine for vLLM, llama.cpp and MLX.",
     "est": false,
-    "forks": 171,
+    "forks": 172,
     "full": "StartLuxLabs/StartLux-Decision",
     "home": "https://decision.startlux.com/",
     "id": "startluxlabs/startlux-decision",
@@ -473,7 +472,7 @@
      "date": "2026-10-14T07:15:55Z",
      "tag": "v1.1.0"
     },
-    "stars": 1799,
+    "stars": 1806,
     "topics": [
      "agents",
      "calibration",
@@ -492,10 +491,10 @@
    },
    {
     "created": "2026-10-16T00:41:59Z",
-    "day": 0,
+    "day": -21,
     "desc": "Blazing fast Apple Silicon inference engine optimized for Qwen & Nemotron. OpenAI + Anthropic API compatible. Built by folks from nace.ai",
     "est": false,
-    "forks": 127,
+    "forks": 126,
     "full": "nace-ai/kapitsa",
     "home": "https://kapitsa.vercel.app",
     "id": "nace-ai/kapitsa",
@@ -503,14 +502,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-11-27T16:08:11Z",
+    "pushed": "2026-11-28T12:00:31Z",
     "quickstart": "brew install nace-ai/tap/kapitsa",
-    "reason": "Small but healthy: updated yesterday, release v0.2.40, about 618 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.2.40, about 600 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-11-24T11:29:26Z",
      "tag": "v0.2.40"
     },
-    "stars": 901,
+    "stars": 880,
     "topics": [
      "apple-silicon",
      "clover",
@@ -530,10 +529,10 @@
    },
    {
     "created": "2026-08-01T02:13:37Z",
-    "day": 0,
+    "day": 2,
     "desc": "A memory plugin for AI coding that turns engineering experience, repository knowledge, and your way of working into memory that remains useful in future tasks.",
     "est": false,
-    "forks": 78,
+    "forks": 77,
     "full": "memorax-ai/memorax-code",
     "home": "https://code.memoraxai.com/",
     "id": "memorax-ai/memorax-code",
@@ -548,7 +547,7 @@
      "date": "2026-11-24T08:06:35Z",
      "tag": "v0.1.24"
     },
-    "stars": 2281,
+    "stars": 2283,
     "topics": [
      "ai-agents",
      "coding-memory",
@@ -566,38 +565,37 @@
     "why": null
    },
    {
-    "created": "2026-10-08T19:24:10Z",
-    "day": 0,
-    "desc": "WebRouter is an open source standard that connects your agent to the web",
+    "created": "2026-09-25T03:58:19Z",
+    "day": 19,
+    "desc": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
     "est": false,
-    "forks": 82,
-    "full": "Nimbleway/webrouter",
-    "home": "https://docs.webrouter.net",
-    "id": "nimbleway/webrouter",
-    "lang": "Python",
+    "forks": 175,
+    "full": "respanai/respan-gateway",
+    "home": "https://respan.ai/ai-gateway",
+    "id": "respanai/respan-gateway",
+    "lang": "Rust",
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-11-27T20:10:20Z",
-    "quickstart": "pip install \"webrouter[all]\"",
-    "reason": "Small but healthy: updated today, release v0.16.0, about 523 new stars a month, Apache-2.0 license",
+    "pushed": "2026-11-26T19:31:02Z",
+    "quickstart": "pip install respan-gateway",
+    "reason": "Small but healthy: updated 2 days ago, release v0.3.0, about 517 new stars a month, Apache-2.0 license",
     "release": {
-     "date": "2026-11-26T10:24:26Z",
-     "tag": "v0.16.0"
+     "date": "2026-10-25T06:27:24Z",
+     "tag": "v0.3.0"
     },
-    "stars": 889,
+    "stars": 1119,
     "topics": [
      "ai-agents",
-     "llm-tools",
-     "mcp",
-     "web-search",
-     "router"
+     "ai-gateway",
+     "llm-gateway",
+     "llm-proxy",
+     "llmops"
     ],
     "unverified": false,
-    "url": "https://github.com/Nimbleway/webrouter",
+    "url": "https://github.com/respanai/respan-gateway",
     "uses": [
-     "Agents",
-     "MCP"
+     "Agents"
     ],
     "week": null,
     "why": null
@@ -606,10 +604,10 @@
   "new": [
    {
     "created": "2026-09-23T16:22:35Z",
-    "day": 0,
+    "day": 370,
     "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "est": false,
-    "forks": 3910,
+    "forks": 3935,
     "full": "yetone/magpie",
     "home": "https://usemagpie.ai",
     "id": "yetone/magpie",
@@ -617,14 +615,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-11-27T21:01:52Z",
+    "pushed": "2026-11-28T23:30:09Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "66 days old with 42,520 stars",
+    "reason": "66 days old with 42,890 stars",
     "release": {
-     "date": "2026-11-27T21:22:56Z",
-     "tag": "v0.1.4985"
+     "date": "2026-11-28T23:42:56Z",
+     "tag": "v0.1.5061"
     },
-    "stars": 42520,
+    "stars": 42890,
     "topics": [
      "ai-agents"
     ],
@@ -639,10 +637,10 @@
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 0,
+    "day": 1128,
     "desc": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 8720,
+    "forks": 9107,
     "full": "BaaRai/ARTEX",
     "home": null,
     "id": "baarai/artex",
@@ -650,14 +648,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-11-27T21:57:22Z",
+    "pushed": "2026-11-28T23:19:18Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "50 days old with 23,518 stars",
+    "reason": "51 days old with 24,646 stars",
     "release": {
      "date": "2026-11-21T08:44:23Z",
      "tag": "v0.7.0"
     },
-    "stars": 23518,
+    "stars": 24646,
     "topics": [
      "rea",
      "ai-agents",
@@ -674,10 +672,10 @@
    },
    {
     "created": "2026-10-29T16:15:01Z",
-    "day": 0,
+    "day": 265,
     "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
     "est": false,
-    "forks": 2029,
+    "forks": 2065,
     "full": "JuneYaooo/rea-video",
     "home": "https://www.reavideo.ai/",
     "id": "juneyaooo/rea-video",
@@ -685,14 +683,14 @@
     "license": "Apache-2.0",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-11-26T12:39:13Z",
+    "pushed": "2026-11-28T01:46:42Z",
     "quickstart": null,
-    "reason": "30 days old with 13,964 stars",
+    "reason": "30 days old with 14,229 stars",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"
     },
-    "stars": 13964,
+    "stars": 14229,
     "topics": [
      "agent-skills",
      "ai-video",
@@ -712,10 +710,10 @@
    },
    {
     "created": "2026-09-26T10:10:41Z",
-    "day": 0,
+    "day": 461,
     "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
     "est": false,
-    "forks": 2858,
+    "forks": 2937,
     "full": "lemomo-ai/lemo-opuscar",
     "home": "https://lemomo-ai.github.io/lemo-opuscar/",
     "id": "lemomo-ai/lemo-opuscar",
@@ -725,12 +723,12 @@
     "permissive": false,
     "pushed": "2026-11-26T09:48:06Z",
     "quickstart": null,
-    "reason": "63 days old with 21,981 stars",
+    "reason": "63 days old with 22,442 stars",
     "release": {
      "date": "2026-11-12T08:07:11Z",
      "tag": "v2.0.0"
     },
-    "stars": 21981,
+    "stars": 22442,
     "topics": [
      "ai-agents",
      "ai-video",
@@ -752,10 +750,10 @@
   "trending": [
    {
     "created": "2026-11-16T12:10:36Z",
-    "day": 0,
+    "day": 377,
     "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
     "est": true,
-    "forks": 879,
+    "forks": 913,
     "full": "erkamyaman/rust-anything",
     "home": "https://rustanything.ai",
     "id": "erkamyaman/rust-anything",
@@ -763,14 +761,14 @@
     "license": "Apache-2.0",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-11-27T21:25:43Z",
+    "pushed": "2026-11-28T23:47:39Z",
     "quickstart": "npm install -g eslint-rs",
-    "reason": "+6,162 stars this week (average since launch)",
+    "reason": "+6,248 stars this week (average since launch), +377 today",
     "release": {
-     "date": "2026-11-26T02:12:46Z",
-     "tag": "v5.0.1"
+     "date": "2026-11-28T07:03:58Z",
+     "tag": "v5.0.2"
     },
-    "stars": 10765,
+    "stars": 11142,
     "topics": [
      "agent-skills",
      "ffi",
@@ -785,15 +783,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 6162,
+    "week": 6248,
     "why": null
    },
    {
     "created": "2026-11-21T14:40:27Z",
-    "day": 0,
+    "day": 238,
     "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
     "est": true,
-    "forks": 318,
+    "forks": 337,
     "full": "EL4CTEO/fast-anything",
     "home": "https://www.npmjs.com/package/@el4cteo/fast-anything",
     "id": "el4cteo/fast-anything",
@@ -803,12 +801,12 @@
     "permissive": true,
     "pushed": "2026-11-27T19:01:24Z",
     "quickstart": "npm i -g @el4cteo/fast-anything",
-    "reason": "+4,380 stars this week (average since launch)",
+    "reason": "+4,455 stars this week (average since launch), +238 today",
     "release": {
      "date": "2026-11-27T16:24:08Z",
      "tag": "v0.9.0"
     },
-    "stars": 4458,
+    "stars": 4696,
     "topics": [
      "agent-skills",
      "ai-agents",
@@ -823,15 +821,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 4380,
+    "week": 4455,
     "why": null
    },
    {
     "created": "2026-11-07T16:45:16Z",
-    "day": 0,
+    "day": 654,
     "desc": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
     "est": true,
-    "forks": 869,
+    "forks": 923,
     "full": "ersinkoc/phonebox",
     "home": "https://ersinkoc.github.io/phonebox/",
     "id": "ersinkoc/phonebox",
@@ -839,14 +837,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-11-27T23:36:11Z",
+    "pushed": "2026-11-28T23:28:08Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash",
-    "reason": "+2,556 stars this week (average since launch)",
+    "reason": "+2,740 stars this week (average since launch), +654 today",
     "release": {
      "date": "2026-11-27T17:25:21Z",
      "tag": "v0.9.32"
     },
-    "stars": 7683,
+    "stars": 8337,
     "topics": [
      "dotnet",
      "stream-deck",
@@ -859,15 +857,15 @@
     "uses": [
      "Coding tools"
     ],
-    "week": 2556,
+    "week": 2740,
     "why": null
    },
    {
     "created": "2026-11-19T10:00:43Z",
-    "day": 0,
+    "day": 92,
     "desc": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
     "est": true,
-    "forks": 194,
+    "forks": 203,
     "full": "iamajmeena/neonclipping",
     "home": null,
     "id": "iamajmeena/neonclipping",
@@ -877,12 +875,12 @@
     "permissive": false,
     "pushed": "2026-11-24T13:27:46Z",
     "quickstart": null,
-    "reason": "+2,198 stars this week (average since launch)",
+    "reason": "+2,207 stars this week (average since launch), +92 today",
     "release": {
      "date": "2026-11-21T22:39:28Z",
      "tag": "v1.1.0"
     },
-    "stars": 2927,
+    "stars": 3019,
     "topics": [
      "clipping",
      "ffmpeg",
@@ -896,7 +894,7 @@
      "Local & inference",
      "Multimodal"
     ],
-    "week": 2198,
+    "week": 2207,
     "why": null
    }
   ]
