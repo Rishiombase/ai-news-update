@@ -1,6 +1,6 @@
 {
  "2026-11": {
-  "as_of": "2026-11-30T00:26:04Z",
+  "as_of": "2026-11-30T13:56:10Z",
   "gems": [
    {
     "created": "2025-12-16T05:45:30Z",
@@ -17,7 +17,7 @@
     "permissive": true,
     "pushed": "2026-11-27T03:28:42Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated 2 days ago, release v0.9.0, about 1,311 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated 3 days ago, release v0.9.0, about 1,311 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-11-27T03:37:22Z",
      "tag": "v0.9.0"
@@ -127,7 +127,7 @@
     "permissive": true,
     "pushed": "2026-11-24T11:30:37Z",
     "quickstart": "npm install -g @memorax/memorax-code",
-    "reason": "Small but healthy: updated 5 days ago, release v0.1.24, about 417 new stars a month, MIT license",
+    "reason": "Small but healthy: updated 6 days ago, release v0.1.24, about 417 new stars a month, MIT license",
     "release": {
      "date": "2026-11-24T08:06:35Z",
      "tag": "v0.1.24"
@@ -199,7 +199,7 @@
     "permissive": true,
     "pushed": "2026-11-29T22:46:39Z",
     "quickstart": "npm install -g eslint-rs",
-    "reason": "13 days old with 11,562 stars, +2,360 this week",
+    "reason": "14 days old with 11,562 stars, +2,360 this week",
     "release": {
      "date": "2026-11-28T07:03:58Z",
      "tag": "v5.0.2"
@@ -223,6 +223,44 @@
     "why": null
    },
    {
+    "created": "2026-10-29T16:15:01Z",
+    "day": 0,
+    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+    "est": false,
+    "forks": 2112,
+    "full": "JuneYaooo/rea-video",
+    "home": "https://www.reavideo.ai/",
+    "id": "juneyaooo/rea-video",
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-11-29T16:51:27Z",
+    "quickstart": null,
+    "reason": "31 days old with 14,572 stars, +1,578 this week",
+    "release": {
+     "date": "2026-11-11T17:48:35Z",
+     "tag": "v0.1.0"
+    },
+    "stars": 14572,
+    "topics": [
+     "agent-skills",
+     "ai-video",
+     "aigc-detection",
+     "ffmpeg",
+     "prompt-engineering"
+    ],
+    "unverified": false,
+    "url": "https://github.com/JuneYaooo/rea-video",
+    "uses": [
+     "Agents",
+     "Coding tools",
+     "Multimodal"
+    ],
+    "week": 1578,
+    "why": null
+   },
+   {
     "created": "2026-11-25T07:28:51Z",
     "day": 0,
     "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
@@ -237,7 +275,7 @@
     "permissive": true,
     "pushed": "2026-11-29T19:35:30Z",
     "quickstart": null,
-    "reason": "4 days old with 3,703 stars, +3,703 this week",
+    "reason": "5 days old with 3,703 stars, +3,703 this week",
     "release": null,
     "stars": 3703,
     "topics": [
@@ -253,41 +291,6 @@
      "Local & inference"
     ],
     "week": 3703,
-    "why": null
-   },
-   {
-    "created": "2026-11-25T10:35:45Z",
-    "day": 0,
-    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-    "est": false,
-    "forks": 548,
-    "full": "nexu-io/opengame",
-    "home": null,
-    "id": "nexu-io/opengame",
-    "lang": "TypeScript",
-    "license": "Apache-2.0",
-    "owner_type": "Organization",
-    "permissive": true,
-    "pushed": "2026-11-29T20:28:37Z",
-    "quickstart": "npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame",
-    "reason": "4 days old with 3,544 stars, +3,544 this week",
-    "release": null,
-    "stars": 3544,
-    "topics": [
-     "game-development",
-     "game-engine",
-     "indie-game",
-     "mcp",
-     "threejs"
-    ],
-    "unverified": false,
-    "url": "https://github.com/nexu-io/opengame",
-    "uses": [
-     "Agents",
-     "MCP",
-     "Coding tools"
-    ],
-    "week": 3544,
     "why": null
    }
   ],
@@ -440,7 +443,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-11-30T00:26:04Z",
+  "as_of": "2026-11-30T13:56:10Z",
   "gems": [
    {
     "created": "2025-12-16T05:45:30Z",
@@ -457,7 +460,7 @@
     "permissive": true,
     "pushed": "2026-11-27T03:28:42Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated 2 days ago, release v0.9.0, about 1,311 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated 3 days ago, release v0.9.0, about 1,311 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-11-27T03:37:22Z",
      "tag": "v0.9.0"
@@ -567,7 +570,7 @@
     "permissive": true,
     "pushed": "2026-11-24T11:30:37Z",
     "quickstart": "npm install -g @memorax/memorax-code",
-    "reason": "Small but healthy: updated 5 days ago, release v0.1.24, about 417 new stars a month, MIT license",
+    "reason": "Small but healthy: updated 6 days ago, release v0.1.24, about 417 new stars a month, MIT license",
     "release": {
      "date": "2026-11-24T08:06:35Z",
      "tag": "v0.1.24"
@@ -639,7 +642,7 @@
     "permissive": true,
     "pushed": "2026-11-29T22:46:39Z",
     "quickstart": "npm install -g eslint-rs",
-    "reason": "13 days old with 11,562 stars, +2,360 this week",
+    "reason": "14 days old with 11,562 stars, +2,360 this week",
     "release": {
      "date": "2026-11-28T07:03:58Z",
      "tag": "v5.0.2"
@@ -663,6 +666,44 @@
     "why": null
    },
    {
+    "created": "2026-10-29T16:15:01Z",
+    "day": 0,
+    "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+    "est": false,
+    "forks": 2112,
+    "full": "JuneYaooo/rea-video",
+    "home": "https://www.reavideo.ai/",
+    "id": "juneyaooo/rea-video",
+    "lang": "Python",
+    "license": "Apache-2.0",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-11-29T16:51:27Z",
+    "quickstart": null,
+    "reason": "31 days old with 14,572 stars, +1,578 this week",
+    "release": {
+     "date": "2026-11-11T17:48:35Z",
+     "tag": "v0.1.0"
+    },
+    "stars": 14572,
+    "topics": [
+     "agent-skills",
+     "ai-video",
+     "aigc-detection",
+     "ffmpeg",
+     "prompt-engineering"
+    ],
+    "unverified": false,
+    "url": "https://github.com/JuneYaooo/rea-video",
+    "uses": [
+     "Agents",
+     "Coding tools",
+     "Multimodal"
+    ],
+    "week": 1578,
+    "why": null
+   },
+   {
     "created": "2026-11-25T07:28:51Z",
     "day": 0,
     "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
@@ -677,7 +718,7 @@
     "permissive": true,
     "pushed": "2026-11-29T19:35:30Z",
     "quickstart": null,
-    "reason": "4 days old with 3,703 stars, +3,703 this week",
+    "reason": "5 days old with 3,703 stars, +3,703 this week",
     "release": null,
     "stars": 3703,
     "topics": [
@@ -693,41 +734,6 @@
      "Local & inference"
     ],
     "week": 3703,
-    "why": null
-   },
-   {
-    "created": "2026-11-25T10:35:45Z",
-    "day": 0,
-    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-    "est": false,
-    "forks": 548,
-    "full": "nexu-io/opengame",
-    "home": null,
-    "id": "nexu-io/opengame",
-    "lang": "TypeScript",
-    "license": "Apache-2.0",
-    "owner_type": "Organization",
-    "permissive": true,
-    "pushed": "2026-11-29T20:28:37Z",
-    "quickstart": "npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame",
-    "reason": "4 days old with 3,544 stars, +3,544 this week",
-    "release": null,
-    "stars": 3544,
-    "topics": [
-     "game-development",
-     "game-engine",
-     "indie-game",
-     "mcp",
-     "threejs"
-    ],
-    "unverified": false,
-    "url": "https://github.com/nexu-io/opengame",
-    "uses": [
-     "Agents",
-     "MCP",
-     "Coding tools"
-    ],
-    "week": 3544,
     "why": null
    }
   ],
