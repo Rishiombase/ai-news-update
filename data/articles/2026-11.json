@@ -1,6 +1,123 @@
 [
  {
   "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.273,
+   "ai-ml": 0.365,
+   "genai-llm": 0.45,
+   "open-source": 0.295,
+   "research": 0.293
+  },
+  "coverage": [],
+  "extra": {
+   "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg"
+  },
+  "fetched": "2026-11-30T00:26:04Z",
+  "focus": "off",
+  "id": "bac68c4c09ff",
+  "kind": "news",
+  "published": "2026-11-29T23:58:09Z",
+  "score": 4.0,
+  "source_id": "simon-willison",
+  "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison . I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April .",
+  "tags": [],
+  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "research": 0.379,
+   "robotics": 0.396,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Kate Park"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2026/11/2.-Dubai-future-week-2026-.jpg?resize=1200,675"
+  },
+  "fetched": "2026-11-30T00:26:04Z",
+  "focus": "tech",
+  "id": "60e7dd75a350",
+  "kind": "news",
+  "published": "2026-11-29T21:54:57Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+  "tags": [],
+  "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+  "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "research": 0.306,
+   "security": 0.431,
+   "tools-launches": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Terrence O’Brien"
+   ],
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+  },
+  "fetched": "2026-11-30T00:26:04Z",
+  "focus": "off",
+  "id": "bb44245f7f58",
+  "kind": "news",
+  "published": "2026-11-29T21:43:48Z",
+  "score": 20.0,
+  "source_id": "verge",
+  "summary": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday.",
+  "tags": [],
+  "title": "Jensen Huang scheduled to testify before Congress this week",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+ },
+ {
+  "categories": [
+   "ai-ml"
+  ],
+  "category_scores": {
+   "agents": 0.271,
+   "ai-ml": 0.871,
+   "enterprise": 0.398,
+   "genai-llm": 0.41,
+   "mlops": 0.304,
+   "open-source": 0.431,
+   "research": 0.373,
+   "security": 0.45,
+   "tools-launches": 0.354
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Anthony Ha"
+   ],
+   "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675"
+  },
+  "fetched": "2026-11-30T00:26:04Z",
+  "focus": "tech",
+  "id": "4193f290e672",
+  "kind": "news",
+  "published": "2026-11-29T21:29:31Z",
+  "score": 20.0,
+  "source_id": "techcrunch",
+  "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+  "tags": [],
+  "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+  "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+ },
+ {
+  "categories": [
    "research",
    "tools-launches"
   ],
