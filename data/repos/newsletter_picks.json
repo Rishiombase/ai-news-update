@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-04T04:30:24Z",
+  "as_of": "2026-12-04T15:00:00Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
@@ -609,7 +609,7 @@
     "permissive": false,
     "pushed": "2026-12-04T04:26:34Z",
     "quickstart": null,
-    "reason": "39 days old with 37,722 stars, +4,423 this week",
+    "reason": "40 days old with 37,722 stars, +4,423 this week",
     "release": {
      "date": "2026-12-01T02:23:37Z",
      "tag": "v1.6.1"
@@ -679,7 +679,7 @@
     "permissive": true,
     "pushed": "2026-12-03T22:47:18Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "17 days old with 13,549 stars, +2,784 this week",
+    "reason": "18 days old with 13,549 stars, +2,784 this week",
     "release": {
      "date": "2026-12-02T14:46:11Z",
      "tag": "v5.1.1"
@@ -890,7 +890,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-04T04:30:24Z",
+  "as_of": "2026-12-04T15:00:00Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
@@ -1056,7 +1056,7 @@
     "permissive": false,
     "pushed": "2026-12-04T04:26:34Z",
     "quickstart": null,
-    "reason": "39 days old with 37,722 stars, +4,423 this week",
+    "reason": "40 days old with 37,722 stars, +4,423 this week",
     "release": {
      "date": "2026-12-01T02:23:37Z",
      "tag": "v1.6.1"
@@ -1126,7 +1126,7 @@
     "permissive": true,
     "pushed": "2026-12-03T22:47:18Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "17 days old with 13,549 stars, +2,784 this week",
+    "reason": "18 days old with 13,549 stars, +2,784 this week",
     "release": {
      "date": "2026-12-02T14:46:11Z",
      "tag": "v5.1.1"
