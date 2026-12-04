@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-04T15:00:00Z",
+  "as_of": "2026-12-04T22:35:13Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
@@ -497,7 +497,7 @@
     "permissive": true,
     "pushed": "2026-12-03T20:36:34Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v6.0.0, about 997 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated yesterday, release v6.0.0, about 997 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-11-27T16:23:46Z",
      "tag": "v6.0.0"
@@ -646,7 +646,7 @@
     "permissive": true,
     "pushed": "2026-12-04T04:24:15Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "71 days old with 45,431 stars, +2,911 this week",
+    "reason": "72 days old with 45,431 stars, +2,911 this week",
     "release": {
      "date": "2026-12-04T04:23:45Z",
      "tag": "v0.1.5571"
@@ -717,7 +717,7 @@
     "permissive": true,
     "pushed": "2026-12-02T17:07:29Z",
     "quickstart": null,
-    "reason": "35 days old with 16,025 stars, +2,061 this week",
+    "reason": "36 days old with 16,025 stars, +2,061 this week",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"
@@ -890,7 +890,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-04T15:00:00Z",
+  "as_of": "2026-12-04T22:35:13Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
@@ -944,7 +944,7 @@
     "permissive": true,
     "pushed": "2026-12-03T20:36:34Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v6.0.0, about 997 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated yesterday, release v6.0.0, about 997 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-11-27T16:23:46Z",
      "tag": "v6.0.0"
@@ -1093,7 +1093,7 @@
     "permissive": true,
     "pushed": "2026-12-04T04:24:15Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "71 days old with 45,431 stars, +2,911 this week",
+    "reason": "72 days old with 45,431 stars, +2,911 this week",
     "release": {
      "date": "2026-12-04T04:23:45Z",
      "tag": "v0.1.5571"
@@ -1164,7 +1164,7 @@
     "permissive": true,
     "pushed": "2026-12-02T17:07:29Z",
     "quickstart": null,
-    "reason": "35 days old with 16,025 stars, +2,061 this week",
+    "reason": "36 days old with 16,025 stars, +2,061 this week",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"
