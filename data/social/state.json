@@ -9,27 +9,27 @@
  "status": {
   "hn": {
    "ok": true,
-   "last_success": "2026-12-04T22:35:13Z",
-   "items": 143
+   "last_success": "2026-12-05T07:59:41Z",
+   "items": 141
   },
   "lobsters": {
    "ok": true,
-   "last_success": "2026-12-04T22:35:13Z",
+   "last_success": "2026-12-05T07:59:41Z",
    "items": 5
   },
   "devto": {
    "ok": true,
-   "last_success": "2026-12-04T22:35:13Z",
-   "items": 34
+   "last_success": "2026-12-05T07:59:41Z",
+   "items": 35
   },
   "mastodon": {
    "ok": true,
-   "last_success": "2026-12-04T22:35:13Z",
-   "items": 9
+   "last_success": "2026-12-05T07:59:41Z",
+   "items": 6
   },
   "youtube": {
    "ok": true,
-   "last_success": "2026-12-04T22:35:13Z",
+   "last_success": "2026-12-05T07:59:41Z",
    "items": 12
   }
  }
