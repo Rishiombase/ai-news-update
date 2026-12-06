@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-06T07:46:04Z",
+  "as_of": "2026-12-06T17:58:23Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
@@ -609,7 +609,7 @@
     "permissive": false,
     "pushed": "2026-12-06T07:49:32Z",
     "quickstart": null,
-    "reason": "41 days old with 39,154 stars, +4,572 this week",
+    "reason": "42 days old with 39,154 stars, +4,572 this week",
     "release": {
      "date": "2026-12-05T17:22:01Z",
      "tag": "v1.7.0"
@@ -646,7 +646,7 @@
     "permissive": true,
     "pushed": "2026-12-06T07:41:33Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "73 days old with 46,059 stars, +2,830 this week",
+    "reason": "74 days old with 46,059 stars, +2,830 this week",
     "release": {
      "date": "2026-12-06T07:48:24Z",
      "tag": "v0.1.5813"
@@ -679,7 +679,7 @@
     "permissive": true,
     "pushed": "2026-12-05T22:27:49Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "19 days old with 14,474 stars, +2,912 this week",
+    "reason": "20 days old with 14,474 stars, +2,912 this week",
     "release": {
      "date": "2026-12-02T14:46:11Z",
      "tag": "v5.1.1"
@@ -717,7 +717,7 @@
     "permissive": true,
     "pushed": "2026-12-05T03:13:17Z",
     "quickstart": null,
-    "reason": "37 days old with 16,531 stars, +1,959 this week",
+    "reason": "38 days old with 16,531 stars, +1,959 this week",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"
@@ -890,7 +890,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-06T07:46:04Z",
+  "as_of": "2026-12-06T17:58:23Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
@@ -1056,7 +1056,7 @@
     "permissive": false,
     "pushed": "2026-12-06T07:49:32Z",
     "quickstart": null,
-    "reason": "41 days old with 39,154 stars, +4,572 this week",
+    "reason": "42 days old with 39,154 stars, +4,572 this week",
     "release": {
      "date": "2026-12-05T17:22:01Z",
      "tag": "v1.7.0"
@@ -1093,7 +1093,7 @@
     "permissive": true,
     "pushed": "2026-12-06T07:41:33Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "73 days old with 46,059 stars, +2,830 this week",
+    "reason": "74 days old with 46,059 stars, +2,830 this week",
     "release": {
      "date": "2026-12-06T07:48:24Z",
      "tag": "v0.1.5813"
@@ -1126,7 +1126,7 @@
     "permissive": true,
     "pushed": "2026-12-05T22:27:49Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "19 days old with 14,474 stars, +2,912 this week",
+    "reason": "20 days old with 14,474 stars, +2,912 this week",
     "release": {
      "date": "2026-12-02T14:46:11Z",
      "tag": "v5.1.1"
@@ -1164,7 +1164,7 @@
     "permissive": true,
     "pushed": "2026-12-05T03:13:17Z",
     "quickstart": null,
-    "reason": "37 days old with 16,531 stars, +1,959 this week",
+    "reason": "38 days old with 16,531 stars, +1,959 this week",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"
