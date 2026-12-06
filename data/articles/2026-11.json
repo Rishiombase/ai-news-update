@@ -1751,6 +1751,45 @@
  },
  {
   "categories": [
+   "mlops",
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.573,
+   "ai-ml": 0.453,
+   "enterprise": 0.435,
+   "genai-llm": 0.362,
+   "mlops": 0.892,
+   "open-source": 0.45,
+   "research": 0.572,
+   "robotics": 0.398,
+   "security": 0.386,
+   "tools-launches": 0.357
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jack Clark"
+   ],
+   "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png"
+  },
+  "fetched": "2026-12-06T00:13:29Z",
+  "focus": "tech",
+  "id": "5cc76b6f6547",
+  "kind": "news",
+  "published": "2026-11-30T13:31:36Z",
+  "score": 4.0,
+  "source_id": "import-ai",
+  "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+  "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
+ },
+ {
+  "categories": [
    "tools-launches"
   ],
   "category_scores": {
@@ -3679,14 +3718,14 @@
     "Hefei Xu",
     "Yingjun Du"
    ],
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-01T05:52:57Z",
   "focus": "tech",
   "id": "223ee58e265b",
   "kind": "paper",
   "published": "2026-11-30T02:49:31Z",
-  "score": 17.5,
+  "score": 20.0,
   "source_id": "arxiv",
   "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ in their reliance on visual evidence: some draw on the image, while others arrive at that answer primarily through language priors. Answer-consensus rewards do not distinguish between them.",
   "tags": [
@@ -5381,14 +5420,14 @@
    "github": "https://github.com/Rituraj003/SkillVec",
    "hf_url": "https://huggingface.co/papers/2612.02295",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02295.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-04T22:35:13Z",
   "focus": "tech",
   "id": "790eefc439c9",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 24.0,
+  "score": 30.0,
   "source_id": "hf-papers",
   "summary": "General-purpose LLM agents are increasingly expected to perform complex tasks that necessitate combining multiple specialized capabilities, which may be learned independently.",
   "tags": [
@@ -51712,7 +51751,7 @@
   "published": "2026-11-23T14:11:17Z",
   "score": 7.0,
   "source_id": "import-ai",
-  "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers.",
+  "summary": "",
   "tags": [
    "Research"
   ],
