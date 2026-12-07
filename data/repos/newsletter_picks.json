@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-07T08:37:11Z",
+  "as_of": "2026-12-07T22:59:24Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
@@ -646,7 +646,7 @@
     "permissive": true,
     "pushed": "2026-12-07T08:13:13Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "74 days old with 46,426 stars, +3,197 this week",
+    "reason": "75 days old with 46,426 stars, +3,197 this week",
     "release": {
      "date": "2026-12-07T08:32:16Z",
      "tag": "v0.1.5883"
@@ -679,7 +679,7 @@
     "permissive": true,
     "pushed": "2026-12-07T08:30:12Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "20 days old with 14,791 stars, +3,229 this week",
+    "reason": "21 days old with 14,791 stars, +3,229 this week",
     "release": {
      "date": "2026-12-07T03:52:29Z",
      "tag": "v5.2.0"
@@ -717,7 +717,7 @@
     "permissive": true,
     "pushed": "2026-12-07T05:36:13Z",
     "quickstart": null,
-    "reason": "38 days old with 16,843 stars, +2,271 this week",
+    "reason": "39 days old with 16,843 stars, +2,271 this week",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"
@@ -890,7 +890,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-07T08:37:11Z",
+  "as_of": "2026-12-07T22:59:24Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
@@ -1093,7 +1093,7 @@
     "permissive": true,
     "pushed": "2026-12-07T08:13:13Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "74 days old with 46,426 stars, +3,197 this week",
+    "reason": "75 days old with 46,426 stars, +3,197 this week",
     "release": {
      "date": "2026-12-07T08:32:16Z",
      "tag": "v0.1.5883"
@@ -1126,7 +1126,7 @@
     "permissive": true,
     "pushed": "2026-12-07T08:30:12Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "20 days old with 14,791 stars, +3,229 this week",
+    "reason": "21 days old with 14,791 stars, +3,229 this week",
     "release": {
      "date": "2026-12-07T03:52:29Z",
      "tag": "v5.2.0"
@@ -1164,7 +1164,7 @@
     "permissive": true,
     "pushed": "2026-12-07T05:36:13Z",
     "quickstart": null,
-    "reason": "38 days old with 16,843 stars, +2,271 this week",
+    "reason": "39 days old with 16,843 stars, +2,271 this week",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"

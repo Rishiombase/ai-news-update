@@ -4338,6 +4338,42 @@
  },
  {
   "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.272,
+   "computer-vision": 0.45,
+   "genai-llm": 0.359,
+   "open-source": 0.445,
+   "research": 0.757,
+   "robotics": 0.376
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Scott Baldridge",
+    "Paul Kirk"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.00541",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00541.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T22:59:24Z",
+  "focus": "tech",
+  "id": "e5780a514aa3",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Let B denote the simply connected minimal symplectic closed 4-manifold homeomorphic to CP^2#2mathbb{CP}^2 constructed in arXiv:2608.21997. We show that B contains a square-zero genus-two symplectic surface Σ with trivial normal bundle and simply connected complement.",
+  "tags": [
+   "Research"
+  ],
+  "title": "A symplectic genus 2 surface in an exotic CP^2#2mathbb{CP}^2 with simply connected complement",
+  "url": "https://arxiv.org/abs/2612.00541"
+ },
+ {
+  "categories": [
    "enterprise",
    "security"
   ],
@@ -4433,14 +4469,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.40739",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40739.png",
-   "upvotes": 8
+   "upvotes": 14
   },
   "fetched": "2026-12-07T08:37:11Z",
   "focus": "tech",
   "id": "d8e427485243",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 43.0,
+  "score": 47.4,
   "source_id": "hf-papers",
   "summary": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity.",
   "tags": [
@@ -10998,6 +11034,49 @@
  },
  {
   "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.424,
+   "ai-ml": 0.367,
+   "genai-llm": 0.344,
+   "open-source": 0.265,
+   "research": 0.309,
+   "robotics": 1.0,
+   "security": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Ahmet Berke Gokmen",
+    "Atakan Topcu",
+    "Fiona Ryan",
+    "Yutong Bai",
+    "Sergey Levine",
+    "Trevor Darrell"
+   ],
+   "github": "https://github.com/berkegokmen1/contrastive-direction-steering",
+   "hf_url": "https://huggingface.co/papers/2611.39249",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.39249.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T22:59:24Z",
+  "focus": "tech",
+  "id": "de821d96a11e",
+  "kind": "paper",
+  "published": "2026-11-29T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction",
+  "url": "https://arxiv.org/abs/2611.39249"
+ },
+ {
+  "categories": [
    "genai-llm",
    "research"
   ],
@@ -12556,14 +12635,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.38708",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38708.png",
-   "upvotes": 6
+   "upvotes": 10
   },
   "fetched": "2026-12-07T08:37:11Z",
   "focus": "tech",
   "id": "97798c4398e0",
   "kind": "paper",
   "published": "2026-11-28T00:00:00Z",
-  "score": 42.8,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Despite their strong general capabilities, vision-language models (VLMs) struggle to accurately predict directional relations such as left of, right of, above, below, in front of, and behind. Steering offers a lightweight way to improve model behavior at inference time without expensive weight optimization by shifting internal activations of selected model components (e.g., attention heads).",
   "tags": [
@@ -18699,14 +18778,14 @@
    "github": "https://github.com/lee-su-yun/DiVE",
    "hf_url": "https://huggingface.co/papers/2611.36923",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36923.png",
-   "upvotes": 2
+   "upvotes": 6
   },
   "fetched": "2026-12-07T08:37:11Z",
   "focus": "tech",
   "id": "2605a6e36bca",
   "kind": "paper",
   "published": "2026-11-27T00:00:00Z",
-  "score": 33.5,
+  "score": 40.8,
   "source_id": "hf-papers",
   "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of viewing and pushing only through costly lookahead or hand-tuned heuristics.",
   "tags": [
@@ -20820,6 +20899,46 @@
   ],
   "title": "You CAN Teach an Old Model New Tricks: Domain Adaptation via Complementary Subspace Expansion",
   "url": "https://arxiv.org/abs/2611.35672"
+ },
+ {
+  "categories": [
+   "research",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.512,
+   "computer-vision": 0.725,
+   "genai-llm": 0.323,
+   "research": 0.737
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Heng Tian",
+    "Dequan Gong",
+    "Tingyi Chen",
+    "Shaobo Ma",
+    "Su Liu",
+    "Fubo Zhang"
+   ],
+   "github": "https://github.com/t1anhen9/one2multi-learning",
+   "hf_url": "https://huggingface.co/papers/2611.35696",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35696.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-07T22:59:24Z",
+  "focus": "tech",
+  "id": "5bd6d6b82960",
+  "kind": "paper",
+  "published": "2026-11-26T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Training models to perform visual tasks typically requires task-specific annotations, which become increasingly costly to collect as scene complexity grows. Inspired by humans' ability to acquire visual knowledge from a few single-object examples, we introduce one2multi learning: learning from single-object images with category labels to perform multiple visual tasks in multi-object scenes.",
+  "tags": [
+   "Research"
+  ],
+  "title": "One2multi Learning",
+  "url": "https://arxiv.org/abs/2611.35696"
  },
  {
   "categories": [
@@ -26411,14 +26530,14 @@
     "Linquan Wu",
     "Yongheng Zhang"
    ],
-   "upvotes": 2
+   "upvotes": 4
   },
   "fetched": "2026-11-26T03:38:35Z",
   "focus": "tech",
   "id": "a64f26372ef2",
   "kind": "paper",
   "published": "2026-11-25T12:46:28Z",
-  "score": 17.5,
+  "score": 21.9,
   "source_id": "arxiv",
   "summary": "Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing and stateful widget transitions.",
   "tags": [
@@ -32061,14 +32180,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.35062",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35062.png",
-   "upvotes": 27
+   "upvotes": 30
   },
   "fetched": "2026-12-07T08:37:11Z",
   "focus": "tech",
   "id": "712dc397109b",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 54.8,
+  "score": 55.7,
   "source_id": "hf-papers",
   "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time.",
   "tags": [
@@ -54403,14 +54522,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.31397",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31397.png",
-   "upvotes": 4
+   "upvotes": 9
   },
   "fetched": "2026-12-07T08:37:11Z",
   "focus": "tech",
   "id": "6e443c8c54b4",
   "kind": "paper",
   "published": "2026-11-23T00:00:00Z",
-  "score": 37.9,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise.",
   "tags": [
