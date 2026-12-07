@@ -4411,6 +4411,46 @@
  },
  {
   "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.296,
+   "computer-vision": 0.329,
+   "genai-llm": 0.348,
+   "open-source": 0.266,
+   "robotics": 1.0
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Angyuan Ma",
+    "Boyuan Wang",
+    "Bingyao Yu",
+    "Chaojun Ni",
+    "Fengnian Zhang",
+    "Guan Huang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.40739",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40739.png",
+   "upvotes": 8
+  },
+  "fetched": "2026-12-07T08:37:11Z",
+  "focus": "tech",
+  "id": "d8e427485243",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 43.0,
+  "source_id": "hf-papers",
+  "summary": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity.",
+  "tags": [
+   "Research"
+  ],
+  "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+  "url": "https://arxiv.org/abs/2611.40739"
+ },
+ {
+  "categories": [
    "computer-vision",
    "research"
   ],
@@ -12497,6 +12537,44 @@
  {
   "categories": [
    "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.25,
+   "computer-vision": 0.965,
+   "genai-llm": 0.45,
+   "mlops": 0.31,
+   "nlp": 0.449,
+   "open-source": 0.347
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Patricia Stöhr",
+    "Hannah Kniesel",
+    "Timo Ropinski"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.38708",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38708.png",
+   "upvotes": 6
+  },
+  "fetched": "2026-12-07T08:37:11Z",
+  "focus": "tech",
+  "id": "97798c4398e0",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 42.8,
+  "source_id": "hf-papers",
+  "summary": "Despite their strong general capabilities, vision-language models (VLMs) struggle to accurately predict directional relations such as left of, right of, above, below, in front of, and behind. Steering offers a lightweight way to improve model behavior at inference time without expensive weight optimization by shifting internal activations of selected model components (e.g., attention heads).",
+  "tags": [
+   "Research"
+  ],
+  "title": "Projective Steering of In Situ-Identified Attention Heads Improves Directional Relation Prediction in Vision-Language Models",
+  "url": "https://arxiv.org/abs/2611.38708"
+ },
+ {
+  "categories": [
+   "computer-vision",
    "robotics",
    "research"
   ],
@@ -12600,6 +12678,43 @@
  },
  {
   "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.261,
+   "genai-llm": 0.45,
+   "nlp": 0.918
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jack Yu",
+    "Jiangtao Hu",
+    "Jamie",
+    "Leo Fung",
+    "Zhao Wang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.38824",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38824.png",
+   "upvotes": 12
+  },
+  "fetched": "2026-12-07T08:37:11Z",
+  "focus": "tech",
+  "id": "6e9a74ac7c79",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 46.2,
+  "source_id": "hf-papers",
+  "summary": "Interactive co-speech motion generation requires responding to both participants' speech and the preceding exchange while maintaining coherent motion as speech arrives. However, conditioning on separately encoded speech limits joint speech-motion context modeling, while training only on reference motion histories leaves generators unprepared for their own prediction errors.",
+  "tags": [
+   "Research"
+  ],
+  "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+  "url": "https://arxiv.org/abs/2611.38824"
+ },
+ {
+  "categories": [
    "research",
    "security"
   ],
@@ -12682,6 +12797,43 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.797,
+   "computer-vision": 0.343,
+   "genai-llm": 1.0,
+   "nlp": 0.287
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Leo Fung",
+    "Jamie",
+    "Jack Yu",
+    "Zhao Wang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.38624",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38624.png",
+   "upvotes": 12
+  },
+  "fetched": "2026-12-07T08:37:11Z",
+  "focus": "tech",
+  "id": "461b114d4868",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 46.2,
+  "source_id": "hf-papers",
+  "summary": "Streaming text-to-motion generates continuous motion from instructions that arrive one at a time, without access to future prompts. Training such a model should assign each piece of text to the motion it describes, yet many motion datasets caption entire clips without marking where each action begins and ends.",
+  "tags": [
+   "Research"
+  ],
+  "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding",
+  "url": "https://arxiv.org/abs/2611.38624"
+ },
+ {
+  "categories": [
    "research"
   ],
   "category_scores": {
@@ -12752,6 +12904,44 @@
   ],
   "title": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
   "url": "https://arxiv.org/abs/2611.38505"
+ },
+ {
+  "categories": [
+   "robotics",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.519,
+   "genai-llm": 0.273,
+   "open-source": 0.263,
+   "robotics": 0.973,
+   "security": 0.378
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jamie",
+    "Leo Fung",
+    "Jack Yu",
+    "Zhao Wang"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.38651",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38651.png",
+   "upvotes": 10
+  },
+  "fetched": "2026-12-07T08:37:11Z",
+  "focus": "tech",
+  "id": "26a9600c8772",
+  "kind": "paper",
+  "published": "2026-11-28T00:00:00Z",
+  "score": 44.8,
+  "source_id": "hf-papers",
+  "summary": "Human motion recovery (HMR) from monocular video enables humanoid robot imitation, yet existing methods prioritize pose accuracy without explicitly modeling the transition dynamics required for reliable robot execution.",
+  "tags": [
+   "Research"
+  ],
+  "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment",
+  "url": "https://arxiv.org/abs/2611.38651"
  },
  {
   "categories": [
@@ -18486,6 +18676,44 @@
   "tags": [],
   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
   "url": "https://huggingface.co/blog/video-trainium3"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 1.0,
+   "research": 0.275
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Suyun Lee",
+    "Minsoo Choi",
+    "Jihwan Gong",
+    "Unghui Nam",
+    "Minji Bae",
+    "Byonghyo Shim"
+   ],
+   "github": "https://github.com/lee-su-yun/DiVE",
+   "hf_url": "https://huggingface.co/papers/2611.36923",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36923.png",
+   "upvotes": 2
+  },
+  "fetched": "2026-12-07T08:37:11Z",
+  "focus": "tech",
+  "id": "2605a6e36bca",
+  "kind": "paper",
+  "published": "2026-11-27T00:00:00Z",
+  "score": 33.5,
+  "source_id": "hf-papers",
+  "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of viewing and pushing only through costly lookahead or hand-tuned heuristics.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes",
+  "url": "https://arxiv.org/abs/2611.36923"
  },
  {
   "categories": [
@@ -26182,14 +26410,15 @@
     "Kanghui Tian",
     "Linquan Wu",
     "Yongheng Zhang"
-   ]
+   ],
+   "upvotes": 2
   },
   "fetched": "2026-11-26T03:38:35Z",
   "focus": "tech",
   "id": "a64f26372ef2",
   "kind": "paper",
   "published": "2026-11-25T12:46:28Z",
-  "score": 8.0,
+  "score": 17.5,
   "source_id": "arxiv",
   "summary": "Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing and stateful widget transitions.",
   "tags": [
@@ -31805,6 +32034,48 @@
   ],
   "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
   "url": "https://arxiv.org/abs/2611.34777"
+ },
+ {
+  "categories": [
+   "computer-vision",
+   "open-source",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.715,
+   "ai-ml": 0.468,
+   "computer-vision": 0.717,
+   "genai-llm": 0.398,
+   "open-source": 0.45,
+   "research": 0.287
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zoooo Team",
+    "Zeyu Zhang",
+    "Xianghao Kong",
+    "Songlin Yang",
+    "Longji Huang",
+    "Mingchen Li"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.35062",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35062.png",
+   "upvotes": 27
+  },
+  "fetched": "2026-12-07T08:37:11Z",
+  "focus": "tech",
+  "id": "712dc397109b",
+  "kind": "paper",
+  "published": "2026-11-25T00:00:00Z",
+  "score": 54.8,
+  "source_id": "hf-papers",
+  "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+  "url": "https://arxiv.org/abs/2611.35062"
  },
  {
   "categories": [
@@ -54108,6 +54379,45 @@
   "tags": [],
   "title": "How to build and maintain an agentic evaluation",
   "url": "https://huggingface.co/blog/agentic-evals"
+ },
+ {
+  "categories": [
+   "research",
+   "computer-vision"
+  ],
+  "category_scores": {
+   "ai-ml": 0.322,
+   "computer-vision": 0.725,
+   "genai-llm": 0.424,
+   "nlp": 0.414,
+   "research": 0.798
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Hangke Sui",
+    "Chang Li",
+    "Yuyan Li",
+    "Mohammad Haris Baig",
+    "Daniel Ulbricht"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.31397",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.31397.png",
+   "upvotes": 4
+  },
+  "fetched": "2026-12-07T08:37:11Z",
+  "focus": "tech",
+  "id": "6e443c8c54b4",
+  "kind": "paper",
+  "published": "2026-11-23T00:00:00Z",
+  "score": 37.9,
+  "source_id": "hf-papers",
+  "summary": "We introduce CoRe, in which understanding and generation jointly shape one contextual representation for images and one for text, trained from scratch. Each representation is read for understanding, conditions the other modality, and is the space in which that modality is generated by a continuous flow from Gaussian noise.",
+  "tags": [
+   "Research"
+  ],
+  "title": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation",
+  "url": "https://arxiv.org/abs/2611.31397"
  },
  {
   "categories": [

@@ -443,14 +443,14 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-07T00:21:43Z",
+  "as_of": "2026-12-07T08:37:11Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
-    "day": 0,
+    "day": 130,
     "desc": "WebRouter is an open source standard that connects your agent to the web",
     "est": false,
-    "forks": 128,
+    "forks": 129,
     "full": "Nimbleway/webrouter",
     "home": "https://docs.webrouter.net",
     "id": "nimbleway/webrouter",
@@ -458,14 +458,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-06T07:41:42Z",
+    "pushed": "2026-12-07T00:06:55Z",
     "quickstart": "pip install webrouter",
-    "reason": "Small but healthy: updated today, release v0.17.0, about 2,928 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.18.0, about 3,487 new stars a month, Apache-2.0 license",
     "release": {
-     "date": "2026-11-29T14:30:26Z",
-     "tag": "v0.17.0"
+     "date": "2026-12-06T20:55:02Z",
+     "tag": "v0.18.0"
     },
-    "stars": 1583,
+    "stars": 1713,
     "topics": [
      "ai-agents",
      "llm-tools",
@@ -479,15 +479,15 @@
      "Agents",
      "MCP"
     ],
-    "week": 681,
+    "week": 811,
     "why": null
    },
    {
     "created": "2025-03-30T18:33:30Z",
-    "day": 0,
+    "day": 76,
     "desc": "Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.",
     "est": false,
-    "forks": 168,
+    "forks": 174,
     "full": "metadist/synaplan",
     "home": "https://www.synaplan.com",
     "id": "metadist/synaplan",
@@ -495,14 +495,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-05T21:05:33Z",
+    "pushed": "2026-12-07T08:35:20Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated yesterday, release v6.0.0, about 1,281 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v6.1.0, about 1,608 new stars a month, Apache-2.0 license",
     "release": {
-     "date": "2026-11-27T16:23:46Z",
-     "tag": "v6.0.0"
+     "date": "2026-12-06T17:59:17Z",
+     "tag": "v6.1.0"
     },
-    "stars": 1627,
+    "stars": 1703,
     "topics": [
      "chat",
      "php",
@@ -516,15 +516,15 @@
      "Agents",
      "Local & inference"
     ],
-    "week": 298,
+    "week": 374,
     "why": null
    },
    {
     "created": "2025-12-16T05:45:30Z",
-    "day": 0,
+    "day": 35,
     "desc": "open source agent engineering platform: traces, evals, and metrics to debug and improve your AI agents. Integrates with LangGraph, CrewAI, Claude Agent SDK, and more.",
     "est": false,
-    "forks": 312,
+    "forks": 319,
     "full": "chirpz-ai/pandaprobe",
     "home": "https://pandaprobe.com",
     "id": "chirpz-ai/pandaprobe",
@@ -534,12 +534,12 @@
     "permissive": false,
     "pushed": "2026-12-02T02:13:27Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated 4 days ago, release v0.10.0, about 3,268 new stars a month",
+    "reason": "Small but healthy: updated 5 days ago, release v0.10.0, about 3,418 new stars a month",
     "release": {
      "date": "2026-12-02T02:25:43Z",
      "tag": "v0.10.0"
     },
-    "stars": 1934,
+    "stars": 1969,
     "topics": [
      "agent-engineering",
      "agent-evaluation",
@@ -552,12 +552,12 @@
     "uses": [
      "Agents"
     ],
-    "week": 760,
+    "week": 795,
     "why": null
    },
    {
     "created": "2026-10-13T17:56:45Z",
-    "day": 0,
+    "day": 10,
     "desc": "One open-source modeler for structures, heat and fluids, built from scratch in pure Rust: parametric part in, verified results out. Automatic all-hex and tet meshing, our own nonlinear implicit and explicit FEA, heat transfer and lattice Boltzmann CFD — every result checked again",
     "est": false,
     "forks": 138,
@@ -568,14 +568,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-05T06:56:58Z",
+    "pushed": "2026-12-07T06:09:25Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated yesterday, release v0.9.1, about 640 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.9.1, about 683 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-01T02:08:40Z",
      "tag": "v0.9.1"
     },
-    "stars": 918,
+    "stars": 928,
     "topics": [
      "cae",
      "cfd",
@@ -589,17 +589,17 @@
      "Agents",
      "MCP"
     ],
-    "week": 149,
+    "week": 159,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-10-25T08:09:52Z",
-    "day": 0,
+    "day": 700,
     "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "est": false,
-    "forks": 1876,
+    "forks": 1902,
     "full": "ccch1mneyyy/dsh-Go",
     "home": null,
     "id": "ccch1mneyyy/dsh-go",
@@ -607,14 +607,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-06T07:49:32Z",
+    "pushed": "2026-12-07T08:40:00Z",
     "quickstart": null,
-    "reason": "42 days old with 39,154 stars, +4,572 this week",
+    "reason": "43 days old with 39,854 stars, +5,272 this week",
     "release": {
      "date": "2026-12-05T17:22:01Z",
      "tag": "v1.7.0"
     },
-    "stars": 39154,
+    "stars": 39854,
     "topics": [
      "ai-agent",
      "android-app",
@@ -628,15 +628,15 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 4572,
+    "week": 5272,
     "why": null
    },
    {
     "created": "2026-09-23T16:22:35Z",
-    "day": 0,
+    "day": 367,
     "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "est": false,
-    "forks": 4259,
+    "forks": 4301,
     "full": "yetone/magpie",
     "home": "https://usemagpie.ai",
     "id": "yetone/magpie",
@@ -644,14 +644,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-06T07:41:33Z",
+    "pushed": "2026-12-07T08:13:13Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "74 days old with 46,059 stars, +2,830 this week",
+    "reason": "74 days old with 46,426 stars, +3,197 this week",
     "release": {
-     "date": "2026-12-06T07:48:24Z",
-     "tag": "v0.1.5813"
+     "date": "2026-12-07T08:32:16Z",
+     "tag": "v0.1.5883"
     },
-    "stars": 46059,
+    "stars": 46426,
     "topics": [
      "ai-agents"
     ],
@@ -661,15 +661,15 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 2830,
+    "week": 3197,
     "why": null
    },
    {
     "created": "2026-11-16T12:10:36Z",
-    "day": 0,
+    "day": 317,
     "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
     "est": false,
-    "forks": 1228,
+    "forks": 1256,
     "full": "erkamyaman/rust-anything",
     "home": "https://rustanything.ai",
     "id": "erkamyaman/rust-anything",
@@ -677,14 +677,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-05T22:27:49Z",
+    "pushed": "2026-12-07T08:30:12Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "20 days old with 14,474 stars, +2,912 this week",
+    "reason": "20 days old with 14,791 stars, +3,229 this week",
     "release": {
-     "date": "2026-12-02T14:46:11Z",
-     "tag": "v5.1.1"
+     "date": "2026-12-07T03:52:29Z",
+     "tag": "v5.2.0"
     },
-    "stars": 14474,
+    "stars": 14791,
     "topics": [
      "agent-skills",
      "ffi",
@@ -699,15 +699,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 2912,
+    "week": 3229,
     "why": null
    },
    {
     "created": "2026-10-29T16:15:01Z",
-    "day": 0,
+    "day": 312,
     "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
     "est": false,
-    "forks": 2381,
+    "forks": 2426,
     "full": "JuneYaooo/rea-video",
     "home": "https://www.reavideo.ai/",
     "id": "juneyaooo/rea-video",
@@ -715,14 +715,14 @@
     "license": "Apache-2.0",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-05T03:13:17Z",
+    "pushed": "2026-12-07T05:36:13Z",
     "quickstart": null,
-    "reason": "38 days old with 16,531 stars, +1,959 this week",
+    "reason": "38 days old with 16,843 stars, +2,271 this week",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"
     },
-    "stars": 16531,
+    "stars": 16843,
     "topics": [
      "agent-skills",
      "ai-video",
@@ -737,17 +737,17 @@
      "Coding tools",
      "Multimodal"
     ],
-    "week": 1959,
+    "week": 2271,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 0,
+    "day": 2749,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
-    "forks": 10249,
+    "forks": 10391,
     "full": "stablyai/orca",
     "home": "https://orca.dev",
     "id": "stablyai/orca",
@@ -755,14 +755,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-06T07:48:42Z",
+    "pushed": "2026-12-07T08:37:55Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+13,751 stars this week",
+    "reason": "+16,500 stars this week, +2,749 today",
     "release": {
-     "date": "2026-12-05T07:04:37Z",
-     "tag": "v1.4.291"
+     "date": "2026-12-07T03:19:21Z",
+     "tag": "v1.4.294"
     },
-    "stars": 158847,
+    "stars": 161596,
     "topics": [
      "ghostty",
      "terminal",
@@ -776,15 +776,15 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 13751,
+    "week": 16500,
     "why": null
    },
    {
     "created": "2026-04-14T00:51:32Z",
-    "day": 0,
+    "day": 1071,
     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "est": false,
-    "forks": 118527,
+    "forks": 118671,
     "full": "morluto/rea",
     "home": "https://rea.tools",
     "id": "morluto/rea",
@@ -792,14 +792,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-06T07:48:09Z",
+    "pushed": "2026-12-07T08:37:35Z",
     "quickstart": "npx rea-agents setup",
-    "reason": "+7,405 stars this week",
+    "reason": "+8,476 stars this week, +1,071 today",
     "release": {
      "date": "2026-11-30T04:45:17Z",
      "tag": "rea-agents-7.0.0"
     },
-    "stars": 490751,
+    "stars": 491822,
     "topics": [
      "mcp",
      "agent-skills",
@@ -814,15 +814,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 7405,
+    "week": 8476,
     "why": null
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 0,
+    "day": 665,
     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 11854,
+    "forks": 12155,
     "full": "BaaRai/ARTEX",
     "home": null,
     "id": "baarai/artex",
@@ -830,14 +830,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-06T01:15:57Z",
+    "pushed": "2026-12-07T01:19:50Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "+7,247 stars this week",
+    "reason": "+7,912 stars this week, +665 today",
     "release": {
      "date": "2026-12-01T03:31:36Z",
      "tag": "v0.7.1"
     },
-    "stars": 33012,
+    "stars": 33677,
     "topics": [
      "rea",
      "ai-agents",
@@ -849,15 +849,15 @@
     "uses": [
      "Agents"
     ],
-    "week": 7247,
+    "week": 7912,
     "why": null
    },
    {
     "created": "2026-02-08T23:46:22Z",
-    "day": 0,
+    "day": 1086,
     "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
     "est": false,
-    "forks": 15612,
+    "forks": 15739,
     "full": "pingdotgg/t3code",
     "home": "https://t3.codes",
     "id": "pingdotgg/t3code",
@@ -865,14 +865,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-06T07:48:13Z",
+    "pushed": "2026-12-07T08:40:33Z",
     "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
-    "reason": "+6,628 stars this week",
+    "reason": "+7,714 stars this week, +1,086 today",
     "release": {
      "date": "2026-12-05T20:33:28Z",
      "tag": "v0.1.14"
     },
-    "stars": 90526,
+    "stars": 91612,
     "topics": [
      "agent-orchestration",
      "agents",
@@ -884,20 +884,20 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 6628,
+    "week": 7714,
     "why": null
    }
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-07T00:21:43Z",
+  "as_of": "2026-12-07T08:37:11Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
-    "day": 0,
+    "day": 130,
     "desc": "WebRouter is an open source standard that connects your agent to the web",
     "est": false,
-    "forks": 128,
+    "forks": 129,
     "full": "Nimbleway/webrouter",
     "home": "https://docs.webrouter.net",
     "id": "nimbleway/webrouter",
@@ -905,14 +905,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-06T07:41:42Z",
+    "pushed": "2026-12-07T00:06:55Z",
     "quickstart": "pip install webrouter",
-    "reason": "Small but healthy: updated today, release v0.17.0, about 2,928 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.18.0, about 3,487 new stars a month, Apache-2.0 license",
     "release": {
-     "date": "2026-11-29T14:30:26Z",
-     "tag": "v0.17.0"
+     "date": "2026-12-06T20:55:02Z",
+     "tag": "v0.18.0"
     },
-    "stars": 1583,
+    "stars": 1713,
     "topics": [
      "ai-agents",
      "llm-tools",
@@ -926,15 +926,15 @@
      "Agents",
      "MCP"
     ],
-    "week": 681,
+    "week": 811,
     "why": null
    },
    {
     "created": "2025-03-30T18:33:30Z",
-    "day": 0,
+    "day": 76,
     "desc": "Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.",
     "est": false,
-    "forks": 168,
+    "forks": 174,
     "full": "metadist/synaplan",
     "home": "https://www.synaplan.com",
     "id": "metadist/synaplan",
@@ -942,14 +942,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-05T21:05:33Z",
+    "pushed": "2026-12-07T08:35:20Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated yesterday, release v6.0.0, about 1,281 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v6.1.0, about 1,608 new stars a month, Apache-2.0 license",
     "release": {
-     "date": "2026-11-27T16:23:46Z",
-     "tag": "v6.0.0"
+     "date": "2026-12-06T17:59:17Z",
+     "tag": "v6.1.0"
     },
-    "stars": 1627,
+    "stars": 1703,
     "topics": [
      "chat",
      "php",
@@ -963,15 +963,15 @@
      "Agents",
      "Local & inference"
     ],
-    "week": 298,
+    "week": 374,
     "why": null
    },
    {
     "created": "2025-12-16T05:45:30Z",
-    "day": 0,
+    "day": 35,
     "desc": "open source agent engineering platform: traces, evals, and metrics to debug and improve your AI agents. Integrates with LangGraph, CrewAI, Claude Agent SDK, and more.",
     "est": false,
-    "forks": 312,
+    "forks": 319,
     "full": "chirpz-ai/pandaprobe",
     "home": "https://pandaprobe.com",
     "id": "chirpz-ai/pandaprobe",
@@ -981,12 +981,12 @@
     "permissive": false,
     "pushed": "2026-12-02T02:13:27Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated 4 days ago, release v0.10.0, about 3,268 new stars a month",
+    "reason": "Small but healthy: updated 5 days ago, release v0.10.0, about 3,418 new stars a month",
     "release": {
      "date": "2026-12-02T02:25:43Z",
      "tag": "v0.10.0"
     },
-    "stars": 1934,
+    "stars": 1969,
     "topics": [
      "agent-engineering",
      "agent-evaluation",
@@ -999,12 +999,12 @@
     "uses": [
      "Agents"
     ],
-    "week": 760,
+    "week": 795,
     "why": null
    },
    {
     "created": "2026-10-13T17:56:45Z",
-    "day": 0,
+    "day": 10,
     "desc": "One open-source modeler for structures, heat and fluids, built from scratch in pure Rust: parametric part in, verified results out. Automatic all-hex and tet meshing, our own nonlinear implicit and explicit FEA, heat transfer and lattice Boltzmann CFD — every result checked again",
     "est": false,
     "forks": 138,
@@ -1015,14 +1015,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-05T06:56:58Z",
+    "pushed": "2026-12-07T06:09:25Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated yesterday, release v0.9.1, about 640 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.9.1, about 683 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-01T02:08:40Z",
      "tag": "v0.9.1"
     },
-    "stars": 918,
+    "stars": 928,
     "topics": [
      "cae",
      "cfd",
@@ -1036,17 +1036,17 @@
      "Agents",
      "MCP"
     ],
-    "week": 149,
+    "week": 159,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-10-25T08:09:52Z",
-    "day": 0,
+    "day": 700,
     "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "est": false,
-    "forks": 1876,
+    "forks": 1902,
     "full": "ccch1mneyyy/dsh-Go",
     "home": null,
     "id": "ccch1mneyyy/dsh-go",
@@ -1054,14 +1054,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-06T07:49:32Z",
+    "pushed": "2026-12-07T08:40:00Z",
     "quickstart": null,
-    "reason": "42 days old with 39,154 stars, +4,572 this week",
+    "reason": "43 days old with 39,854 stars, +5,272 this week",
     "release": {
      "date": "2026-12-05T17:22:01Z",
      "tag": "v1.7.0"
     },
-    "stars": 39154,
+    "stars": 39854,
     "topics": [
      "ai-agent",
      "android-app",
@@ -1075,15 +1075,15 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 4572,
+    "week": 5272,
     "why": null
    },
    {
     "created": "2026-09-23T16:22:35Z",
-    "day": 0,
+    "day": 367,
     "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "est": false,
-    "forks": 4259,
+    "forks": 4301,
     "full": "yetone/magpie",
     "home": "https://usemagpie.ai",
     "id": "yetone/magpie",
@@ -1091,14 +1091,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-06T07:41:33Z",
+    "pushed": "2026-12-07T08:13:13Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "74 days old with 46,059 stars, +2,830 this week",
+    "reason": "74 days old with 46,426 stars, +3,197 this week",
     "release": {
-     "date": "2026-12-06T07:48:24Z",
-     "tag": "v0.1.5813"
+     "date": "2026-12-07T08:32:16Z",
+     "tag": "v0.1.5883"
     },
-    "stars": 46059,
+    "stars": 46426,
     "topics": [
      "ai-agents"
     ],
@@ -1108,15 +1108,15 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 2830,
+    "week": 3197,
     "why": null
    },
    {
     "created": "2026-11-16T12:10:36Z",
-    "day": 0,
+    "day": 317,
     "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
     "est": false,
-    "forks": 1228,
+    "forks": 1256,
     "full": "erkamyaman/rust-anything",
     "home": "https://rustanything.ai",
     "id": "erkamyaman/rust-anything",
@@ -1124,14 +1124,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-05T22:27:49Z",
+    "pushed": "2026-12-07T08:30:12Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "20 days old with 14,474 stars, +2,912 this week",
+    "reason": "20 days old with 14,791 stars, +3,229 this week",
     "release": {
-     "date": "2026-12-02T14:46:11Z",
-     "tag": "v5.1.1"
+     "date": "2026-12-07T03:52:29Z",
+     "tag": "v5.2.0"
     },
-    "stars": 14474,
+    "stars": 14791,
     "topics": [
      "agent-skills",
      "ffi",
@@ -1146,15 +1146,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 2912,
+    "week": 3229,
     "why": null
    },
    {
     "created": "2026-10-29T16:15:01Z",
-    "day": 0,
+    "day": 312,
     "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
     "est": false,
-    "forks": 2381,
+    "forks": 2426,
     "full": "JuneYaooo/rea-video",
     "home": "https://www.reavideo.ai/",
     "id": "juneyaooo/rea-video",
@@ -1162,14 +1162,14 @@
     "license": "Apache-2.0",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-05T03:13:17Z",
+    "pushed": "2026-12-07T05:36:13Z",
     "quickstart": null,
-    "reason": "38 days old with 16,531 stars, +1,959 this week",
+    "reason": "38 days old with 16,843 stars, +2,271 this week",
     "release": {
      "date": "2026-11-11T17:48:35Z",
      "tag": "v0.1.0"
     },
-    "stars": 16531,
+    "stars": 16843,
     "topics": [
      "agent-skills",
      "ai-video",
@@ -1184,17 +1184,17 @@
      "Coding tools",
      "Multimodal"
     ],
-    "week": 1959,
+    "week": 2271,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 0,
+    "day": 2749,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
-    "forks": 10249,
+    "forks": 10391,
     "full": "stablyai/orca",
     "home": "https://orca.dev",
     "id": "stablyai/orca",
@@ -1202,14 +1202,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-06T07:48:42Z",
+    "pushed": "2026-12-07T08:37:55Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+13,751 stars this week",
+    "reason": "+16,500 stars this week, +2,749 today",
     "release": {
-     "date": "2026-12-05T07:04:37Z",
-     "tag": "v1.4.291"
+     "date": "2026-12-07T03:19:21Z",
+     "tag": "v1.4.294"
     },
-    "stars": 158847,
+    "stars": 161596,
     "topics": [
      "ghostty",
      "terminal",
@@ -1223,15 +1223,15 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 13751,
+    "week": 16500,
     "why": null
    },
    {
     "created": "2026-04-14T00:51:32Z",
-    "day": 0,
+    "day": 1071,
     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "est": false,
-    "forks": 118527,
+    "forks": 118671,
     "full": "morluto/rea",
     "home": "https://rea.tools",
     "id": "morluto/rea",
@@ -1239,14 +1239,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-06T07:48:09Z",
+    "pushed": "2026-12-07T08:37:35Z",
     "quickstart": "npx rea-agents setup",
-    "reason": "+7,405 stars this week",
+    "reason": "+8,476 stars this week, +1,071 today",
     "release": {
      "date": "2026-11-30T04:45:17Z",
      "tag": "rea-agents-7.0.0"
     },
-    "stars": 490751,
+    "stars": 491822,
     "topics": [
      "mcp",
      "agent-skills",
@@ -1261,15 +1261,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 7405,
+    "week": 8476,
     "why": null
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 0,
+    "day": 665,
     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 11854,
+    "forks": 12155,
     "full": "BaaRai/ARTEX",
     "home": null,
     "id": "baarai/artex",
@@ -1277,14 +1277,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-06T01:15:57Z",
+    "pushed": "2026-12-07T01:19:50Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "+7,247 stars this week",
+    "reason": "+7,912 stars this week, +665 today",
     "release": {
      "date": "2026-12-01T03:31:36Z",
      "tag": "v0.7.1"
     },
-    "stars": 33012,
+    "stars": 33677,
     "topics": [
      "rea",
      "ai-agents",
@@ -1296,15 +1296,15 @@
     "uses": [
      "Agents"
     ],
-    "week": 7247,
+    "week": 7912,
     "why": null
    },
    {
     "created": "2026-02-08T23:46:22Z",
-    "day": 0,
+    "day": 1086,
     "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
     "est": false,
-    "forks": 15612,
+    "forks": 15739,
     "full": "pingdotgg/t3code",
     "home": "https://t3.codes",
     "id": "pingdotgg/t3code",
@@ -1312,14 +1312,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-06T07:48:13Z",
+    "pushed": "2026-12-07T08:40:33Z",
     "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
-    "reason": "+6,628 stars this week",
+    "reason": "+7,714 stars this week, +1,086 today",
     "release": {
      "date": "2026-12-05T20:33:28Z",
      "tag": "v0.1.14"
     },
-    "stars": 90526,
+    "stars": 91612,
     "topics": [
      "agent-orchestration",
      "agents",
@@ -1331,7 +1331,7 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 6628,
+    "week": 7714,
     "why": null
    }
   ]
