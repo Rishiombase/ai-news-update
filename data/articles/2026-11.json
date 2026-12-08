@@ -4973,6 +4973,46 @@
  },
  {
   "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.297,
+   "ai-ml": 0.46,
+   "genai-llm": 1.0,
+   "open-source": 0.332,
+   "robotics": 0.277
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Jingyu Hu",
+    "Haoxuan Cao",
+    "Zeyu Zhang",
+    "Mingju Gao",
+    "Hao Tang"
+   ],
+   "github": "https://github.com/AIGeeksGroup/Code2RSI",
+   "hf_url": "https://huggingface.co/papers/2611.40749",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40749.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-08T23:37:57Z",
+  "focus": "tech",
+  "id": "a2ceabb43c21",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "Generative models have shown promise in constructing interactive world. However, these worlds can appear visually plausible and exhibit desired outcomes without faithfully modeling the underlying physical interactions that produce them. This gap between visual plausibility and satisfaction of task requirements remains a challenge for reliable Real-to-Sim.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
+  "url": "https://arxiv.org/abs/2611.40749"
+ },
+ {
+  "categories": [
    "agents",
    "research"
   ],
@@ -7044,6 +7084,42 @@
   ],
   "title": "Dual-Camera Multi-Reference Smartphone Super-Resolution",
   "url": "https://arxiv.org/abs/2611.41664"
+ },
+ {
+  "categories": [
+   "nlp",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.355,
+   "computer-vision": 0.253,
+   "genai-llm": 0.45,
+   "nlp": 0.964,
+   "open-source": 0.277,
+   "research": 0.283
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Sabber Ahamed"
+   ],
+   "hf_url": "https://huggingface.co/papers/2612.00324",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00324.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-08T23:37:57Z",
+  "focus": "tech",
+  "id": "020e478b4ef7",
+  "kind": "paper",
+  "published": "2026-11-30T00:00:00Z",
+  "score": 26.0,
+  "source_id": "hf-papers",
+  "summary": "I distilled Wav2Nano, a 157 KB speech model with roughly 10,000 times fewer parameters than its WavLM teacher, to estimate vocal affect on iPhone and Android. The model scores how energized, assertive, and positive or negative a voice sounds.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Wav2Nano: A 157 KB Distilled Speech Model for On-Device Vocal Affect Estimation",
+  "url": "https://arxiv.org/abs/2612.00324"
  },
  {
   "categories": [
@@ -16344,14 +16420,14 @@
     "Youngwoon Lee",
     "Ke Li"
    ],
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-11-30T13:56:10Z",
   "focus": "tech",
   "id": "34e854130358",
   "kind": "paper",
   "published": "2026-11-27T16:10:02Z",
-  "score": 20.0,
+  "score": 21.9,
   "source_id": "arxiv",
   "summary": "Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we argue that refining a code policy only on the given task and scenes leaves failures in new scenes or tasks undetected until deployment.",
   "tags": [
@@ -18780,14 +18856,14 @@
    "github": "https://github.com/lee-su-yun/DiVE",
    "hf_url": "https://huggingface.co/papers/2611.36923",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36923.png",
-   "upvotes": 7
+   "upvotes": 8
   },
   "fetched": "2026-12-07T08:37:11Z",
   "focus": "tech",
   "id": "2605a6e36bca",
   "kind": "paper",
   "published": "2026-11-27T00:00:00Z",
-  "score": 42.0,
+  "score": 43.0,
   "source_id": "hf-papers",
   "summary": "Active exploration in cluttered environments is essential for reconstructing occluded 3D scenes, requiring both observation and physical interaction. Existing methods rely on belief maps that indicate where the scene is unresolved but not how each region can be resolved, estimating the gains of viewing and pushing only through costly lookahead or hand-tuned heuristics.",
   "tags": [
@@ -19914,6 +19990,47 @@
  },
  {
   "categories": [
+   "computer-vision",
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.345,
+   "computer-vision": 1.0,
+   "genai-llm": 0.329,
+   "nlp": 0.461,
+   "research": 0.419
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Isaac Chung",
+    "Bolin Pan",
+    "Chen Liang",
+    "Nawal Singh",
+    "Anas Khan",
+    "Daniel Del Castillo Llano"
+   ],
+   "github": "https://github.com/isaac-chung/mcvr",
+   "hf_url": "https://huggingface.co/papers/2611.35666",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35666.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-08T23:37:57Z",
+  "focus": "tech",
+  "id": "ebb537a7a695",
+  "kind": "paper",
+  "published": "2026-11-26T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Video search often ranks videos by a short description that a vision-language model writes before any query arrives, and that description can omit what separates a full match from a near miss. This paper investigates whether splitting the query helps, or whether the system needs richer evidence.",
+  "tags": [
+   "Research"
+  ],
+  "title": "How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost",
+  "url": "https://arxiv.org/abs/2611.35666"
+ },
+ {
+  "categories": [
    "agents",
    "research"
   ],
@@ -20035,6 +20152,43 @@
   ],
   "title": "Entity3R: An End-to-End Entity-Aware Geometric Foundation Model",
   "url": "https://arxiv.org/abs/2611.35909"
+ },
+ {
+  "categories": [
+   "genai-llm",
+   "research"
+  ],
+  "category_scores": {
+   "computer-vision": 0.61,
+   "genai-llm": 1.0,
+   "nlp": 0.313,
+   "research": 0.413
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Qingcheng Zhao",
+    "Karran Pandey",
+    "Or Patashnik",
+    "Karan Singh"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.35512",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35512.png",
+   "upvotes": 0
+  },
+  "fetched": "2026-12-08T23:37:57Z",
+  "focus": "tech",
+  "id": "cb73ce7c7102",
+  "kind": "paper",
+  "published": "2026-11-26T00:00:00Z",
+  "score": 24.0,
+  "source_id": "hf-papers",
+  "summary": "Input prompts to text-to-image models leave many visual choices unspecified, with few ways to explore them. We introduce wizmos (word gizmos): reusable, parameterized controls attached to prompt words, mapping meaningful attribute parameters to corresponding visual changes.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Wizmos: Parameterized Word Gizmos for Multimodal Image Attribute Control",
+  "url": "https://arxiv.org/abs/2611.35512"
  },
  {
   "categories": [
@@ -32887,14 +33041,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2611.34397",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.34397.png",
-   "upvotes": 12
+   "upvotes": 13
   },
   "fetched": "2026-12-08T11:00:03Z",
   "focus": "tech",
   "id": "22f7d4fee307",
   "kind": "paper",
   "published": "2026-11-25T00:00:00Z",
-  "score": 46.2,
+  "score": 46.8,
   "source_id": "hf-papers",
   "summary": "Multi-teacher on-policy distillation (MOPD) integrates separately trained domain specialists into a single unified model. Existing methods focus on refining the distillation procedure while initializing the student from a base model or a multi-domain SFT checkpoint, which leaves capability integration largely to distillation itself.",
   "tags": [
@@ -63761,14 +63915,14 @@
    "github": "https://github.com/RedRoman/Omni-H3",
    "hf_url": "https://huggingface.co/papers/2611.28836",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.28836.png",
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-08T11:00:03Z",
   "focus": "tech",
   "id": "bf99fc41964c",
   "kind": "paper",
   "published": "2026-11-21T00:00:00Z",
-  "score": 33.5,
+  "score": 36.0,
   "source_id": "hf-papers",
   "summary": "Off-the-shelf unified image models such as 33B MiniMax-H3-Image, FLUX.1-Kontext, and Qwen-Image-Edit-2511 synthesize crisp textures yet collapse to 11.33-16.74 dB PSNR across 429 degraded public restoration scenes due to spatial drift, chromatic hallucination, and semantic fabrication.",
   "tags": [
