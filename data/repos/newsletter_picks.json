@@ -443,11 +443,11 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-08T23:37:57Z",
+  "as_of": "2026-12-09T11:39:06Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
-    "day": 25,
+    "day": 36,
     "desc": "WebRouter is an open source standard that connects your agent to the web",
     "est": false,
     "forks": 131,
@@ -458,14 +458,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-08T09:09:58Z",
+    "pushed": "2026-12-09T10:26:54Z",
     "quickstart": "pip install webrouter",
-    "reason": "Small but healthy: updated today, release v0.18.0, about 3,022 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.18.0, about 2,743 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-06T20:55:02Z",
      "tag": "v0.18.0"
     },
-    "stars": 1738,
+    "stars": 1774,
     "topics": [
      "ai-agents",
      "llm-tools",
@@ -479,13 +479,13 @@
      "Agents",
      "MCP"
     ],
-    "week": 703,
+    "week": 638,
     "why": null
    },
    {
     "created": "2025-03-30T18:33:30Z",
-    "day": 93,
-    "desc": "Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.",
+    "day": 1,
+    "desc": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
     "est": false,
     "forks": 182,
     "full": "metadist/synaplan",
@@ -495,14 +495,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-08T11:01:39Z",
+    "pushed": "2026-12-09T11:40:21Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v6.1.0, about 1,827 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v6.1.0, about 1,698 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-06T17:59:17Z",
      "tag": "v6.1.0"
     },
-    "stars": 1796,
+    "stars": 1797,
     "topics": [
      "chat",
      "php",
@@ -516,51 +516,54 @@
      "Agents",
      "Local & inference"
     ],
-    "week": 425,
+    "week": 395,
     "why": null
    },
    {
-    "created": "2026-09-25T03:58:19Z",
-    "day": 39,
-    "desc": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
+    "created": "2025-10-04T22:36:49Z",
+    "day": 1197,
+    "desc": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
     "est": false,
-    "forks": 206,
-    "full": "respanai/respan-gateway",
-    "home": "https://respan.ai/ai-gateway",
-    "id": "respanai/respan-gateway",
-    "lang": "Rust",
-    "license": "Apache-2.0",
+    "forks": 711,
+    "full": "usemoss/moss",
+    "home": "https://moss.dev",
+    "id": "usemoss/moss",
+    "lang": "Python",
+    "license": "BSD-2-Clause",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-07T04:42:40Z",
-    "quickstart": "pip install respan-gateway",
-    "reason": "Small but healthy: updated yesterday, release v0.3.0, about 718 new stars a month, Apache-2.0 license",
+    "pushed": "2026-12-08T02:42:20Z",
+    "quickstart": null,
+    "reason": "Small but healthy: updated yesterday, release v0.17.0, about 5,246 new stars a month, BSD-2-Clause license",
     "release": {
-     "date": "2026-10-25T06:27:24Z",
-     "tag": "v0.3.0"
+     "date": "2026-11-23T18:26:28Z",
+     "tag": "v0.17.0"
     },
-    "stars": 1328,
+    "stars": 2396,
     "topics": [
      "ai-agents",
-     "ai-gateway",
-     "llm-gateway",
-     "llm-proxy",
-     "llmops"
+     "ai-infra",
+     "real-time",
+     "voice-ai",
+     "inference"
     ],
     "unverified": false,
-    "url": "https://github.com/respanai/respan-gateway",
+    "url": "https://github.com/usemoss/moss",
     "uses": [
-     "Agents"
+     "Agents",
+     "RAG",
+     "Local & inference",
+     "Multimodal"
     ],
-    "week": 167,
+    "week": 1220,
     "why": null
    },
    {
     "created": "2026-09-15T03:39:15Z",
-    "day": 317,
+    "day": 193,
     "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
     "est": false,
-    "forks": 524,
+    "forks": 553,
     "full": "agentvivekkumar/dontbemichael",
     "home": "https://dontbemichael.com",
     "id": "agentvivekkumar/dontbemichael",
@@ -568,14 +571,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-07T22:22:35Z",
+    "pushed": "2026-12-08T19:14:18Z",
     "quickstart": "npm install",
-    "reason": "Small but healthy: updated yesterday, release v0.5.4, about 1,363 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.5.5, about 2,184 new stars a month, MIT license",
     "release": {
-     "date": "2026-12-07T22:29:59Z",
-     "tag": "v0.5.4"
+     "date": "2026-12-08T17:26:10Z",
+     "tag": "v0.5.5"
     },
-    "stars": 909,
+    "stars": 1102,
     "topics": [
      "agentic",
      "agentic-ai",
@@ -588,17 +591,17 @@
     "uses": [
      "Agents"
     ],
-    "week": 317,
+    "week": 508,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-10-25T08:09:52Z",
-    "day": 757,
+    "day": 737,
     "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "est": false,
-    "forks": 1933,
+    "forks": 1968,
     "full": "ccch1mneyyy/dsh-Go",
     "home": null,
     "id": "ccch1mneyyy/dsh-go",
@@ -606,14 +609,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-08T11:05:11Z",
+    "pushed": "2026-12-09T11:37:50Z",
     "quickstart": null,
-    "reason": "44 days old with 40,611 stars, +5,060 this week",
+    "reason": "45 days old with 41,348 stars, +5,049 this week",
     "release": {
      "date": "2026-12-05T17:22:01Z",
      "tag": "v1.7.0"
     },
-    "stars": 40611,
+    "stars": 41348,
     "topics": [
      "ai-agent",
      "android-app",
@@ -627,15 +630,15 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 5060,
+    "week": 5049,
     "why": null
    },
    {
     "created": "2026-09-23T16:22:35Z",
-    "day": 387,
+    "day": 336,
     "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "est": false,
-    "forks": 4352,
+    "forks": 4387,
     "full": "yetone/magpie",
     "home": "https://usemagpie.ai",
     "id": "yetone/magpie",
@@ -643,14 +646,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-08T10:58:31Z",
+    "pushed": "2026-12-09T11:26:04Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "76 days old with 46,813 stars, +2,921 this week",
+    "reason": "76 days old with 47,149 stars, +2,705 this week",
     "release": {
-     "date": "2026-12-08T11:00:12Z",
-     "tag": "v0.1.5925"
+     "date": "2026-12-09T10:56:20Z",
+     "tag": "v0.1.6026"
     },
-    "stars": 46813,
+    "stars": 47149,
     "topics": [
      "ai-agents"
     ],
@@ -660,15 +663,50 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 2921,
+    "week": 2705,
+    "why": null
+   },
+   {
+    "created": "2026-10-08T21:14:39Z",
+    "day": 740,
+    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "est": false,
+    "forks": 12752,
+    "full": "BaaRai/ARTEX",
+    "home": null,
+    "id": "baarai/artex",
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "owner_type": "User",
+    "permissive": false,
+    "pushed": "2026-12-08T02:33:57Z",
+    "quickstart": "docker pull ghcr.io/baarai/artex:latest",
+    "reason": "61 days old with 35,258 stars, +6,566 this week",
+    "release": {
+     "date": "2026-12-01T03:31:36Z",
+     "tag": "v0.7.1"
+    },
+    "stars": 35258,
+    "topics": [
+     "rea",
+     "ai-agents",
+     "autonomous-agents",
+     "bug-bounty"
+    ],
+    "unverified": false,
+    "url": "https://github.com/BaaRai/ARTEX",
+    "uses": [
+     "Agents"
+    ],
+    "week": 6566,
     "why": null
    },
    {
     "created": "2026-11-16T12:10:36Z",
-    "day": 303,
+    "day": 396,
     "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
     "est": false,
-    "forks": 1284,
+    "forks": 1322,
     "full": "erkamyaman/rust-anything",
     "home": "https://rustanything.ai",
     "id": "erkamyaman/rust-anything",
@@ -676,14 +714,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-08T10:48:56Z",
+    "pushed": "2026-12-09T11:38:21Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "22 days old with 15,094 stars, +2,918 this week",
+    "reason": "22 days old with 15,490 stars, +2,775 this week",
     "release": {
      "date": "2026-12-07T03:52:29Z",
      "tag": "v5.2.0"
     },
-    "stars": 15094,
+    "stars": 15490,
     "topics": [
      "agent-skills",
      "ffi",
@@ -698,55 +736,17 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 2918,
-    "why": null
-   },
-   {
-    "created": "2026-09-26T10:10:41Z",
-    "day": 406,
-    "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-    "est": false,
-    "forks": 3573,
-    "full": "lemomo-ai/lemo-opuscar",
-    "home": "https://lemomo-ai.github.io/lemo-opuscar/",
-    "id": "lemomo-ai/lemo-opuscar",
-    "lang": "JavaScript",
-    "license": "NOASSERTION",
-    "owner_type": "User",
-    "permissive": false,
-    "pushed": "2026-11-26T09:48:06Z",
-    "quickstart": null,
-    "reason": "73 days old with 26,922 stars, +3,578 this week",
-    "release": {
-     "date": "2026-11-12T08:07:11Z",
-     "tag": "v2.0.0"
-    },
-    "stars": 26922,
-    "topics": [
-     "ai-agents",
-     "ai-video",
-     "animation",
-     "canvas",
-     "creative-coding"
-    ],
-    "unverified": false,
-    "url": "https://github.com/lemomo-ai/lemo-opuscar",
-    "uses": [
-     "Agents",
-     "Coding tools",
-     "Multimodal"
-    ],
-    "week": 3578,
+    "week": 2775,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 3575,
+    "day": 3100,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
-    "forks": 10605,
+    "forks": 10812,
     "full": "stablyai/orca",
     "home": "https://orca.dev",
     "id": "stablyai/orca",
@@ -754,14 +754,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-08T11:05:07Z",
+    "pushed": "2026-12-09T11:38:24Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+17,346 stars this week, +3,575 today",
+    "reason": "+18,541 stars this week, +3,100 today",
     "release": {
-     "date": "2026-12-08T10:23:14Z",
-     "tag": "v1.4.299"
+     "date": "2026-12-09T10:01:32Z",
+     "tag": "v1.4.301"
     },
-    "stars": 165171,
+    "stars": 168271,
     "topics": [
      "ghostty",
      "terminal",
@@ -775,15 +775,49 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 17346,
+    "week": 18541,
+    "why": null
+   },
+   {
+    "created": "2026-11-17T09:07:41Z",
+    "day": 1920,
+    "desc": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheap",
+    "est": false,
+    "forks": 626,
+    "full": "microsoft/FreeHand",
+    "home": "https://microsoft.github.io/FreeHand/",
+    "id": "microsoft/freehand",
+    "lang": "Python",
+    "license": "MIT",
+    "owner_type": "Organization",
+    "permissive": true,
+    "pushed": "2026-12-09T11:41:19Z",
+    "quickstart": "curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh",
+    "reason": "+8,716 stars this week, +1,920 today",
+    "release": null,
+    "stars": 8936,
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "unverified": false,
+    "url": "https://github.com/microsoft/FreeHand",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 8716,
     "why": null
    },
    {
     "created": "2026-04-14T00:51:32Z",
-    "day": 1255,
+    "day": 1150,
     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "est": false,
-    "forks": 118871,
+    "forks": 119062,
     "full": "morluto/rea",
     "home": "https://rea.tools",
     "id": "morluto/rea",
@@ -791,14 +825,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-08T11:03:35Z",
+    "pushed": "2026-12-09T11:42:46Z",
     "quickstart": "npx rea-agents setup",
-    "reason": "+7,978 stars this week, +1,255 today",
+    "reason": "+8,019 stars this week, +1,150 today",
     "release": {
      "date": "2026-11-30T04:45:17Z",
      "tag": "rea-agents-7.0.0"
     },
-    "stars": 493077,
+    "stars": 494227,
     "topics": [
      "mcp",
      "agent-skills",
@@ -813,15 +847,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 7978,
+    "week": 8019,
     "why": null
    },
    {
     "created": "2026-02-08T23:46:22Z",
-    "day": 1348,
+    "day": 1141,
     "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
     "est": false,
-    "forks": 15905,
+    "forks": 16074,
     "full": "pingdotgg/t3code",
     "home": "https://t3.codes",
     "id": "pingdotgg/t3code",
@@ -829,14 +863,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-08T11:04:54Z",
+    "pushed": "2026-12-09T11:42:29Z",
     "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
-    "reason": "+7,665 stars this week, +1,348 today",
+    "reason": "+7,742 stars this week, +1,141 today",
     "release": {
      "date": "2026-12-08T03:12:50Z",
      "tag": "v0.1.15"
     },
-    "stars": 92960,
+    "stars": 94101,
     "topics": [
      "agent-orchestration",
      "agents",
@@ -848,52 +882,17 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 7665,
-    "why": null
-   },
-   {
-    "created": "2026-10-08T21:14:39Z",
-    "day": 841,
-    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "est": false,
-    "forks": 12468,
-    "full": "BaaRai/ARTEX",
-    "home": null,
-    "id": "baarai/artex",
-    "lang": "Go",
-    "license": "AGPL-3.0",
-    "owner_type": "User",
-    "permissive": false,
-    "pushed": "2026-12-08T02:33:57Z",
-    "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "+7,264 stars this week, +841 today",
-    "release": {
-     "date": "2026-12-01T03:31:36Z",
-     "tag": "v0.7.1"
-    },
-    "stars": 34518,
-    "topics": [
-     "rea",
-     "ai-agents",
-     "autonomous-agents",
-     "bug-bounty"
-    ],
-    "unverified": false,
-    "url": "https://github.com/BaaRai/ARTEX",
-    "uses": [
-     "Agents"
-    ],
-    "week": 7264,
+    "week": 7742,
     "why": null
    }
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-08T23:37:57Z",
+  "as_of": "2026-12-09T11:39:06Z",
   "gems": [
    {
     "created": "2026-10-08T19:24:10Z",
-    "day": 25,
+    "day": 36,
     "desc": "WebRouter is an open source standard that connects your agent to the web",
     "est": false,
     "forks": 131,
@@ -904,14 +903,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-08T09:09:58Z",
+    "pushed": "2026-12-09T10:26:54Z",
     "quickstart": "pip install webrouter",
-    "reason": "Small but healthy: updated today, release v0.18.0, about 3,022 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.18.0, about 2,743 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-06T20:55:02Z",
      "tag": "v0.18.0"
     },
-    "stars": 1738,
+    "stars": 1774,
     "topics": [
      "ai-agents",
      "llm-tools",
@@ -925,13 +924,13 @@
      "Agents",
      "MCP"
     ],
-    "week": 703,
+    "week": 638,
     "why": null
    },
    {
     "created": "2025-03-30T18:33:30Z",
-    "day": 93,
-    "desc": "Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side, with the cost on every answer.",
+    "day": 1,
+    "desc": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
     "est": false,
     "forks": 182,
     "full": "metadist/synaplan",
@@ -941,14 +940,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-08T11:01:39Z",
+    "pushed": "2026-12-09T11:40:21Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v6.1.0, about 1,827 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v6.1.0, about 1,698 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-06T17:59:17Z",
      "tag": "v6.1.0"
     },
-    "stars": 1796,
+    "stars": 1797,
     "topics": [
      "chat",
      "php",
@@ -962,51 +961,54 @@
      "Agents",
      "Local & inference"
     ],
-    "week": 425,
+    "week": 395,
     "why": null
    },
    {
-    "created": "2026-09-25T03:58:19Z",
-    "day": 39,
-    "desc": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
+    "created": "2025-10-04T22:36:49Z",
+    "day": 1197,
+    "desc": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
     "est": false,
-    "forks": 206,
-    "full": "respanai/respan-gateway",
-    "home": "https://respan.ai/ai-gateway",
-    "id": "respanai/respan-gateway",
-    "lang": "Rust",
-    "license": "Apache-2.0",
+    "forks": 711,
+    "full": "usemoss/moss",
+    "home": "https://moss.dev",
+    "id": "usemoss/moss",
+    "lang": "Python",
+    "license": "BSD-2-Clause",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-07T04:42:40Z",
-    "quickstart": "pip install respan-gateway",
-    "reason": "Small but healthy: updated yesterday, release v0.3.0, about 718 new stars a month, Apache-2.0 license",
+    "pushed": "2026-12-08T02:42:20Z",
+    "quickstart": null,
+    "reason": "Small but healthy: updated yesterday, release v0.17.0, about 5,246 new stars a month, BSD-2-Clause license",
     "release": {
-     "date": "2026-10-25T06:27:24Z",
-     "tag": "v0.3.0"
+     "date": "2026-11-23T18:26:28Z",
+     "tag": "v0.17.0"
     },
-    "stars": 1328,
+    "stars": 2396,
     "topics": [
      "ai-agents",
-     "ai-gateway",
-     "llm-gateway",
-     "llm-proxy",
-     "llmops"
+     "ai-infra",
+     "real-time",
+     "voice-ai",
+     "inference"
     ],
     "unverified": false,
-    "url": "https://github.com/respanai/respan-gateway",
+    "url": "https://github.com/usemoss/moss",
     "uses": [
-     "Agents"
+     "Agents",
+     "RAG",
+     "Local & inference",
+     "Multimodal"
     ],
-    "week": 167,
+    "week": 1220,
     "why": null
    },
    {
     "created": "2026-09-15T03:39:15Z",
-    "day": 317,
+    "day": 193,
     "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
     "est": false,
-    "forks": 524,
+    "forks": 553,
     "full": "agentvivekkumar/dontbemichael",
     "home": "https://dontbemichael.com",
     "id": "agentvivekkumar/dontbemichael",
@@ -1014,14 +1016,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-07T22:22:35Z",
+    "pushed": "2026-12-08T19:14:18Z",
     "quickstart": "npm install",
-    "reason": "Small but healthy: updated yesterday, release v0.5.4, about 1,363 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.5.5, about 2,184 new stars a month, MIT license",
     "release": {
-     "date": "2026-12-07T22:29:59Z",
-     "tag": "v0.5.4"
+     "date": "2026-12-08T17:26:10Z",
+     "tag": "v0.5.5"
     },
-    "stars": 909,
+    "stars": 1102,
     "topics": [
      "agentic",
      "agentic-ai",
@@ -1034,17 +1036,17 @@
     "uses": [
      "Agents"
     ],
-    "week": 317,
+    "week": 508,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-10-25T08:09:52Z",
-    "day": 757,
+    "day": 737,
     "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "est": false,
-    "forks": 1933,
+    "forks": 1968,
     "full": "ccch1mneyyy/dsh-Go",
     "home": null,
     "id": "ccch1mneyyy/dsh-go",
@@ -1052,14 +1054,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-08T11:05:11Z",
+    "pushed": "2026-12-09T11:37:50Z",
     "quickstart": null,
-    "reason": "44 days old with 40,611 stars, +5,060 this week",
+    "reason": "45 days old with 41,348 stars, +5,049 this week",
     "release": {
      "date": "2026-12-05T17:22:01Z",
      "tag": "v1.7.0"
     },
-    "stars": 40611,
+    "stars": 41348,
     "topics": [
      "ai-agent",
      "android-app",
@@ -1073,15 +1075,15 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 5060,
+    "week": 5049,
     "why": null
    },
    {
     "created": "2026-09-23T16:22:35Z",
-    "day": 387,
+    "day": 336,
     "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "est": false,
-    "forks": 4352,
+    "forks": 4387,
     "full": "yetone/magpie",
     "home": "https://usemagpie.ai",
     "id": "yetone/magpie",
@@ -1089,14 +1091,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-08T10:58:31Z",
+    "pushed": "2026-12-09T11:26:04Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "76 days old with 46,813 stars, +2,921 this week",
+    "reason": "76 days old with 47,149 stars, +2,705 this week",
     "release": {
-     "date": "2026-12-08T11:00:12Z",
-     "tag": "v0.1.5925"
+     "date": "2026-12-09T10:56:20Z",
+     "tag": "v0.1.6026"
     },
-    "stars": 46813,
+    "stars": 47149,
     "topics": [
      "ai-agents"
     ],
@@ -1106,15 +1108,50 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 2921,
+    "week": 2705,
+    "why": null
+   },
+   {
+    "created": "2026-10-08T21:14:39Z",
+    "day": 740,
+    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "est": false,
+    "forks": 12752,
+    "full": "BaaRai/ARTEX",
+    "home": null,
+    "id": "baarai/artex",
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "owner_type": "User",
+    "permissive": false,
+    "pushed": "2026-12-08T02:33:57Z",
+    "quickstart": "docker pull ghcr.io/baarai/artex:latest",
+    "reason": "61 days old with 35,258 stars, +6,566 this week",
+    "release": {
+     "date": "2026-12-01T03:31:36Z",
+     "tag": "v0.7.1"
+    },
+    "stars": 35258,
+    "topics": [
+     "rea",
+     "ai-agents",
+     "autonomous-agents",
+     "bug-bounty"
+    ],
+    "unverified": false,
+    "url": "https://github.com/BaaRai/ARTEX",
+    "uses": [
+     "Agents"
+    ],
+    "week": 6566,
     "why": null
    },
    {
     "created": "2026-11-16T12:10:36Z",
-    "day": 303,
+    "day": 396,
     "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
     "est": false,
-    "forks": 1284,
+    "forks": 1322,
     "full": "erkamyaman/rust-anything",
     "home": "https://rustanything.ai",
     "id": "erkamyaman/rust-anything",
@@ -1122,14 +1159,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-08T10:48:56Z",
+    "pushed": "2026-12-09T11:38:21Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "22 days old with 15,094 stars, +2,918 this week",
+    "reason": "22 days old with 15,490 stars, +2,775 this week",
     "release": {
      "date": "2026-12-07T03:52:29Z",
      "tag": "v5.2.0"
     },
-    "stars": 15094,
+    "stars": 15490,
     "topics": [
      "agent-skills",
      "ffi",
@@ -1144,55 +1181,17 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 2918,
-    "why": null
-   },
-   {
-    "created": "2026-09-26T10:10:41Z",
-    "day": 406,
-    "desc": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-    "est": false,
-    "forks": 3573,
-    "full": "lemomo-ai/lemo-opuscar",
-    "home": "https://lemomo-ai.github.io/lemo-opuscar/",
-    "id": "lemomo-ai/lemo-opuscar",
-    "lang": "JavaScript",
-    "license": "NOASSERTION",
-    "owner_type": "User",
-    "permissive": false,
-    "pushed": "2026-11-26T09:48:06Z",
-    "quickstart": null,
-    "reason": "73 days old with 26,922 stars, +3,578 this week",
-    "release": {
-     "date": "2026-11-12T08:07:11Z",
-     "tag": "v2.0.0"
-    },
-    "stars": 26922,
-    "topics": [
-     "ai-agents",
-     "ai-video",
-     "animation",
-     "canvas",
-     "creative-coding"
-    ],
-    "unverified": false,
-    "url": "https://github.com/lemomo-ai/lemo-opuscar",
-    "uses": [
-     "Agents",
-     "Coding tools",
-     "Multimodal"
-    ],
-    "week": 3578,
+    "week": 2775,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 3575,
+    "day": 3100,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
-    "forks": 10605,
+    "forks": 10812,
     "full": "stablyai/orca",
     "home": "https://orca.dev",
     "id": "stablyai/orca",
@@ -1200,14 +1199,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-08T11:05:07Z",
+    "pushed": "2026-12-09T11:38:24Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+17,346 stars this week, +3,575 today",
+    "reason": "+18,541 stars this week, +3,100 today",
     "release": {
-     "date": "2026-12-08T10:23:14Z",
-     "tag": "v1.4.299"
+     "date": "2026-12-09T10:01:32Z",
+     "tag": "v1.4.301"
     },
-    "stars": 165171,
+    "stars": 168271,
     "topics": [
      "ghostty",
      "terminal",
@@ -1221,15 +1220,49 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 17346,
+    "week": 18541,
+    "why": null
+   },
+   {
+    "created": "2026-11-17T09:07:41Z",
+    "day": 1920,
+    "desc": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheap",
+    "est": false,
+    "forks": 626,
+    "full": "microsoft/FreeHand",
+    "home": "https://microsoft.github.io/FreeHand/",
+    "id": "microsoft/freehand",
+    "lang": "Python",
+    "license": "MIT",
+    "owner_type": "Organization",
+    "permissive": true,
+    "pushed": "2026-12-09T11:41:19Z",
+    "quickstart": "curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh",
+    "reason": "+8,716 stars this week, +1,920 today",
+    "release": null,
+    "stars": 8936,
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "unverified": false,
+    "url": "https://github.com/microsoft/FreeHand",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 8716,
     "why": null
    },
    {
     "created": "2026-04-14T00:51:32Z",
-    "day": 1255,
+    "day": 1150,
     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
     "est": false,
-    "forks": 118871,
+    "forks": 119062,
     "full": "morluto/rea",
     "home": "https://rea.tools",
     "id": "morluto/rea",
@@ -1237,14 +1270,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-08T11:03:35Z",
+    "pushed": "2026-12-09T11:42:46Z",
     "quickstart": "npx rea-agents setup",
-    "reason": "+7,978 stars this week, +1,255 today",
+    "reason": "+8,019 stars this week, +1,150 today",
     "release": {
      "date": "2026-11-30T04:45:17Z",
      "tag": "rea-agents-7.0.0"
     },
-    "stars": 493077,
+    "stars": 494227,
     "topics": [
      "mcp",
      "agent-skills",
@@ -1259,15 +1292,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 7978,
+    "week": 8019,
     "why": null
    },
    {
     "created": "2026-02-08T23:46:22Z",
-    "day": 1348,
+    "day": 1141,
     "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
     "est": false,
-    "forks": 15905,
+    "forks": 16074,
     "full": "pingdotgg/t3code",
     "home": "https://t3.codes",
     "id": "pingdotgg/t3code",
@@ -1275,14 +1308,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-08T11:04:54Z",
+    "pushed": "2026-12-09T11:42:29Z",
     "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
-    "reason": "+7,665 stars this week, +1,348 today",
+    "reason": "+7,742 stars this week, +1,141 today",
     "release": {
      "date": "2026-12-08T03:12:50Z",
      "tag": "v0.1.15"
     },
-    "stars": 92960,
+    "stars": 94101,
     "topics": [
      "agent-orchestration",
      "agents",
@@ -1294,42 +1327,7 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 7665,
-    "why": null
-   },
-   {
-    "created": "2026-10-08T21:14:39Z",
-    "day": 841,
-    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "est": false,
-    "forks": 12468,
-    "full": "BaaRai/ARTEX",
-    "home": null,
-    "id": "baarai/artex",
-    "lang": "Go",
-    "license": "AGPL-3.0",
-    "owner_type": "User",
-    "permissive": false,
-    "pushed": "2026-12-08T02:33:57Z",
-    "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "+7,264 stars this week, +841 today",
-    "release": {
-     "date": "2026-12-01T03:31:36Z",
-     "tag": "v0.7.1"
-    },
-    "stars": 34518,
-    "topics": [
-     "rea",
-     "ai-agents",
-     "autonomous-agents",
-     "bug-bounty"
-    ],
-    "unverified": false,
-    "url": "https://github.com/BaaRai/ARTEX",
-    "uses": [
-     "Agents"
-    ],
-    "week": 7264,
+    "week": 7742,
     "why": null
    }
   ]
