@@ -6707,14 +6707,14 @@
    "github": "https://github.com/Carlofkl/MoI-Bench",
    "hf_url": "https://huggingface.co/papers/2610.37599",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2610.37599.png",
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-09T11:39:06Z",
   "focus": "tech",
   "id": "2166b89a9841",
   "kind": "paper",
   "published": "2026-11-30T00:00:00Z",
-  "score": 27.0,
+  "score": 33.0,
   "source_id": "hf-papers",
   "summary": "Developing on-device image models requires considering practical user needs, task types and device resource constraints. However, existing benchmarks provide limited guidance on identifying capability gaps between on-device models and server-side models. We introduce MoI-Bench, a benchmark grounded in mobile user needs, comprising 64 subtasks and 1150 samples.",
   "tags": [
@@ -8247,14 +8247,14 @@
     "Jiajun Liu",
     "King Hang Wong"
    ],
-   "upvotes": 17
+   "upvotes": 19
   },
   "fetched": "2026-12-01T05:52:57Z",
   "focus": "tech",
   "id": "9937d2e70e04",
   "kind": "paper",
   "published": "2026-11-29T16:03:25Z",
-  "score": 35.0,
+  "score": 35.9,
   "source_id": "arxiv",
   "summary": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence.",
   "tags": [
@@ -11678,6 +11678,45 @@
  },
  {
   "categories": [
+   "research",
+   "agents"
+  ],
+  "category_scores": {
+   "agents": 0.895,
+   "ai-ml": 0.316,
+   "genai-llm": 0.269,
+   "research": 0.91,
+   "security": 0.45
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Zhengyang Shan",
+    "Heming Liu",
+    "Michael Lee",
+    "Max Fenkell",
+    "Udari Madhushani Sehwag"
+   ],
+   "hf_url": "https://huggingface.co/papers/2611.40052",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40052.png",
+   "upvotes": 2
+  },
+  "fetched": "2026-12-10T03:17:20Z",
+  "focus": "tech",
+  "id": "223794ac2640",
+  "kind": "paper",
+  "published": "2026-11-29T00:00:00Z",
+  "score": 33.5,
+  "source_id": "hf-papers",
+  "summary": "AI monitoring is typically treated as either a control problem, where concerning behavior triggers intervention, or a diagnostic problem of detecting suspicious behavior. Passive monitoring may detect harm only after it occurs, while hard intervention can disrupt legitimate work. We propose interactive monitoring, where a monitor questions an agent during execution without taking control.",
+  "tags": [
+   "Research"
+  ],
+  "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+  "url": "https://arxiv.org/abs/2611.40052"
+ },
+ {
+  "categories": [
    "genai-llm",
    "research"
   ],
@@ -12671,14 +12710,14 @@
    "github": "https://github.com/ShaelynZ/gaublend",
    "hf_url": "https://huggingface.co/papers/2611.38753",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.38753.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-09T11:39:06Z",
   "focus": "tech",
   "id": "d8bbefc78b9d",
   "kind": "paper",
   "published": "2026-11-28T00:00:00Z",
-  "score": 37.9,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "One-shot animatable head avatar reconstruction aims to reconstruct a 3D head from a single image and animate it under novel motions. Although recent feed-forward methods have advanced the field with large regression-based transformers, it remains challenging to efficiently model detailed, expression-dependent appearance from a single input image.",
   "tags": [
@@ -59736,14 +59775,14 @@
    "github": "https://github.com/jinsong8/RVGR",
    "hf_url": "https://huggingface.co/papers/2612.11792",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11792.png",
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-09T11:39:06Z",
   "focus": "tech",
   "id": "232351092e11",
   "kind": "paper",
   "published": "2026-11-22T00:00:00Z",
-  "score": 32.0,
+  "score": 35.5,
   "source_id": "hf-papers",
   "summary": "Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate.",
   "tags": [
