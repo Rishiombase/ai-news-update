@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-12T05:57:16Z",
+  "as_of": "2026-12-12T22:26:13Z",
   "gems": [
    {
     "created": "2026-09-15T03:39:15Z",
@@ -496,7 +496,7 @@
     "permissive": true,
     "pushed": "2026-12-09T05:57:42Z",
     "quickstart": "pip install respan-gateway",
-    "reason": "Small but healthy: updated 2 days ago, release v0.3.0, about 782 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated 3 days ago, release v0.3.0, about 782 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-10-25T06:27:24Z",
      "tag": "v0.3.0"
@@ -608,7 +608,7 @@
     "permissive": true,
     "pushed": "2026-12-12T05:59:32Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "79 days old with 47,967 stars, +2,137 this week",
+    "reason": "80 days old with 47,967 stars, +2,137 this week",
     "release": {
      "date": "2026-12-12T05:59:43Z",
      "tag": "v0.1.6291"
@@ -641,7 +641,7 @@
     "permissive": false,
     "pushed": "2026-12-12T03:52:47Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "64 days old with 38,296 stars, +5,876 this week",
+    "reason": "65 days old with 38,296 stars, +5,876 this week",
     "release": {
      "date": "2026-12-01T03:31:36Z",
      "tag": "v0.7.1"
@@ -676,7 +676,7 @@
     "permissive": true,
     "pushed": "2026-12-11T20:23:18Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "25 days old with 16,217 stars, +2,081 this week",
+    "reason": "26 days old with 16,217 stars, +2,081 this week",
     "release": {
      "date": "2026-12-10T18:50:29Z",
      "tag": "v5.3.1"
@@ -714,7 +714,7 @@
     "permissive": false,
     "pushed": "2026-11-26T09:48:06Z",
     "quickstart": null,
-    "reason": "76 days old with 28,572 stars, +2,937 this week",
+    "reason": "77 days old with 28,572 stars, +2,937 this week",
     "release": {
      "date": "2026-11-12T08:07:11Z",
      "tag": "v2.0.0"
@@ -885,7 +885,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-12T05:57:16Z",
+  "as_of": "2026-12-12T22:26:13Z",
   "gems": [
    {
     "created": "2026-09-15T03:39:15Z",
@@ -938,7 +938,7 @@
     "permissive": true,
     "pushed": "2026-12-09T05:57:42Z",
     "quickstart": "pip install respan-gateway",
-    "reason": "Small but healthy: updated 2 days ago, release v0.3.0, about 782 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated 3 days ago, release v0.3.0, about 782 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-10-25T06:27:24Z",
      "tag": "v0.3.0"
@@ -1050,7 +1050,7 @@
     "permissive": true,
     "pushed": "2026-12-12T05:59:32Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "79 days old with 47,967 stars, +2,137 this week",
+    "reason": "80 days old with 47,967 stars, +2,137 this week",
     "release": {
      "date": "2026-12-12T05:59:43Z",
      "tag": "v0.1.6291"
@@ -1083,7 +1083,7 @@
     "permissive": false,
     "pushed": "2026-12-12T03:52:47Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "64 days old with 38,296 stars, +5,876 this week",
+    "reason": "65 days old with 38,296 stars, +5,876 this week",
     "release": {
      "date": "2026-12-01T03:31:36Z",
      "tag": "v0.7.1"
@@ -1118,7 +1118,7 @@
     "permissive": true,
     "pushed": "2026-12-11T20:23:18Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "25 days old with 16,217 stars, +2,081 this week",
+    "reason": "26 days old with 16,217 stars, +2,081 this week",
     "release": {
      "date": "2026-12-10T18:50:29Z",
      "tag": "v5.3.1"
@@ -1156,7 +1156,7 @@
     "permissive": false,
     "pushed": "2026-11-26T09:48:06Z",
     "quickstart": null,
-    "reason": "76 days old with 28,572 stars, +2,937 this week",
+    "reason": "77 days old with 28,572 stars, +2,937 this week",
     "release": {
      "date": "2026-11-12T08:07:11Z",
      "tag": "v2.0.0"
