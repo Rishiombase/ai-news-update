@@ -728,3 +728,20 @@ button.cov__row:hover .cov__label { text-decoration: underline; }
 .jobs-pfcard p { margin: 0; font-size: var(--fs-sm); color: var(--ink-2); line-height: 1.5; }
 .jobs-pfbar { margin: 2px 0 4px; padding-left: 18px; font-size: var(--fs-xs); color: var(--ink-2); display: grid; gap: 4px; }
 .tag--ok { background: rgba(14, 159, 110, 0.12); color: #0A7A55; }
+.jobs-cat-sec { margin-top: 26px; }
+.jobs-cat-sec:first-child { margin-top: 10px; }
+.jobs-cat-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--rule); }
+.jobs-cat-head h2 { margin: 0; font-family: var(--serif); font-size: 1.45rem; display: flex; align-items: center; gap: 8px; }
+.jobs-cat-head h2 .count { font-family: var(--sans); font-size: 0.78rem; font-weight: 800; padding: 2px 9px; border-radius: 999px; background: rgba(91, 61, 245, 0.1); color: var(--brand-ink); }
+.jobs-cat-head p { margin: 4px 0 0; font-size: var(--fs-sm); color: var(--slate); }
+.jobs-seniority { display: inline-block; margin-top: 4px; font-size: var(--fs-xs); font-weight: 600; color: var(--slate); }
+.jobs-expand-btn { padding: 8px 14px; font-size: var(--fs-xs); }
+.jobs-expand-btn[aria-pressed="true"] { background: var(--grad); color: #fff; border-color: transparent; }
+.jobs-details { border-top: 1px solid var(--rule); padding-top: 8px; font-size: var(--fs-xs); }
+.jobs-details summary { cursor: pointer; font-weight: 700; color: var(--brand-ink); list-style: none; display: flex; align-items: center; justify-content: space-between; padding: 3px 0; }
+.jobs-details summary::-webkit-details-marker { display: none; }
+.jobs-details summary::after { content: "+"; font-size: 1rem; font-weight: 800; line-height: 1; }
+.jobs-details[open] summary::after { content: "−"; }
+.jobs-details__body { display: grid; gap: 10px; padding-top: 10px; }
+.jobs-dlist { margin: 0; padding-left: 17px; display: grid; gap: 4px; color: var(--ink-2); line-height: 1.48; }
+.jobs-cpath { margin: 0; color: var(--ink); font-weight: 600; line-height: 1.45; }
