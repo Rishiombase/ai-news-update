@@ -1747,7 +1747,7 @@ main.addEventListener("click", (e) => { if (current?.name === "skills") current.
 const JOB_SAVED_KEY = "gap-saved-jobs";
 const loadJobSaved = () => { try { return JSON.parse(localStorage.getItem(JOB_SAVED_KEY) || "{}"); } catch (e) { return {}; } };
 const writeJobSaved = (o) => { try { localStorage.setItem(JOB_SAVED_KEY, JSON.stringify(o)); return true; } catch (e) { return false; } };
-const isGlobalRemote = (it) => it.region === "remote" && !/\b(united states|usa only|us only|u\.s\.|north america|canada|brazil|latam|europe only|poland|spain|germany|uk only|united kingdom)\b/i.test(it.work_mode || it.location || "");
+const isGlobalRemote = (it) => !!it.is_remote;
 
 const JobsPortalView = {
   async mount(params) {
@@ -1759,16 +1759,16 @@ const JobsPortalView = {
 
     main.innerHTML = `
       <header class="page-head">
-        <span class="jobs-eyebrow">LIVE JOB PORTAL &middot; REFRESHED ${esc(relTime(d.last_fetch || d.generated))}</span>
-        <h1>Remote &amp; India AI &amp; Data Jobs</h1>
-        <p>Actively open, high-paying Global Remote roles and top-package India openings—pulled directly from company ATS boards (OpenAI, Anthropic, Databricks, Stripe, Sarvam, Cohere, LangChain, Zscaler) and global remote job boards. <a href="#/skills" class="jobs-dlink" style="font-size:inherit">View Skills &amp; Package Analytics &rarr;</a></p>
+        <span class="jobs-eyebrow">LIVE JOB PORTAL &middot; INDIA ELIGIBLE &middot; REFRESHED ${esc(relTime(d.last_fetch || d.generated))}</span>
+        <h1>Remote (Open to India) &amp; India AI Jobs</h1>
+        <p>Every role here can be worked from India—either <strong>Worldwide / APAC Remote</strong> openings or <strong>India-based</strong> high-package roles (Bengaluru, Hyderabad, Pune, Delhi NCR, Mumbai, Remote India) sourced directly from company ATS boards and remote boards. <a href="#/skills" class="jobs-dlink" style="font-size:inherit">View Skills &amp; Package Analytics &rarr;</a></p>
       </header>
 
       <section class="jp-stats" aria-label="Live job counts">
-        <div class="box jp-stat"><b>${st.total || items.length}</b><span>Active AI &amp; Data roles</span></div>
-        <div class="box jp-stat"><b>${st.remote || 0}</b><span>Remote openings</span></div>
-        <div class="box jp-stat"><b>${globalRemCount}</b><span>Worldwide / Anywhere</span></div>
-        <div class="box jp-stat"><b>${st.india || 0}</b><span>India openings</span></div>
+        <div class="box jp-stat"><b>${st.total || items.length}</b><span>India-eligible AI roles</span></div>
+        <div class="box jp-stat"><b>${st.remote || 0}</b><span>Remote (open to India)</span></div>
+        <div class="box jp-stat"><b>${st.india || 0}</b><span>India locations</span></div>
+        <div class="box jp-stat"><b>${st.companies || 0}</b><span>Hiring companies</span></div>
         <div class="box jp-stat"><b>${st.with_salary || 0}</b><span>With listed salary</span></div>
         <div class="box jp-stat"><b>${st.this_week || 0}</b><span>Posted / updated 7d</span></div>
       </section>
@@ -1834,11 +1834,10 @@ const JobsPortalView = {
     const saved = loadJobSaved();
 
     const tabs = [
-      ["all", "All Jobs", items.length],
-      ["global", "\u{1F30D} Worldwide Remote", items.filter(isGlobalRemote).length],
-      ["remote", "\u{1F30E} All Remote", items.filter((x) => x.is_remote).length],
-      ["india", "\u{1F1EE}\u{1F1F3} India High-Package", items.filter((x) => x.region === "india").length],
-      ["salary", "\u{1F4B0} Salary Listed", items.filter((x) => !!x.salary).length],
+      ["all", "All India-Eligible", items.length],
+      ["remote", "\u{1F30D} Remote (Open to India)", items.filter((x) => x.is_remote).length],
+      ["india", "\u{1F1EE}\u{1F1F3} India Locations", items.filter((x) => x.region === "india").length],
+      ...(items.some((x) => !!x.salary) ? [["salary", "\u{1F4B0} Salary Listed", items.filter((x) => !!x.salary).length]] : []),
       ["saved", "\u{1F516} Saved", Object.keys(saved).length],
     ];
     main.querySelector("#jptabs").innerHTML = tabs.map(([k, l, n]) => `<button type="button" role="tab" data-scope="${k}" aria-selected="${k === p.scope}">${esc(l)} <span class="count">${n}</span></button>`).join("");

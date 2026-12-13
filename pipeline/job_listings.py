@@ -46,6 +46,15 @@ GREENHOUSE_BOARDS = [
     ("stripe", "Stripe", True),
     ("coinbase", "Coinbase", True),
     ("airbnb", "Airbnb", True),
+    ("canonical", "Canonical", True),
+    ("inmobi", "InMobi", True),
+    ("druva", "Druva", True),
+    ("celonis", "Celonis", True),
+    ("okta", "Okta", True),
+    ("twilio", "Twilio", True),
+    ("samsara", "Samsara", True),
+    ("mixpanel", "Mixpanel", True),
+    ("cockroachlabs", "Cockroach Labs", True),
 ]
 
 ASHBY_BOARDS = [
@@ -65,6 +74,11 @@ ASHBY_BOARDS = [
     ("abridge", "Abridge", True),
     ("writer", "Writer", True),
     ("cognition", "Cognition", True),
+    ("composio", "Composio", True),
+    ("deepgram", "Deepgram", True),
+    ("zapier", "Zapier", True),
+    ("temporal", "Temporal", True),
+    ("anyscale", "Anyscale", True),
 ]
 
 _INDIA_RE = re.compile(
@@ -72,17 +86,39 @@ _INDIA_RE = re.compile(
     re.I,
 )
 _REMOTE_RE = re.compile(r"\b(remote|anywhere|worldwide|distributed|work from home|wfh)\b", re.I)
-_GLOBAL_REMOTE_RE = re.compile(r"\b(worldwide|anywhere|global|international|all countries|remote\s*-\s*global)\b", re.I)
+_GLOBAL_REMOTE_RE = re.compile(r"\b(worldwide|anywhere|global|international|all countries|apac|asia)\b", re.I)
+_EXCLUDED_LOC_RE = re.compile(
+    r"\b(united states|usa|u\.s\.|us only|north america|americas|amer\b|canada|latam|"
+    r"brazil|mexico|argentina|chile|colombia|emea|europe|eu\b|united kingdom|uk\b|"
+    r"england|germany|france|spain|poland|netherlands|ireland|australia|new zealand|"
+    r"singapore|japan|korea|california|new york|texas|washington|seattle|austin|"
+    r"chicago|boston|san francisco|mountain view|london|paris|munich|berlin|toronto|dublin)\b",
+    re.I,
+)
+_EXCLUDED_DESC_RE = re.compile(
+    r"(must be (?:located|based|residing|authorized to work) in (?:the )?(?:united states|u\.s\.|us\b|canada|uk|europe|eu\b|emea|north america)|"
+    r"u\.?s\.? (?:citizenship|citizen|work authorization|residents? only|weekends)|"
+    r"us\s*-\s*remote eligible|live in a state where|"
+    r"only open to (?:us|u\.s\.|canada|uk|europe|emea) candidates|"
+    r"must have (?:us|u\.s\.|uk|eu|canadian) work authorization)",
+    re.I,
+)
 
 _AI_DATA_TITLE_RE = re.compile(
     r"\b(ai|a\.i\.|artificial intelligence|machine learning|ml\b|mlops|llmops|agentops|llm|genai|"
-    r"generative ai|agentic|agents?|data scientist|data science|data engineer|analytics engineer|"
-    r"bi engineer|business intelligence|nlp|computer vision|multimodal|deep learning|rag\b|"
-    r"research scientist|research engineer|applied scientist|post[- ]training|fine[- ]tun|"
-    r"inference|gpu|cuda|triton|pytorch|vector|ai architect|solution architect|solutions architect|"
-    r"forward deployed|ai governance|responsible ai|ai security|ai safety|evals?|evaluation)\b",
+    r"generative ai|agentic|(?:ai|ml|llm|autonomous|multi)[- ]agents?|data scientist|data science|"
+    r"data engineer|analytics engineer|bi engineer|business intelligence|nlp|computer vision|"
+    r"multimodal|deep learning|rag\b|research scientist|research engineer|applied scientist|"
+    r"post[- ]training|fine[- ]tun|inference|gpu|cuda|triton|pytorch|vector|ai architect|"
+    r"solution architect|solutions architect|forward deployed|ai governance|responsible ai|"
+    r"ai security|ai safety|evals?|evaluation|ml platform|data platform|finops data)\b",
     re.I,
 )
+_AI_NATIVE_SLUGS = {
+    "anthropic", "openai", "perplexity", "cohere", "langchain", "pinecone", "modal",
+    "sarvam", "togetherai", "snorkelai", "composio", "deepgram", "anyscale",
+    "cognition", "elevenlabs", "harvey", "abridge", "writer", "databricks",
+}
 _NON_TECH_NOISE_RE = re.compile(
     r"\b(account executive|sales development|sdr\b|bdr\b|recruiter|talent acquisition|"
     r"people partner|human resources|hr\b|payroll|accountant|controller|tax\b|paralegal|"
@@ -167,31 +203,51 @@ def _parse_salary_text(raw: str | None) -> tuple[str, int]:
     return "", 0
 
 
-def _region_info(location: str, is_remote_flag: bool, loc_restrictions: list[str] | None = None) -> tuple[str | None, bool, str]:
+def _region_info(
+    location: str,
+    is_remote_flag: bool,
+    loc_restrictions: list[str] | None = None,
+    title: str = "",
+    desc: str = "",
+) -> tuple[str | None, bool, str]:
+    """Return (region, is_remote, work_mode) ONLY for India jobs or Remote jobs open to India."""
     loc = (location or "").strip()
     rest = " ".join(loc_restrictions or [])
     combined = f"{loc} {rest}".strip()
     is_india = bool(_INDIA_RE.search(combined))
     is_remote = bool(is_remote_flag or _REMOTE_RE.search(loc))
-    if not is_india and not is_remote:
-        return None, False, ""
-    if is_india and is_remote:
-        return "india", True, "India · Remote"
     if is_india:
-        return "india", False, f"India · {loc or 'On-site / Hybrid'}"
-    if not loc or _GLOBAL_REMOTE_RE.search(combined) or (loc_restrictions is not None and len(loc_restrictions) == 0):
-        return "remote", True, "Remote · Worldwide / Anywhere"
-    return "remote", True, f"Remote · {loc[:48]}"
+        return ("india", is_remote, "India · Remote" if is_remote else f"India · {loc or 'On-site / Hybrid'}")
+    if not is_remote:
+        return None, False, ""
+
+    # Remote outside explicit India mention: require explicit Worldwide/Anywhere/Global/APAC/Asia signal
+    # (bare "Remote" without global/APAC wording is usually US-only in ATS boards)
+    # and must NOT restrict to US/EMEA/Europe/UK/LATAM/specific non-India countries.
+    has_explicit_global = bool(_GLOBAL_REMOTE_RE.search(combined))
+    if not has_explicit_global:
+        return None, False, ""
+    if loc_restrictions is not None and len(loc_restrictions) > 0:
+        if _EXCLUDED_LOC_RE.search(rest) and not _GLOBAL_REMOTE_RE.search(rest):
+            return None, False, ""
+    if _EXCLUDED_LOC_RE.search(f"{loc} {title}"):
+        return None, False, ""
+    if desc and _EXCLUDED_DESC_RE.search(desc):
+        return None, False, ""
+    if re.search(r"\bapac\b|\basia\b", combined, re.I):
+        return "remote", True, "Remote · APAC (India Eligible)"
+    return "remote", True, "Remote · Worldwide (India Eligible)"
 
 
-def _is_relevant_ai_data(title: str, dept: str = "", tags: str = "") -> bool:
+def _is_relevant_ai_data(title: str, dept: str = "", tags: str = "", ai_native: bool = False) -> bool:
     if _NON_TECH_NOISE_RE.search(title):
         return False
     if _AI_DATA_TITLE_RE.search(title):
         return True
-    # Allow general "Software Engineer" / "Product" at dedicated AI-native labs if tagged with AI/ML/Data.
-    if re.search(r"\b(software engineer|backend engineer|full[- ]stack|staff engineer|principal engineer|security engineer|platform engineer|product designer)\b", title, re.I):
-        return bool(_AI_DATA_TITLE_RE.search(f"{dept} {tags}"))
+    if _AI_DATA_TITLE_RE.search(dept):
+        return bool(re.search(r"\b(software|backend|full[- ]stack|staff|principal|security|platform|systems|engineer|developer)\b", title, re.I))
+    if ai_native and re.search(r"\b(software engineer|backend engineer|full[- ]stack|staff engineer|principal engineer|security engineer|platform engineer|systems engineer)\b", title, re.I):
+        return True
     return False
 
 
@@ -220,11 +276,11 @@ def _fetch_greenhouse(http: HttpClient, slug: str, company: str, high_comp: bool
         dept = " ".join((d.get("name") or "") for d in (j.get("departments") or []) if isinstance(d, dict))
         meta_txt = " ".join(f"{m.get('name') or ''} {m.get('value') or ''}" for m in (j.get("metadata") or []) if isinstance(m, dict))
         is_rem = bool(_REMOTE_RE.search(loc))
-        region, rem_flag, work_mode = _region_info(loc, is_rem)
+        desc = clean_html(j.get("content") or "")
+        region, rem_flag, work_mode = _region_info(loc, is_rem, title=title, desc=desc)
         if not region:
             continue
-        desc = clean_html(j.get("content") or "")
-        if not _is_relevant_ai_data(title, dept, f"{slug} {desc[:400]}"):
+        if not _is_relevant_ai_data(title, dept, "", ai_native=(slug in _AI_NATIVE_SLUGS)):
             continue
         url = j.get("absolute_url") or ""
         if not url:
@@ -265,11 +321,11 @@ def _fetch_ashby(http: HttpClient, slug: str, company: str, high_comp: bool, now
         dept = f"{j.get('department', '')} {j.get('team', '')}"
         wtype = (j.get("workplaceType") or "").lower()
         is_rem = (wtype == "remote") or bool(_REMOTE_RE.search(full_loc))
-        region, rem_flag, work_mode = _region_info(full_loc or loc, is_rem)
+        desc = clean_html(j.get("descriptionHtml") or j.get("descriptionPlain") or "")
+        region, rem_flag, work_mode = _region_info(full_loc or loc, is_rem, title=title, desc=desc)
         if not region:
             continue
-        desc = clean_html(j.get("descriptionHtml") or j.get("descriptionPlain") or "")
-        if not _is_relevant_ai_data(title, dept, f"{slug} {desc[:400]}"):
+        if not _is_relevant_ai_data(title, dept, "", ai_native=(slug in _AI_NATIVE_SLUGS)):
             continue
         url = j.get("applyUrl") or j.get("jobUrl") or ""
         if not url:
@@ -309,7 +365,7 @@ def _fetch_himalayas(http: HttpClient, now: datetime) -> list[dict]:
             if not _is_relevant_ai_data(title, cats, desc[:400]):
                 continue
             locs = j.get("locationRestrictions") or []
-            region, rem_flag, work_mode = _region_info(", ".join(locs), True, locs)
+            region, rem_flag, work_mode = _region_info(", ".join(locs), True, locs, title=title, desc=desc)
             if not region:
                 continue
             mn, mx = j.get("minSalary") or 0, j.get("maxSalary") or 0
@@ -356,7 +412,7 @@ def _fetch_remoteok(http: HttpClient, now: datetime) -> list[dict]:
         if not _is_relevant_ai_data(title, tags, desc[:400]):
             continue
         loc = (j.get("location") or "Worldwide").strip()
-        region, rem_flag, work_mode = _region_info(loc, True)
+        region, rem_flag, work_mode = _region_info(loc, True, title=title, desc=desc)
         if not region:
             continue
         mn, mx = j.get("salary_min") or 0, j.get("salary_max") or 0
@@ -400,7 +456,7 @@ def _fetch_remotive(http: HttpClient, now: datetime) -> list[dict]:
             if not _is_relevant_ai_data(title, tags, desc[:400]):
                 continue
             loc = (j.get("candidate_required_location") or "Worldwide").strip()
-            region, rem_flag, work_mode = _region_info(loc, True)
+            region, rem_flag, work_mode = _region_info(loc, True, title=title, desc=desc)
             if not region:
                 continue
             sal_str, sal_usd = _parse_salary_text(j.get("salary"))
@@ -438,7 +494,7 @@ def _fetch_workingnomads(http: HttpClient, now: datetime) -> list[dict]:
         if not _is_relevant_ai_data(title, tags, desc[:400]):
             continue
         loc = (j.get("location") or "Worldwide").strip()
-        region, rem_flag, work_mode = _region_info(loc, True)
+        region, rem_flag, work_mode = _region_info(loc, True, title=title, desc=desc)
         if not region:
             continue
         url = j.get("url") or ""
@@ -463,6 +519,55 @@ def _fetch_workingnomads(http: HttpClient, now: datetime) -> list[dict]:
             "summary": summarize(desc, 190),
             "skills": _extract_skills(f"{title} {tags} {desc[:1200]}"),
         })
+    return out
+
+
+def _fetch_jobicy(http: HttpClient, now: datetime) -> list[dict]:
+    out = []
+    for geo in ("anywhere", "apac"):
+        try:
+            resp = http.get("https://jobicy.com/api/v2/remote-jobs", params={"count": 50, "geo": geo})
+        except Exception:
+            continue
+        for j in resp.json().get("jobs", []):
+            title = (j.get("jobTitle") or "").strip()
+            tags = " ".join(j.get("jobIndustry") or [])
+            desc = clean_html(j.get("jobDescription") or j.get("jobExcerpt") or "")
+            if not _is_relevant_ai_data(title, tags, desc[:400]):
+                continue
+            loc = (j.get("jobGeo") or "Anywhere").strip()
+            region, rem_flag, work_mode = _region_info(loc, True, title=title, desc=desc)
+            if not region:
+                continue
+            mn, mx = j.get("salaryMin") or 0, j.get("salaryMax") or 0
+            cur = j.get("salaryCurrency") or "USD"
+            sal_str, sal_usd = "", 0
+            if mx and cur == "USD" and int(mx) >= 40000:
+                sal_usd = int(mx)
+                sal_str = f"${round(int(mn) / 1000)}k – ${round(sal_usd / 1000)}k/yr" if mn else f"Up to ${round(sal_usd / 1000)}k/yr"
+            else:
+                sal_str, sal_usd = _parse_salary_text(desc)
+            url = j.get("url") or ""
+            if not url:
+                continue
+            out.append({
+                "id": _job_id(f"jobicy:{j.get('id') or url}"),
+                "title": title,
+                "company": (j.get("companyName") or "Remote Company").strip(),
+                "location": loc,
+                "region": region,
+                "is_remote": rem_flag,
+                "work_mode": work_mode,
+                "field": _classify_field(title, f"{tags} {desc[:250]}"),
+                "salary": sal_str,
+                "salary_usd": sal_usd,
+                "high_comp": sal_usd >= 120000,
+                "source": "Jobicy",
+                "posted": _parse_dt(j.get("pubDate"), now),
+                "url": url,
+                "summary": summarize(j.get("jobExcerpt") or desc, 190),
+                "skills": _extract_skills(f"{title} {tags} {desc[:1200]}"),
+            })
     return out
 
 
@@ -503,6 +608,7 @@ def refresh(now: datetime, force: bool = False) -> bool:
     tasks.append(("remoteok", lambda: _fetch_remoteok(http, now)))
     tasks.append(("remotive", lambda: _fetch_remotive(http, now)))
     tasks.append(("workingnomads", lambda: _fetch_workingnomads(http, now)))
+    tasks.append(("jobicy", lambda: _fetch_jobicy(http, now)))
 
     collected: list[dict] = []
     ok_sources = 0
