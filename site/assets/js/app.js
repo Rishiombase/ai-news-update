@@ -70,7 +70,7 @@ async function route() {
   document.querySelectorAll(".nav a").forEach((a) => {
     if (a.dataset.route === name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
-  const views = { latest: LatestView, research: ResearchView, repos: ReposView, buzz: BuzzView, newsletters: NewslettersView, sources: SourcesView, about: AboutView };
+  const views = { latest: LatestView, research: ResearchView, repos: ReposView, buzz: BuzzView, jobs: JobsView, newsletters: NewslettersView, sources: SourcesView, about: AboutView };
   const View = views[name];
   try {
     if (!View) { main.innerHTML = `<div class="empty">This page does not exist. <a href="#/">See the latest stories</a>.</div>`; return; }
@@ -950,6 +950,454 @@ const BuzzView = {
   },
 };
 main.addEventListener("click", (e) => { if (current?.name === "buzz") current.click(e); });
+
+// ------------------------------------------------------------------ Skills & Jobs
+const JOBS_PF_KEY = "gap-jobs-portfolio";
+const loadJobsPf = () => {
+  try {
+    const raw = JSON.parse(localStorage.getItem(JOBS_PF_KEY) || "{}");
+    return {
+      target: typeof raw.target === "string" ? raw.target : "agentic-engineer",
+      skills: Array.isArray(raw.skills) ? raw.skills : [],
+      projects: Array.isArray(raw.projects) ? raw.projects : [],
+    };
+  } catch (e) {
+    return { target: "agentic-engineer", skills: [], projects: [] };
+  }
+};
+const writeJobsPf = (o) => { try { localStorage.setItem(JOBS_PF_KEY, JSON.stringify(o)); return true; } catch (e) { return false; } };
+
+const JOB_TREND_META = {
+  surging: ["\u2191\u2191 Surging", "up"],
+  up: ["\u2191 Going up", "up"],
+  steady: ["\u2192 Steady", "flat"],
+  down: ["\u2193 Going down", "dn"],
+};
+const JOB_TIER_LABEL = {
+  "very-high": "Very high demand",
+  rising: "Rising demand",
+  steady: "Steady core",
+  declining: "Cooling / Disrupted",
+};
+const SKILL_STATUS_LABEL = {
+  "must-have": "Must-Have",
+  rising: "Going Up",
+  declining: "Going Down",
+};
+
+const JobsView = {
+  async mount(params) {
+    if (!store.jobs) store.jobs = await getJSON("jobs.json");
+    const j = store.jobs;
+    const skillMap = new Map(j.skills.map((s) => [s.id, s]));
+    this.skillMap = skillMap;
+
+    const upSkills = [...j.skills].filter((s) => s.trend === "up").sort((a, b) => b.demand_score - a.demand_score).slice(0, 6);
+    const mustSkills = [...j.skills].filter((s) => s.status === "must-have").sort((a, b) => b.demand_score - a.demand_score).slice(0, 6);
+    const downSkills = [...j.skills].filter((s) => s.status === "declining").sort((a, b) => a.demand_score - b.demand_score);
+
+    const pulseChip = (s) => `<button type="button" class="jobs-pchip" data-skill-jump="${esc(s.id)}">
+      <span>${esc(s.name.split("(")[0].trim())}</span>
+      <b>${s.demand_score}</b>
+    </button>`;
+
+    const sigs = (j.live_signals?.items || []).map((x) => {
+      const chg = x.change_pct === null ? "steady" : x.change_pct > 0 ? `+${x.change_pct}%` : `${x.change_pct}%`;
+      const cls = x.change_pct !== null && x.change_pct > 0 ? "up" : x.change_pct !== null && x.change_pct < 0 ? "dn" : "flat";
+      return `<a class="jobs-sig" href="#/?q=${encodeURIComponent(x.query)}" title="Search recent news on ${esc(x.label)}">
+        <span class="jobs-sig__name">${esc(x.label)}</span>
+        <span class="jobs-sig__meta">${x.mentions_30d} stories (30d) <b class="${cls}">${chg}</b> &middot; Repo heat ${Math.round(x.repo_heat)}</span>
+      </a>`;
+    }).join("");
+
+    main.innerHTML = `
+      <header class="page-head">
+        <span class="jobs-eyebrow">${esc(j.report_period)} &middot; Updated ${esc(fmtDate(j.generated))}</span>
+        <h1>Skills and Jobs</h1>
+        <p>Latest research report on AI roles and technical capabilities: which jobs are in very high demand, which skills are rising or going down, what employers treat as must-have, and the concrete portfolio proof that gets hired.</p>
+      </header>
+
+      <section class="jobs-kpis" aria-label="Market highlights">
+        ${j.kpis.map((k) => `<div class="box jobs-kpi"><span class="jobs-kpi__val">${esc(k.value)}</span><strong>${esc(k.label)}</strong><p>${esc(k.detail)}</p></div>`).join("")}
+      </section>
+
+      <section class="jobs-pulse" aria-label="Skill demand summary">
+        <div class="box jobs-pcol jobs-pcol--up">
+          <span class="box-h">GOING UP &amp; SURGING</span>
+          <p class="jobs-pcol__note">Fastest-growing capabilities commanding top hiring velocity and pay premiums.</p>
+          <div class="jobs-pcol__list">${upSkills.map(pulseChip).join("")}</div>
+        </div>
+        <div class="box jobs-pcol jobs-pcol--must">
+          <span class="box-h">MOST WANTED &amp; MUST-HAVE</span>
+          <p class="jobs-pcol__note">Baseline technical requirements expected across production AI engineering roles.</p>
+          <div class="jobs-pcol__list">${mustSkills.map(pulseChip).join("")}</div>
+        </div>
+        <div class="box jobs-pcol jobs-pcol--dn">
+          <span class="box-h red">GOING DOWN / COMMODITIZED</span>
+          <p class="jobs-pcol__note">Isolated skills losing standalone market demand as agents and evals mature.</p>
+          <div class="jobs-pcol__list">${downSkills.map(pulseChip).join("")}</div>
+        </div>
+      </section>
+
+      <section class="box jobs-live" aria-label="Live ecosystem demand signals">
+        <div class="jobs-live__head">
+          <span class="box-h">LIVE ECOSYSTEM PULSE</span>
+          <span>Measured directly from our 30-day news archive and ${j.live_signals?.theme_date ? `GitHub repo snapshot (${esc(j.live_signals.theme_date)})` : "GitHub tracker"}. Click a domain to inspect stories.</span>
+        </div>
+        <div class="jobs-sigs">${sigs}</div>
+      </section>
+
+      <div class="repo-tabs" role="tablist" id="jtabs">
+        <button type="button" role="tab" data-jtab="roles" aria-selected="true">Jobs &amp; Demand Ratings <span class="count">${j.roles.length}</span></button>
+        <button type="button" role="tab" data-jtab="skills" aria-selected="false">Skills Matrix <span class="count">${j.skills.length}</span></button>
+        <button type="button" role="tab" data-jtab="portfolio" aria-selected="false">My Skills &amp; Portfolio <span class="count" id="jpfcount">0</span></button>
+      </div>
+
+      <section id="jpanel" aria-live="polite"></section>
+      <p class="trend-note">${esc(j.methodology)}</p>`;
+
+    this.update(params);
+  },
+  set(patch, push = false) {
+    this.params = { ...this.params, ...patch };
+    setParams("/jobs", this.params, { push });
+    this.update(this.params);
+  },
+  update(params) {
+    const j = store.jobs;
+    const pf = loadJobsPf();
+    this.params = { tab: "roles", track: "all", sort: "demand", status: "all", cat: "all", sview: "table", q: "", ...params };
+    const p = this.params;
+    const tab = ["roles", "skills", "portfolio"].includes(p.tab) ? p.tab : "roles";
+
+    main.querySelectorAll("#jtabs [data-jtab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.jtab === tab)));
+    const pfCount = main.querySelector("#jpfcount");
+    if (pfCount) pfCount.textContent = String(pf.skills.length);
+
+    if (tab === "roles") this.renderRoles(p, j, pf);
+    else if (tab === "skills") this.renderSkills(p, j, pf);
+    else this.renderPortfolio(p, j, pf);
+  },
+  renderRoles(p, j, pf) {
+    const tracks = ["all", "Engineering", "Infrastructure", "Security & Evals", "Product & Architecture", "Declining"];
+    const needle = fold(p.q || "");
+    let list = j.roles.filter((r) => p.track === "all" || r.track === p.track);
+    if (needle) {
+      list = list.filter((r) => {
+        const sNames = [...r.must_have, ...r.good_to_have].map((id) => this.skillMap.get(id)?.name || id).join(" ");
+        return fold(`${r.title} ${r.track} ${r.summary} ${r.portfolio_proof} ${sNames}`).includes(needle);
+      });
+    }
+    list = [...list].sort(
+      p.sort === "rising" ? (a, b) => (a.trend === "down") - (b.trend === "down") || b.demand_score - a.demand_score
+        : p.sort === "low" ? (a, b) => a.demand_score - b.demand_score
+          : (a, b) => b.demand_score - a.demand_score
+    );
+
+    const panel = main.querySelector("#jpanel");
+    panel.innerHTML = `
+      <div class="repo-tools jobs-tools">
+        <label class="search"><span class="visually-hidden">Search jobs</span>${searchIcon}<input id="jq" type="search" placeholder="Search roles, skills, stack..." value="${esc(p.q || "")}" autocomplete="off"></label>
+        <div class="chips" role="group" aria-label="Role track">
+          ${tracks.map((tr) => `<button type="button" data-track="${esc(tr)}" aria-pressed="${p.track === tr}">${esc(tr === "all" ? "All tracks" : tr)}</button>`).join("")}
+        </div>
+        <label class="sortbox"><span class="visually-hidden">Sort roles</span><select class="select" id="jsort">
+          <option value="demand" ${p.sort === "demand" ? "selected" : ""}>Highest demand first</option>
+          <option value="rising" ${p.sort === "rising" ? "selected" : ""}>Rising &amp; surging first</option>
+          <option value="low" ${p.sort === "low" ? "selected" : ""}>Cooling / lowest demand</option>
+        </select></label>
+      </div>
+      <p class="result-line">${plural(list.length, "role")} rated${p.track !== "all" ? ` in <strong>${esc(p.track)}</strong>` : ""}${p.q ? ` matching &ldquo;${esc(p.q)}&rdquo;` : ""}</p>
+      <div class="jobs-grid">${list.length ? list.map((r) => this.roleCard(r, pf)).join("") : `<p class="empty">No roles match these filters.</p>`}</div>`;
+
+    const q = panel.querySelector("#jq"); let tm;
+    q.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => this.set({ q: q.value.trim() }), 150); });
+    panel.querySelector("#jsort").addEventListener("change", (e) => this.set({ sort: e.target.value }));
+  },
+  roleCard(r, pf) {
+    const [tLabel, tCls] = JOB_TREND_META[r.trend] || JOB_TREND_META.steady;
+    const haveSet = new Set(pf.skills);
+    const skillPill = (id, req) => {
+      const s = this.skillMap.get(id);
+      if (!s) return "";
+      const has = haveSet.has(id);
+      return `<button type="button" class="jobs-skill-pill ${req ? "is-req" : ""} ${has ? "is-have" : ""}" data-skill-jump="${esc(id)}" title="${has ? "In your portfolio · " : ""}Demand ${s.demand_score}/100 — click to inspect skill">${has ? "&#10003; " : ""}${esc(s.name.split("(")[0].trim())}</button>`;
+    };
+    return `<article class="box jobs-role jobs-role--${esc(r.tier)}">
+      <div class="jobs-role__top">
+        <div>
+          <span class="jobs-track">${esc(r.track)} &middot; ${esc(JOB_TIER_LABEL[r.tier] || r.tier)}</span>
+          <h2 class="jobs-role__title">${esc(r.title)}</h2>
+        </div>
+        <div class="jobs-score" title="Market demand rating out of 100">
+          <b>${r.demand_score}<span>/100</span></b>
+          <small class="${tCls}">${esc(tLabel)} (${esc(r.trend_label)})</small>
+        </div>
+      </div>
+      <div class="jobs-meter"><div class="jobs-meter__fill jobs-meter__fill--${esc(r.tier)}" style="width:${r.demand_score}%"></div></div>
+      <p class="jobs-role__desc">${esc(r.summary)}</p>
+      <div class="jobs-sal">
+        <span><strong>US / Remote:</strong> ${esc(r.salary_us)}</span>
+        <span><strong>India (GCC/Product):</strong> ${esc(r.salary_in)}</span>
+      </div>
+      <div class="jobs-role__skills">
+        <span class="jobs-lbl">Must-have skills</span>
+        <div class="jobs-pill-wrap">${r.must_have.map((id) => skillPill(id, true)).join("")}</div>
+      </div>
+      ${r.good_to_have.length ? `<div class="jobs-role__skills">
+        <span class="jobs-lbl">Differentiators</span>
+        <div class="jobs-pill-wrap">${r.good_to_have.map((id) => skillPill(id, false)).join("")}</div>
+      </div>` : ""}
+      <div class="jobs-proof">
+        <strong>Portfolio proof employers check:</strong> ${esc(r.portfolio_proof)}
+      </div>
+      <div class="jobs-role__foot">
+        <button type="button" class="btn" data-target-role="${esc(r.id)}">${pf.target === r.id ? "&#10003; Current target role" : "Track in My Portfolio &rarr;"}</button>
+      </div>
+    </article>`;
+  },
+  renderSkills(p, j, pf) {
+    const statuses = [["all", "All skills"], ["must-have", "Must-Have"], ["rising", "Going Up"], ["declining", "Going Down"]];
+    const cats = ["all", ...new Set(j.skills.map((s) => s.category))];
+    const needle = fold(p.q || "");
+    const haveSet = new Set(pf.skills);
+
+    let list = j.skills.filter((s) => (p.status === "all" || s.status === p.status) && (p.cat === "all" || s.category === p.cat));
+    if (needle) list = list.filter((s) => fold(`${s.name} ${s.category} ${s.tools.join(" ")} ${s.why} ${s.portfolio_task}`).includes(needle));
+    list = [...list].sort((a, b) => b.demand_score - a.demand_score);
+
+    const panel = main.querySelector("#jpanel");
+    const rowHTML = (s) => {
+      const has = haveSet.has(s.id);
+      const cls = s.trend === "up" ? "up" : s.trend === "down" ? "dn" : "flat";
+      return `<tr class="${p.focus === s.id ? "is-focused" : ""}">
+        <td>
+          <div class="jobs-tname">${esc(s.name)}</div>
+          <div class="jobs-tsub">${esc(s.why)}</div>
+          <div class="jobs-ttools">${s.tools.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+        </td>
+        <td><span class="jobs-sbadge jobs-sbadge--${esc(s.status)}">${esc(SKILL_STATUS_LABEL[s.status])}</span><div class="jobs-tcat">${esc(s.category)}</div></td>
+        <td class="num">
+          <strong class="jobs-tscore">${s.demand_score}/100</strong>
+          <div class="jobs-meter jobs-meter--sm"><div class="jobs-meter__fill jobs-meter__fill--${s.status === "declining" ? "declining" : s.demand_score >= 90 ? "very-high" : "rising"}" style="width:${s.demand_score}%"></div></div>
+          <span class="jobs-ttrend ${cls}">${esc(s.trend_note)}</span>
+        </td>
+        <td class="jobs-tproof">${esc(s.portfolio_task)}</td>
+        <td class="num"><button type="button" class="jobs-check-btn" data-toggle-skill="${esc(s.id)}" aria-pressed="${has}">${has ? "&#10003; Added" : "+ Add"}</button></td>
+      </tr>`;
+    };
+
+    const cardHTML = (s) => {
+      const has = haveSet.has(s.id);
+      const cls = s.trend === "up" ? "up" : s.trend === "down" ? "dn" : "flat";
+      return `<article class="box jobs-scard ${p.focus === s.id ? "is-focused" : ""}">
+        <div class="jobs-scard__top">
+          <span class="jobs-sbadge jobs-sbadge--${esc(s.status)}">${esc(SKILL_STATUS_LABEL[s.status])}</span>
+          <span class="jobs-ttrend ${cls}">${esc(s.trend_note)}</span>
+          <strong class="jobs-tscore">${s.demand_score}/100</strong>
+        </div>
+        <h3>${esc(s.name)}</h3>
+        <div class="jobs-meter jobs-meter--sm"><div class="jobs-meter__fill jobs-meter__fill--${s.status === "declining" ? "declining" : s.demand_score >= 90 ? "very-high" : "rising"}" style="width:${s.demand_score}%"></div></div>
+        <p>${esc(s.why)}</p>
+        <div class="jobs-ttools">${s.tools.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+        <div class="jobs-proof"><strong>Portfolio task:</strong> ${esc(s.portfolio_task)}</div>
+        <div class="jobs-role__foot">
+          <button type="button" class="jobs-check-btn" data-toggle-skill="${esc(s.id)}" aria-pressed="${has}">${has ? "&#10003; In my skills" : "+ Add to my skills"}</button>
+        </div>
+      </article>`;
+    };
+
+    panel.innerHTML = `
+      <div class="repo-tools jobs-tools">
+        <label class="search"><span class="visually-hidden">Search skills</span>${searchIcon}<input id="jsq" type="search" placeholder="Search skills, tools (MCP, vLLM, Qdrant...)" value="${esc(p.q || "")}" autocomplete="off"></label>
+        <div class="chips" role="group" aria-label="Skill demand status">
+          ${statuses.map(([k, l]) => `<button type="button" data-status="${k}" aria-pressed="${p.status === k}">${esc(l)}</button>`).join("")}
+        </div>
+        <label class="sortbox"><span class="visually-hidden">Category</span><select class="select" id="jcat">
+          ${cats.map((c) => `<option value="${esc(c)}" ${p.cat === c ? "selected" : ""}>${esc(c === "all" ? "All categories" : c)}</option>`).join("")}
+        </select></label>
+        <div class="seg" role="group" aria-label="Layout">
+          <button type="button" data-sview="table" aria-pressed="${p.sview !== "cards"}">Matrix</button>
+          <button type="button" data-sview="cards" aria-pressed="${p.sview === "cards"}">Cards</button>
+        </div>
+      </div>
+      <p class="result-line">${plural(list.length, "skill")} ranked${p.status !== "all" ? ` &middot; <strong>${esc(SKILL_STATUS_LABEL[p.status] || p.status)}</strong>` : ""}${p.focus ? ` <button type="button" class="clear-btn" data-clear-focus>Clear highlight</button>` : ""}</p>
+      ${list.length
+        ? (p.sview === "cards"
+          ? `<div class="jobs-sgrid">${list.map(cardHTML).join("")}</div>`
+          : `<div class="box jobs-table-wrap"><table class="data jobs-table"><thead><tr><th>Skill &amp; Stack</th><th>Status</th><th class="num">Demand</th><th>How to Prove in Portfolio</th><th class="num">My Skills</th></tr></thead><tbody>${list.map(rowHTML).join("")}</tbody></table></div>`)
+        : `<p class="empty">No skills match these filters.</p>`}`;
+
+    const q = panel.querySelector("#jsq"); let tm;
+    q.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => this.set({ q: q.value.trim(), focus: "" }), 150); });
+    panel.querySelector("#jcat").addEventListener("change", (e) => this.set({ cat: e.target.value, focus: "" }));
+  },
+  renderPortfolio(p, j, pf) {
+    const role = j.roles.find((r) => r.id === pf.target) || j.roles[0];
+    const haveSkills = new Set(pf.skills);
+    const haveProjects = new Set(pf.projects);
+    const reqIds = role.must_have;
+    const optIds = role.good_to_have;
+    const matchedReq = reqIds.filter((id) => haveSkills.has(id)).length;
+    const pct = reqIds.length ? Math.round((100 * matchedReq) / reqIds.length) : 0;
+    const missingReq = reqIds.filter((id) => !haveSkills.has(id)).map((id) => this.skillMap.get(id)).filter(Boolean).sort((a, b) => b.demand_score - a.demand_score);
+
+    const checklistItem = (id, label) => {
+      const s = this.skillMap.get(id);
+      if (!s) return "";
+      const on = haveSkills.has(id);
+      return `<label class="jobs-chk ${on ? "is-checked" : ""}">
+        <input type="checkbox" data-toggle-skill="${esc(id)}" ${on ? "checked" : ""}>
+        <div>
+          <strong>${esc(s.name)} <span class="jobs-chk__badge">${esc(label)} &middot; ${s.demand_score}/100</span></strong>
+          <span>Tools: ${esc(s.tools.join(", "))}</span>
+          <small>Proof: ${esc(s.portfolio_task)}</small>
+        </div>
+      </label>`;
+    };
+
+    const relevantPfs = j.portfolios.filter((x) => x.target_roles.includes(role.id));
+    const otherPfs = j.portfolios.filter((x) => !x.target_roles.includes(role.id));
+    const orderedPfs = [...relevantPfs, ...otherPfs];
+
+    const pfCard = (item, isRecommended) => {
+      const done = haveProjects.has(item.id);
+      return `<article class="box jobs-pfcard ${done ? "is-done" : ""}">
+        <div class="jobs-pfcard__top">
+          <span class="jobs-sbadge ${isRecommended ? "jobs-sbadge--must-have" : ""}">${isRecommended ? "Recommended for this role" : "Cross-role project"}</span>
+          <span class="jobs-pfcard__diff">${esc(item.difficulty)}</span>
+        </div>
+        <h3>${esc(item.title)}</h3>
+        <p>${esc(item.what_to_build)}</p>
+        <div class="jobs-ttools">${item.skills.map((sid) => {
+          const sk = this.skillMap.get(sid);
+          return sk ? `<span class="tag ${haveSkills.has(sid) ? "tag--ok" : ""}">${haveSkills.has(sid) ? "&#10003; " : ""}${esc(sk.name.split("(")[0].trim())}</span>` : "";
+        }).join("")}</div>
+        <ul class="jobs-pfbar">${item.hiring_bar.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>
+        <div class="jobs-role__foot">
+          <button type="button" class="jobs-check-btn" data-toggle-project="${esc(item.id)}" aria-pressed="${done}">${done ? "&#10003; Shipped in my portfolio" : "Mark project as built"}</button>
+        </div>
+      </article>`;
+    };
+
+    const panel = main.querySelector("#jpanel");
+    panel.innerHTML = `
+      <div class="box jobs-pf-hero">
+        <div class="jobs-pf-hero__main">
+          <label class="jobs-target-lbl">Target role for your portfolio
+            <select class="select" id="jtarget">
+              ${j.roles.filter((r) => r.tier !== "declining").map((r) => `<option value="${esc(r.id)}" ${r.id === role.id ? "selected" : ""}>${esc(r.title)} (${r.demand_score}/100)</option>`).join("")}
+            </select>
+          </label>
+          <p class="jobs-pf-hero__sub">${esc(role.summary)}</p>
+          <div class="jobs-sal"><span><strong>Target US / Remote:</strong> ${esc(role.salary_us)}</span><span><strong>India:</strong> ${esc(role.salary_in)}</span></div>
+        </div>
+        <div class="jobs-readiness">
+          <div class="jobs-readiness__num">${pct}%</div>
+          <span>Must-have skill readiness</span>
+          <small>${matchedReq} of ${reqIds.length} must-have skills checked</small>
+          <div class="jobs-meter"><div class="jobs-meter__fill jobs-meter__fill--very-high" style="width:${pct}%"></div></div>
+        </div>
+      </div>
+
+      ${missingReq.length ? `<div class="callout jobs-gap-box">
+        <div class="ico" aria-hidden="true">&#9733;</div>
+        <div>
+          <h4>PRIORITY GAPS TO CLOSE NEXT FOR ${esc(role.title.toUpperCase())}</h4>
+          <p>Focus your next build on: ${missingReq.map((s) => `<strong>${esc(s.name)}</strong> (${s.demand_score}/100)`).join(" &rarr; ")}.</p>
+        </div>
+      </div>` : `<div class="callout jobs-gap-box">
+        <div class="ico" aria-hidden="true">&#10003;</div>
+        <div>
+          <h4>ALL MUST-HAVE SKILLS COVERED</h4>
+          <p>You have checked every must-have skill for ${esc(role.title)}. Back them up with the verifiable portfolio projects below.</p>
+        </div>
+      </div>`}
+
+      <div class="jobs-pf-cols">
+        <section class="box">
+          <span class="box-h">SKILL CHECKLIST FOR THIS ROLE</span>
+          <p class="jobs-pcol__note">Check skills you can demonstrate with production code or benchmarks. Saved locally in your browser.</p>
+          <div class="jobs-chk-list">
+            ${reqIds.map((id) => checklistItem(id, "Must-Have")).join("")}
+            ${optIds.map((id) => checklistItem(id, "Differentiator")).join("")}
+          </div>
+          <div class="saved-tools">
+            <button class="btn" type="button" id="jexport">Export portfolio JSON</button>
+            <label class="btn"><input type="file" id="jimport" accept="application/json" hidden>Import portfolio JSON</label>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="jobs-sec-h">Recommended Portfolio Projects</h2>
+          <div class="jobs-pf-list">${orderedPfs.map((item, idx) => pfCard(item, idx < relevantPfs.length)).join("")}</div>
+        </section>
+      </div>`;
+
+    panel.querySelector("#jtarget").addEventListener("change", (e) => {
+      const next = loadJobsPf();
+      next.target = e.target.value;
+      writeJobsPf(next);
+      this.update(this.params);
+    });
+    panel.querySelector("#jexport").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(loadJobsPf(), null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `ai-skills-portfolio-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+    panel.querySelector("#jimport").addEventListener("change", async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const inc = JSON.parse(await file.text());
+        writeJobsPf({
+          target: typeof inc.target === "string" ? inc.target : "agentic-engineer",
+          skills: Array.isArray(inc.skills) ? inc.skills : [],
+          projects: Array.isArray(inc.projects) ? inc.projects : [],
+        });
+        this.update(this.params);
+      } catch (err) { alert("That file is not a valid skills portfolio export."); }
+    });
+  },
+  click(e) {
+    const t = e.target.closest("button, input[data-toggle-skill]");
+    if (!t) return;
+    const d = t.dataset;
+    if (d.jtab) { this.set({ tab: d.jtab, focus: "" }, true); }
+    else if (d.track !== undefined) { this.set({ track: d.track }, true); }
+    else if (d.status !== undefined) { this.set({ status: d.status, focus: "" }, true); }
+    else if (d.sview) { this.set({ sview: d.sview }, true); }
+    else if (d.clearFocus !== undefined) { this.set({ focus: "" }); }
+    else if (d.skillJump) {
+      this.set({ tab: "skills", status: "all", cat: "all", q: "", focus: d.skillJump }, true);
+      main.querySelector("#jtabs")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (d.targetRole) {
+      const pf = loadJobsPf();
+      pf.target = d.targetRole;
+      writeJobsPf(pf);
+      this.set({ tab: "portfolio" }, true);
+      main.querySelector("#jtabs")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (d.toggleSkill) {
+      const pf = loadJobsPf();
+      const set = new Set(pf.skills);
+      if (set.has(d.toggleSkill)) set.delete(d.toggleSkill); else set.add(d.toggleSkill);
+      pf.skills = [...set];
+      if (!writeJobsPf(pf)) alert("Your browser blocked saving. Check that site data is allowed.");
+      this.update(this.params);
+    } else if (d.toggleProject) {
+      const pf = loadJobsPf();
+      const set = new Set(pf.projects);
+      if (set.has(d.toggleProject)) set.delete(d.toggleProject); else set.add(d.toggleProject);
+      pf.projects = [...set];
+      if (!writeJobsPf(pf)) alert("Your browser blocked saving. Check that site data is allowed.");
+      this.update(this.params);
+    }
+  },
+};
+main.addEventListener("click", (e) => { if (current?.name === "jobs") current.click(e); });
 
 const SourcesView = {
   mount() {

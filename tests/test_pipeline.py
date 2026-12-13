@@ -344,3 +344,25 @@ def test_buzz_links_discussions_to_stories_and_repos():
 def test_buzz_mastodon_body_drops_links_and_hashtags():
     from pipeline.social import _body
     assert _body('<p>Claude shipped a new agent mode <a href="https://x.co/a">https://x.co/a</a> #AI #LLM</p>') == "Claude shipped a new agent mode"
+
+
+def test_jobs_payload_structure_and_live_signals():
+    from pipeline import jobs
+    sample_articles = {
+        "a1": art("MCP server for multi-agent tool use", days_ago=2.0),
+        "a2": art("Automated LLM evaluation benchmark for agents", days_ago=5.0),
+        "a3": art("Old agent framework", days_ago=40.0),
+    }
+    payload = jobs.site_payload(sample_articles, NOW, repo_themes={"2026-11-12": {"ai-agents": 500.0, "mcp": 200.0}})
+    assert payload["roles"] and payload["skills"] and payload["portfolios"]
+    skill_ids = {s["id"] for s in payload["skills"]}
+    for role in payload["roles"]:
+        assert 0 <= role["demand_score"] <= 100
+        for sid in role["must_have"] + role["good_to_have"]:
+            assert sid in skill_ids, f"Unknown skill id {sid} on role {role['id']}"
+    for pf in payload["portfolios"]:
+        for sid in pf["skills"]:
+            assert sid in skill_ids, f"Unknown skill id {sid} on portfolio {pf['id']}"
+    signals = {x["id"]: x for x in payload["live_signals"]["items"]}
+    assert signals["agents-mcp"]["mentions_30d"] >= 2
+    assert signals["agents-mcp"]["repo_heat"] == 700.0
