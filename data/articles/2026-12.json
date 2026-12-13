@@ -1,6 +1,201 @@
 [
  {
   "categories": [
+   "enterprise"
+  ],
+  "category_scores": {
+   "agents": 0.34,
+   "ai-ml": 0.578,
+   "enterprise": 0.837,
+   "genai-llm": 0.316,
+   "open-source": 0.268,
+   "research": 0.45,
+   "security": 0.35
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Manuel Uth"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg"
+  },
+  "fetched": "2026-12-13T13:35:12Z",
+  "focus": "tech",
+  "id": "e312fcc5c2ec",
+  "kind": "news",
+  "published": "2026-12-13T13:22:12Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis.",
+  "tags": [],
+  "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+  "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.785,
+   "computer-vision": 0.659,
+   "genai-llm": 0.45,
+   "open-source": 0.284,
+   "research": 0.28,
+   "tools-launches": 0.323
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Reece Rogers"
+   ],
+   "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4"
+  },
+  "fetched": "2026-12-13T13:35:12Z",
+  "focus": "tech",
+  "id": "93b9caf11b7c",
+  "kind": "news",
+  "published": "2026-12-13T11:30:00Z",
+  "score": 20.0,
+  "source_id": "wired",
+  "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+  "tags": [],
+  "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+  "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+ },
+ {
+  "categories": [
+   "genai-llm"
+  ],
+  "category_scores": {
+   "ai-ml": 0.322,
+   "genai-llm": 1.0,
+   "mlops": 0.412,
+   "open-source": 0.315
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-d2067490.png"
+  },
+  "fetched": "2026-12-13T13:35:12Z",
+  "focus": "tech",
+  "id": "f8beef238b03",
+  "kind": "news",
+  "published": "2026-12-13T11:27:32Z",
+  "score": 6.0,
+  "source_id": "marktechpost",
+  "summary": "Every modern LLM is built in 2 phases: pretraining on trillions of tokens, then post-training to make it useful. Meta’s Llama 3 405B consumed 15.6T text tokens and 3.8×1025 FLOPs on up to 16,384 H100 GPUs. That base model was still not a chatbot.",
+  "tags": [],
+  "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+  "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.469,
+   "genai-llm": 0.271,
+   "open-source": 0.325,
+   "research": 1.0,
+   "tools-launches": 0.577
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png"
+  },
+  "fetched": "2026-12-13T13:35:12Z",
+  "focus": "tech",
+  "id": "697858ac0b67",
+  "kind": "news",
+  "published": "2026-12-13T11:22:52Z",
+  "score": 14.0,
+  "source_id": "decoder",
+  "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+  "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+ },
+ {
+  "categories": [
+   "agents",
+   "research"
+  ],
+  "category_scores": {
+   "agents": 0.965,
+   "ai-ml": 0.428,
+   "enterprise": 0.392,
+   "mlops": 0.26,
+   "open-source": 0.28,
+   "research": 0.633,
+   "robotics": 0.258,
+   "security": 0.362
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Tomislav Bezmalinović"
+   ],
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg"
+  },
+  "fetched": "2026-12-13T13:35:12Z",
+  "focus": "tech",
+  "id": "82a31c464c3d",
+  "kind": "news",
+  "published": "2026-12-13T10:41:16Z",
+  "score": 16.0,
+  "source_id": "decoder",
+  "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own.",
+  "tags": [
+   "Research"
+  ],
+  "title": "How decades of human management research could guide the design of AI agent teams",
+  "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/"
+ },
+ {
+  "categories": [
+   "research"
+  ],
+  "category_scores": {
+   "ai-ml": 0.325,
+   "genai-llm": 0.269,
+   "mlops": 0.273,
+   "open-source": 0.303,
+   "research": 1.0,
+   "tools-launches": 0.579
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-1-2-scaled.png"
+  },
+  "fetched": "2026-12-13T13:35:12Z",
+  "focus": "tech",
+  "id": "6e623c273c96",
+  "kind": "news",
+  "published": "2026-12-13T10:25:40Z",
+  "score": 19.0,
+  "source_id": "marktechpost",
+  "summary": "Google DeepMind has released AlphaFold Kinome , a model built on AlphaFold 3 . AlphaFold Kinome predicts which kinase adds a phosphate tag to a given protein site. It ranks every candidate serine/threonine kinase for that site, with a calibrated confidence score.",
+  "tags": [
+   "Available now",
+   "Research"
+  ],
+  "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+  "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+ },
+ {
+  "categories": [
    "open-source"
   ],
   "category_scores": {
@@ -7813,7 +8008,7 @@
    "github": "https://github.com/Hongyang-Du/code_as_pixels",
    "hf_url": "https://huggingface.co/papers/2612.17346",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17346.png",
-   "upvotes": 36
+   "upvotes": 37
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -7858,14 +8053,14 @@
    "github": "https://github.com/ky-ji/WM4VLA",
    "hf_url": "https://huggingface.co/papers/2612.17132",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17132.png",
-   "upvotes": 21
+   "upvotes": 22
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
   "id": "b2d8c67c9c2f",
   "kind": "paper",
   "published": "2026-12-10T00:00:00Z",
-  "score": 52.8,
+  "score": 53.1,
   "source_id": "hf-papers",
   "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment.",
   "tags": [
@@ -8010,7 +8205,7 @@
    "github": "https://github.com/Halley-Lab/Awesome-3D-Coding",
    "hf_url": "https://huggingface.co/papers/2612.17181",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17181.png",
-   "upvotes": 131
+   "upvotes": 133
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -8318,14 +8513,14 @@
    "github": "https://github.com/cvlab-kaist/ReMemSplat",
    "hf_url": "https://huggingface.co/papers/2612.17335",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17335.png",
-   "upvotes": 27
+   "upvotes": 28
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
   "id": "44a598c01a3f",
   "kind": "paper",
   "published": "2026-12-10T00:00:00Z",
-  "score": 52.8,
+  "score": 53.1,
   "source_id": "hf-papers",
   "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive.",
   "tags": [
@@ -8585,7 +8780,7 @@
    "github": "https://github.com/muzishen/Awesome-Latent-Knowledge",
    "hf_url": "https://huggingface.co/papers/2612.17246",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17246.png",
-   "upvotes": 87
+   "upvotes": 89
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -8777,7 +8972,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.17172",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
-   "upvotes": 72
+   "upvotes": 92
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -10087,7 +10282,7 @@
     "Jun Myeong Choi",
     "Rushikesh Zawar"
    ],
-   "upvotes": 42
+   "upvotes": 43
   },
   "fetched": "2026-12-10T18:30:50Z",
   "focus": "tech",
@@ -18412,14 +18607,14 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.15683",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15683.png",
-   "upvotes": 8
+   "upvotes": 9
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
   "id": "87cd26af73e3",
   "kind": "paper",
   "published": "2026-12-09T00:00:00Z",
-  "score": 43.0,
+  "score": 43.9,
   "source_id": "hf-papers",
   "summary": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation.",
   "tags": [
@@ -18681,7 +18876,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.15230",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15230.png",
-   "upvotes": 33
+   "upvotes": 35
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -18803,7 +18998,7 @@
    "github": "https://github.com/QwenLM/Qwen-SVG",
    "hf_url": "https://huggingface.co/papers/2612.15631",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
-   "upvotes": 60
+   "upvotes": 66
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -18883,7 +19078,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.15910",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15910.png",
-   "upvotes": 40
+   "upvotes": 41
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
