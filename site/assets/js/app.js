@@ -70,7 +70,7 @@ async function route() {
   document.querySelectorAll(".nav a").forEach((a) => {
     if (a.dataset.route === name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
-  const views = { latest: LatestView, research: ResearchView, repos: ReposView, buzz: BuzzView, jobs: JobsView, newsletters: NewslettersView, sources: SourcesView, about: AboutView };
+  const views = { latest: LatestView, research: ResearchView, repos: ReposView, buzz: BuzzView, skills: SkillsView, jobs: JobsPortalView, newsletters: NewslettersView, sources: SourcesView, about: AboutView };
   const View = views[name];
   try {
     if (!View) { main.innerHTML = `<div class="empty">This page does not exist. <a href="#/">See the latest stories</a>.</div>`; return; }
@@ -985,10 +985,10 @@ const SKILL_STATUS_LABEL = {
   declining: "Going Down",
 };
 
-const JobsView = {
+const SkillsView = {
   async mount(params) {
-    if (!store.jobs) store.jobs = await getJSON("jobs.json");
-    const j = store.jobs;
+    if (!store.skills) store.skills = await getJSON("skills.json");
+    const j = store.skills;
     const skillMap = new Map(j.skills.map((s) => [s.id, s]));
     this.skillMap = skillMap;
 
@@ -1046,8 +1046,8 @@ const JobsView = {
     main.innerHTML = `
       <header class="page-head">
         <span class="jobs-eyebrow">${esc(j.report_period)} &middot; ${esc(j.week_label || "")} &middot; Updated ${esc(fmtDate(j.generated))}</span>
-        <h1>Skills and Jobs</h1>
-        <p>Weekly &amp; monthly research report on the IT, Data, and AI job market: where growth and role refreshes are happening, expected packages by experience level, required skill sets across every Data &amp; AI field, and portfolio proof that gets hired.</p>
+        <h1>Skills Analytics &amp; Market Intelligence</h1>
+        <p>Visual dashboard and deep career analytics for IT, Data, and AI: rising vs. declining skills, market shifts, experience-to-package ladders, and portfolio readiness. <a href="#/jobs" class="jobs-dlink" style="font-size:inherit">Browse live Remote &amp; India jobs &rarr;</a></p>
       </header>
 
       <section class="jobs-kpis" aria-label="Market highlights">
@@ -1098,11 +1098,11 @@ const JobsView = {
   },
   set(patch, push = false) {
     this.params = { ...this.params, ...patch };
-    setParams("/jobs", this.params, { push });
+    setParams("/skills", this.params, { push });
     this.update(this.params);
   },
   update(params) {
-    const j = store.jobs;
+    const j = store.skills;
     const pf = loadJobsPf();
     this.params = { tab: "mapping", dcur: "in", dexp: "2–5 yrs", field: "all", exp: "all", mview: "cards", track: "all", sort: "demand", status: "all", cat: "all", sview: "table", q: "", ...params };
     const p = this.params;
@@ -1738,6 +1738,202 @@ const JobsView = {
       pf.projects = [...set];
       if (!writeJobsPf(pf)) alert("Your browser blocked saving. Check that site data is allowed.");
       this.update(this.params);
+    }
+  },
+};
+main.addEventListener("click", (e) => { if (current?.name === "skills") current.click(e); });
+
+// ------------------------------------------------------------------ Live Jobs Portal
+const JOB_SAVED_KEY = "gap-saved-jobs";
+const loadJobSaved = () => { try { return JSON.parse(localStorage.getItem(JOB_SAVED_KEY) || "{}"); } catch (e) { return {}; } };
+const writeJobSaved = (o) => { try { localStorage.setItem(JOB_SAVED_KEY, JSON.stringify(o)); return true; } catch (e) { return false; } };
+const isGlobalRemote = (it) => it.region === "remote" && !/\b(united states|usa only|us only|u\.s\.|north america|canada|brazil|latam|europe only|poland|spain|germany|uk only|united kingdom)\b/i.test(it.work_mode || it.location || "");
+
+const JobsPortalView = {
+  async mount(params) {
+    if (!store.jobListings) store.jobListings = await getJSON("job_listings.json");
+    const d = store.jobListings;
+    const items = d.items || [];
+    const globalRemCount = items.filter(isGlobalRemote).length;
+    const st = d.stats || {};
+
+    main.innerHTML = `
+      <header class="page-head">
+        <span class="jobs-eyebrow">LIVE JOB PORTAL &middot; REFRESHED ${esc(relTime(d.last_fetch || d.generated))}</span>
+        <h1>Remote &amp; India AI &amp; Data Jobs</h1>
+        <p>Actively open, high-paying Global Remote roles and top-package India openings—pulled directly from company ATS boards (OpenAI, Anthropic, Databricks, Stripe, Sarvam, Cohere, LangChain, Zscaler) and global remote job boards. <a href="#/skills" class="jobs-dlink" style="font-size:inherit">View Skills &amp; Package Analytics &rarr;</a></p>
+      </header>
+
+      <section class="jp-stats" aria-label="Live job counts">
+        <div class="box jp-stat"><b>${st.total || items.length}</b><span>Active AI &amp; Data roles</span></div>
+        <div class="box jp-stat"><b>${st.remote || 0}</b><span>Remote openings</span></div>
+        <div class="box jp-stat"><b>${globalRemCount}</b><span>Worldwide / Anywhere</span></div>
+        <div class="box jp-stat"><b>${st.india || 0}</b><span>India openings</span></div>
+        <div class="box jp-stat"><b>${st.with_salary || 0}</b><span>With listed salary</span></div>
+        <div class="box jp-stat"><b>${st.this_week || 0}</b><span>Posted / updated 7d</span></div>
+      </section>
+
+      <div class="repo-tabs" role="tablist" id="jptabs"></div>
+
+      <div class="repo-tools jp-tools">
+        <label class="search"><span class="visually-hidden">Search jobs</span>${searchIcon}<input id="jpq" type="search" placeholder="Search role, company, skill (Python, MCP, Databricks, Bengaluru...)" autocomplete="off"></label>
+        <label class="sortbox"><span class="visually-hidden">AI &amp; Data Field</span><select class="select" id="jpfield"></select></label>
+        <label class="sortbox"><span class="visually-hidden">Company</span><select class="select" id="jpcomp"></select></label>
+        <label class="sortbox"><span class="visually-hidden">Sort</span><select class="select" id="jpsort">
+          <option value="new">Newest first</option>
+          <option value="salary">Highest listed salary</option>
+          <option value="company">Company A–Z</option>
+        </select></label>
+      </div>
+
+      <p class="result-line" id="jpline" aria-live="polite"></p>
+      <div class="jp-list" id="jplist"></div>
+
+      <div class="saved-tools" id="jpsavedtools" hidden>
+        <button class="btn" type="button" id="jpexport">Export saved jobs</button>
+        <label class="btn"><input type="file" id="jpimport" accept="application/json" hidden>Import saved jobs</label>
+      </div>`;
+
+    const q = main.querySelector("#jpq"); let tm;
+    q.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => this.set({ q: q.value.trim() }), 150); });
+    main.querySelector("#jpfield").addEventListener("change", (e) => this.set({ field: e.target.value }));
+    main.querySelector("#jpcomp").addEventListener("change", (e) => this.set({ comp: e.target.value }));
+    main.querySelector("#jpsort").addEventListener("change", (e) => this.set({ sort: e.target.value }));
+    main.querySelector("#jpexport").addEventListener("click", () => this.exportSaved());
+    main.querySelector("#jpimport").addEventListener("change", (e) => this.importSaved(e.target.files[0]));
+    this.update(params);
+  },
+  exportSaved() {
+    const blob = new Blob([JSON.stringify(loadJobSaved(), null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `saved-ai-jobs-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  },
+  async importSaved(file) {
+    if (!file) return;
+    try {
+      const incoming = JSON.parse(await file.text());
+      const merged = { ...loadJobSaved() };
+      for (const [id, v] of Object.entries(incoming)) if (v && v.title && v.url) merged[id] = merged[id] || v;
+      writeJobSaved(merged);
+      this.update(this.params, true);
+    } catch (err) { alert("That file is not a saved-jobs export."); }
+  },
+  set(patch, push = false) {
+    this.params = { ...this.params, ...patch };
+    setParams("/jobs", this.params, { push });
+    this.update(this.params);
+  },
+  update(params, keepLimit = false) {
+    if (keepLimit !== true || !this.limit) this.limit = 30;
+    this.params = { scope: "all", field: "all", comp: "all", sort: "new", q: "", ...params };
+    const p = this.params;
+    const items = store.jobListings?.items || [];
+    const saved = loadJobSaved();
+
+    const tabs = [
+      ["all", "All Jobs", items.length],
+      ["global", "\u{1F30D} Worldwide Remote", items.filter(isGlobalRemote).length],
+      ["remote", "\u{1F30E} All Remote", items.filter((x) => x.is_remote).length],
+      ["india", "\u{1F1EE}\u{1F1F3} India High-Package", items.filter((x) => x.region === "india").length],
+      ["salary", "\u{1F4B0} Salary Listed", items.filter((x) => !!x.salary).length],
+      ["saved", "\u{1F516} Saved", Object.keys(saved).length],
+    ];
+    main.querySelector("#jptabs").innerHTML = tabs.map(([k, l, n]) => `<button type="button" role="tab" data-scope="${k}" aria-selected="${k === p.scope}">${esc(l)} <span class="count">${n}</span></button>`).join("");
+
+    const fields = ["all", ...new Set(items.map((x) => x.field))].sort((a, b) => (a === "all" ? -1 : b === "all" ? 1 : a.localeCompare(b)));
+    main.querySelector("#jpfield").innerHTML = fields.map((f) => `<option value="${esc(f)}" ${p.field === f ? "selected" : ""}>${esc(f === "all" ? "All AI & Data fields" : f)}</option>`).join("");
+
+    const compCounts = {};
+    for (const x of items) compCounts[x.company] = (compCounts[x.company] || 0) + 1;
+    const comps = ["all", ...Object.keys(compCounts).sort((a, b) => a.localeCompare(b))];
+    main.querySelector("#jpcomp").innerHTML = comps.map((c) => `<option value="${esc(c)}" ${p.comp === c ? "selected" : ""}>${esc(c === "all" ? `All companies (${comps.length - 1})` : `${c} (${compCounts[c]})`)}</option>`).join("");
+
+    main.querySelector("#jpq").value = p.q || "";
+    main.querySelector("#jpsort").value = ["new", "salary", "company"].includes(p.sort) ? p.sort : "new";
+    main.querySelector("#jpsavedtools").hidden = p.scope !== "saved";
+
+    let list = p.scope === "saved" ? Object.values(saved).sort((a, b) => (b.savedAt || 0) - (a.savedAt || 0))
+      : items.filter((x) => {
+        if (p.scope === "global") return isGlobalRemote(x);
+        if (p.scope === "remote") return x.is_remote;
+        if (p.scope === "india") return x.region === "india";
+        if (p.scope === "salary") return !!x.salary;
+        return true;
+      });
+
+    if (p.field !== "all") list = list.filter((x) => x.field === p.field);
+    if (p.comp !== "all") list = list.filter((x) => x.company === p.comp);
+    const needle = fold(p.q || "");
+    if (needle) {
+      list = list.filter((x) => fold(`${x.title} ${x.company} ${x.location} ${x.work_mode} ${x.field} ${x.summary || ""} ${(x.skills || []).join(" ")}`).includes(needle));
+    }
+
+    if (p.scope !== "saved") {
+      list = [...list].sort(
+        p.sort === "salary" ? (a, b) => (b.salary_usd || 0) - (a.salary_usd || 0) || b.posted.localeCompare(a.posted)
+          : p.sort === "company" ? (a, b) => a.company.localeCompare(b.company) || b.posted.localeCompare(a.posted)
+            : (a, b) => b.posted.localeCompare(a.posted) || (b.salary_usd || 0) - (a.salary_usd || 0)
+      );
+    }
+
+    const shown = list.slice(0, this.limit);
+    const hasFilter = p.field !== "all" || p.comp !== "all" || !!p.q || (p.scope !== "all" && p.scope !== "saved");
+    main.querySelector("#jpline").innerHTML = `${plural(list.length, "open role")}${p.field !== "all" ? ` in <strong>${esc(p.field)}</strong>` : ""}${p.comp !== "all" ? ` at <strong>${esc(p.comp)}</strong>` : ""}${p.q ? ` matching &ldquo;${esc(p.q)}&rdquo;` : ""}${hasFilter ? ` <button type="button" class="clear-btn" data-jpclear>Clear filters</button>` : ""}`;
+
+    const el = main.querySelector("#jplist");
+    el.innerHTML = shown.length
+      ? shown.map((it) => this.card(it, !!saved[it.id])).join("") + (list.length > this.limit ? `<button class="more repo-more" type="button" data-jpmore>Show more (${list.length - this.limit} left)</button>` : "")
+      : `<p class="empty">${p.scope === "saved" ? "No saved jobs yet. Click the bookmark on any role to track applications here." : "No open roles match your current filters."}</p>`;
+  },
+  card(it, isSaved) {
+    const regionTag = it.region === "india"
+      ? `<span class="jp-loc jp-loc--india">\u{1F1EE}\u{1F1F3} ${esc(it.work_mode || it.location)}</span>`
+      : `<span class="jp-loc jp-loc--remote">${isGlobalRemote(it) ? "\u{1F30D}" : "\u{1F30E}"} ${esc(it.work_mode || it.location)}</span>`;
+    const salTag = it.salary ? `<span class="jp-sal">${esc(it.salary)}</span>` : "";
+    const tierTag = it.high_comp && !it.salary ? `<span class="jp-tier" title="Top-tier AI lab, remote platform, or GCC compensation band">Top-Comp Tier</span>` : "";
+    const saveBtn = `<button class="save" type="button" data-jpsave="${esc(it.id)}" aria-pressed="${isSaved}" aria-label="${isSaved ? "Remove from saved" : "Save"} job" title="${isSaved ? "Saved: click to remove" : "Save this job"}">${bookmark(isSaved)}</button>`;
+    return `<article class="box jp-card">
+      <div class="jp-card__main">
+        <div class="jp-card__meta">
+          <strong class="jp-company">${esc(it.company)}</strong>
+          ${regionTag}
+          ${salTag}
+          ${tierTag}
+          <span class="jp-src">${esc(it.source)}</span>
+          <time datetime="${esc(it.posted)}" title="${esc(new Date(it.posted).toLocaleString("en-GB"))}">${esc(relTime(it.posted))}</time>
+        </div>
+        <h3 class="jp-card__title"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
+        ${it.summary ? `<p class="jp-card__desc">${esc(it.summary)}</p>` : ""}
+        <div class="jp-card__foot">
+          <div class="jp-tags">
+            <button type="button" class="tag jp-field-tag" data-jpfield="${esc(it.field)}">${esc(it.field)}</button>
+            ${(it.skills || []).map((sk) => `<a class="tag" href="#/skills?tab=skills&q=${encodeURIComponent(sk.split(" ")[0])}" title="Inspect ${esc(sk)} demand in Skills Analytics">${esc(sk)}</a>`).join("")}
+          </div>
+          <div class="jp-actions">
+            <a class="btn btn--primary jp-apply" href="${esc(it.url)}" target="_blank" rel="noopener">Apply now &rarr;</a>
+          </div>
+        </div>
+      </div>
+      ${saveBtn}
+    </article>`;
+  },
+  click(e) {
+    const t = e.target.closest("button");
+    if (!t) return;
+    const d = t.dataset;
+    if (d.scope) { this.set({ scope: d.scope }, true); }
+    else if (d.jpfield) { this.set({ field: this.params.field === d.jpfield ? "all" : d.jpfield }, true); }
+    else if (d.jpclear !== undefined) { this.set({ scope: "all", field: "all", comp: "all", q: "" }, true); }
+    else if (d.jpmore !== undefined) { this.limit += 30; this.update(this.params, true); }
+    else if (d.jpsave) {
+      const saved = loadJobSaved();
+      const it = (store.jobListings?.items || []).find((x) => x.id === d.jpsave) || saved[d.jpsave];
+      if (saved[d.jpsave]) delete saved[d.jpsave]; else if (it) saved[d.jpsave] = { ...it, savedAt: Date.now() };
+      if (!writeJobSaved(saved)) alert("Your browser blocked saving. Check that site data is allowed.");
+      this.update(this.params, true);
     }
   },
 };

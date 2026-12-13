@@ -360,6 +360,8 @@ def test_jobs_payload_structure_and_live_signals():
     for row in payload["career_mapping"]:
         assert 4 <= row["in_range"][0] <= row["in_range"][1] <= 200, f"Bad in_range on {row['field']} {row['exp']}"
         assert 60 <= row["us_range"][0] <= row["us_range"][1] <= 600, f"Bad us_range on {row['field']} {row['exp']}"
+
+
     skill_ids = {s["id"] for s in payload["skills"]}
     for role in payload["roles"]:
         assert 0 <= role["demand_score"] <= 100
@@ -371,3 +373,18 @@ def test_jobs_payload_structure_and_live_signals():
     signals = {x["id"]: x for x in payload["live_signals"]["items"]}
     assert signals["agents-mcp"]["mentions_30d"] >= 2
     assert signals["agents-mcp"]["repo_heat"] == 700.0
+
+
+def test_job_listings_salary_region_and_relevance():
+    from pipeline import job_listings as jl
+    assert jl._parse_salary_text("Base salary: $180,000 - $260,000 plus equity") == ("$180k – $260k/yr", 260000)
+    assert jl._parse_salary_text("Ready to do impactful work ($180K - $245K)") == ("$180k – $245k/yr", 245000)
+    assert jl._parse_salary_text("No numeric salary here $") == ("", 0)
+    assert jl._region_info("Bengaluru, India", False) == ("india", False, "India · Bengaluru, India")
+    assert jl._region_info("Remote - India", True) == ("india", True, "India · Remote")
+    assert jl._region_info("Worldwide", True) == ("remote", True, "Remote · Worldwide / Anywhere")
+    assert jl._region_info("San Francisco, CA", False) == (None, False, "")
+    assert jl._is_relevant_ai_data("Staff Agentic AI Engineer")
+    assert jl._is_relevant_ai_data("Senior Data Engineer")
+    assert not jl._is_relevant_ai_data("Enterprise Account Executive, AI")
+    assert not jl._is_relevant_ai_data("Czech Speakers Needed to Help Train AI Agents on Tasks")

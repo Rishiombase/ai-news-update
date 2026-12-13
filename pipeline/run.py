@@ -13,7 +13,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import timedelta
 
-from . import build_site, config, insights, newsletter, repos, social, store
+from . import build_site, config, insights, job_listings, newsletter, repos, social, store
 from .classify import Classifier, is_ai_relevant
 from .dedupe import cluster, merge_exact
 from .embeddings import Embedder
@@ -94,6 +94,8 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--repos", action="store_true", help="refresh GitHub repos now (normally once a day)")
     ap.add_argument("--no-repos", action="store_true", help="skip the GitHub repo refresh")
     ap.add_argument("--no-social", action="store_true", help="skip the Buzz (discussion) refresh")
+    ap.add_argument("--jobs", action="store_true", help="refresh live Remote/India job listings now")
+    ap.add_argument("--no-jobs", action="store_true", help="skip the live job listings refresh")
     ap.add_argument("--no-insights", action="store_true", help="skip AI-written 'why it matters' lines")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args(argv)
@@ -169,6 +171,11 @@ def main(argv: list[str] | None = None) -> None:
             social.refresh(now)
         except Exception:
             log.exception("buzz: refresh failed; keeping the previous discussion data")
+    if not args.no_fetch and not args.no_jobs:
+        try:
+            job_listings.refresh(now, force=args.jobs)
+        except Exception:
+            log.exception("jobs: refresh failed; keeping the previous listings")
     if not args.no_fetch and not args.no_insights:
         try:
             insights.run(articles, state, now)

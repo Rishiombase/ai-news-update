@@ -6,7 +6,7 @@ import logging
 from collections import Counter
 from datetime import datetime, timedelta
 
-from . import config, jobs, repos, social, store
+from . import config, job_listings, jobs, repos, social, store
 from .focus import is_tech
 from .scoring import category_stats, hotness, trending
 from .textutil import parse_iso, to_utc_iso
@@ -125,7 +125,10 @@ def build(articles: dict[str, dict], state: dict, now: datetime) -> None:
         _write(config.SITE_DATA_DIR / "repos-archive.json", archive)
         log.info("site data: %d repos in the history archive", archive["count"])
     _write(config.SITE_DATA_DIR / "buzz.json", buzz)
-    jobs_payload = jobs.site_payload(articles, now)
-    _write(config.SITE_DATA_DIR / "jobs.json", jobs_payload)
+    skills_payload = jobs.site_payload(articles, now)
+    _write(config.SITE_DATA_DIR / "skills.json", skills_payload)
+    _write(config.SITE_DATA_DIR / "jobs.json", skills_payload)
+    listings_payload = job_listings.site_payload(now)
+    _write(config.SITE_DATA_DIR / "job_listings.json", listings_payload)
     log.info("site data: %d buzz items (%d linked to stories, %d to repos)", len(buzz["items"]), len(article_buzz), len(repo_buzz))
     log.info("site data: %d latest, %d papers, %d archive months", len(latest), len(recent_papers), len(months))
