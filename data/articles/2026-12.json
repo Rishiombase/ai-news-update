@@ -7769,14 +7769,14 @@
    "github": "https://github.com/ShihMengLi/casual_exo2ego",
    "hf_url": "https://huggingface.co/papers/2612.16424",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16424.png",
-   "upvotes": 20
+   "upvotes": 21
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
   "id": "bb77e3aeba6b",
   "kind": "paper",
   "published": "2026-12-10T00:00:00Z",
-  "score": 50.4,
+  "score": 50.8,
   "source_id": "hf-papers",
   "summary": "Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework that generates egocentric video from a single monocular exocentric video.",
   "tags": [
@@ -8010,7 +8010,7 @@
    "github": "https://github.com/Halley-Lab/Awesome-3D-Coding",
    "hf_url": "https://huggingface.co/papers/2612.17181",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17181.png",
-   "upvotes": 130
+   "upvotes": 131
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -8777,7 +8777,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.17172",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
-   "upvotes": 53
+   "upvotes": 55
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -18803,7 +18803,7 @@
    "github": "https://github.com/QwenLM/Qwen-SVG",
    "hf_url": "https://huggingface.co/papers/2612.15631",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
-   "upvotes": 57
+   "upvotes": 60
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
