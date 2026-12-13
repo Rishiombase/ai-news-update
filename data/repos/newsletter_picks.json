@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-13T08:34:13Z",
+  "as_of": "2026-12-13T08:40:10Z",
   "gems": [
    {
     "created": "2026-09-15T03:39:15Z",
@@ -791,7 +791,7 @@
     "permissive": false,
     "pushed": "2026-12-12T22:53:14Z",
     "quickstart": "npm install sculta-3d",
-    "reason": "+13,747 stars this week (average since launch)",
+    "reason": "+13,742 stars this week (average since launch)",
     "release": {
      "date": "2026-12-07T06:24:26Z",
      "tag": "v0.4.6"
@@ -811,7 +811,7 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 13747,
+    "week": 13742,
     "why": null
    },
    {
@@ -888,7 +888,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-13T08:34:13Z",
+  "as_of": "2026-12-13T08:40:10Z",
   "gems": [
    {
     "created": "2026-09-15T03:39:15Z",
@@ -1236,7 +1236,7 @@
     "permissive": false,
     "pushed": "2026-12-12T22:53:14Z",
     "quickstart": "npm install sculta-3d",
-    "reason": "+13,747 stars this week (average since launch)",
+    "reason": "+13,742 stars this week (average since launch)",
     "release": {
      "date": "2026-12-07T06:24:26Z",
      "tag": "v0.4.6"
@@ -1256,7 +1256,7 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 13747,
+    "week": 13742,
     "why": null
    },
    {
