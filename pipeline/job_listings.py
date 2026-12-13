@@ -26,8 +26,8 @@ ITEMS_FILE = JOBS_DIR / "items.json"
 STATE_FILE = JOBS_DIR / "state.json"
 
 REFRESH_HOURS = 4
-MAX_AGE_DAYS = 45
-MAX_SITE_ITEMS = 600
+MAX_AGE_DAYS = 90
+MAX_SITE_ITEMS = 1200
 
 # Public ATS boards verified to return Remote and/or India AI/Data openings.
 GREENHOUSE_BOARDS = [
@@ -55,6 +55,11 @@ GREENHOUSE_BOARDS = [
     ("samsara", "Samsara", True),
     ("mixpanel", "Mixpanel", True),
     ("cockroachlabs", "Cockroach Labs", True),
+    ("purestorage", "Pure Storage", True),
+    ("highradius", "HighRadius", True),
+    ("zenoti", "Zenoti", True),
+    ("commerceiq", "CommerceIQ", True),
+    ("observeai", "Observe.AI", True),
 ]
 
 ASHBY_BOARDS = [
@@ -91,7 +96,7 @@ _EXCLUDED_LOC_RE = re.compile(
     r"\b(united states|usa|u\.s\.|us only|north america|americas|amer\b|canada|latam|"
     r"brazil|mexico|argentina|chile|colombia|emea|europe|eu\b|united kingdom|uk\b|"
     r"england|germany|france|spain|poland|netherlands|ireland|australia|new zealand|"
-    r"singapore|japan|korea|california|new york|texas|washington|seattle|austin|"
+    r"singapore|japan|korea|au\b|nz\b|sg\b|anz\b|california|new york|texas|washington|seattle|austin|"
     r"chicago|boston|san francisco|mountain view|london|paris|munich|berlin|toronto|dublin)\b",
     re.I,
 )
@@ -124,7 +129,8 @@ _NON_TECH_NOISE_RE = re.compile(
     r"people partner|human resources|hr\b|payroll|accountant|controller|tax\b|paralegal|"
     r"counsel|attorney|copywriter|social media|events manager|office manager|receptionist|"
     r"executive assistant|customer success manager|field marketing|"
-    r"speakers needed|help train ai|data labeler|annotator|freelance writer|translation)\b",
+    r"speakers needed|help train ai|data labeler|annotator|annotation|ai training specialist|"
+    r"ai trainer|llm trainer|bilingual evaluator|ai feedback|model trainer|ai tutor|freelance writer|translation)\b",
     re.I,
 )
 
@@ -354,48 +360,69 @@ def _fetch_ashby(http: HttpClient, slug: str, company: str, high_comp: bool, now
     return out
 
 
+def _parse_himalayas_row(j: dict, now: datetime) -> dict | None:
+    title = (j.get("title") or "").strip()
+    cats = " ".join(j.get("categories", []) or [])
+    desc = clean_html(j.get("description") or j.get("excerpt") or "")
+    if not _is_relevant_ai_data(title, cats, desc[:400]):
+        return None
+    locs = j.get("locationRestrictions") or []
+    region, rem_flag, work_mode = _region_info(", ".join(locs), True, locs, title=title, desc=desc)
+    if not region:
+        return None
+    mn, mx = j.get("minSalary") or 0, j.get("maxSalary") or 0
+    cur = j.get("currency") or "USD"
+    sal_str = ""
+    sal_usd = 0
+    if mx and cur == "USD" and mx >= 40000:
+        sal_str = f"${round(mn / 1000)}k – ${round(mx / 1000)}k/yr" if mn else f"Up to ${round(mx / 1000)}k/yr"
+        sal_usd = int(mx)
+    else:
+        sal_str, sal_usd = _parse_salary_text(desc)
+    url = j.get("applicationLink") or j.get("guid") or ""
+    if not url:
+        return None
+    return {
+        "id": _job_id(f"him:{url}"),
+        "title": title,
+        "company": (j.get("companyName") or "Remote Company").strip(),
+        "location": ", ".join(locs) if locs else "Worldwide",
+        "region": region,
+        "is_remote": rem_flag,
+        "work_mode": work_mode,
+        "field": _classify_field(title, f"{cats} {desc[:250]}"),
+        "salary": sal_str,
+        "salary_usd": sal_usd,
+        "high_comp": sal_usd >= 120000,
+        "source": "Himalayas",
+        "posted": _parse_dt(j.get("pubDate"), now),
+        "url": url,
+        "summary": summarize(j.get("excerpt") or desc, 190),
+        "skills": _extract_skills(f"{title} {cats} {desc[:1200]}"),
+    }
+
+
 def _fetch_himalayas(http: HttpClient, now: datetime) -> list[dict]:
     out = []
-    for offset in (0, 50):
-        resp = http.get("https://himalayas.app/jobs/api", params={"limit": 50, "offset": offset})
-        for j in resp.json().get("jobs", []):
-            title = (j.get("title") or "").strip()
-            cats = " ".join(j.get("categories", []) or [])
-            desc = clean_html(j.get("description") or j.get("excerpt") or "")
-            if not _is_relevant_ai_data(title, cats, desc[:400]):
+    seen_urls: set[str] = set()
+    queries = [("https://himalayas.app/jobs/api", {"limit": 50, "offset": off}) for off in (0, 50)]
+    for q in ("AI", "Machine Learning", "Data Engineer", "Data Scientist", "MLOps", "LLM"):
+        for page in (1, 2):
+            queries.append(("https://himalayas.app/jobs/api/search", {"q": q, "country": "IN", "page": page}))
+        queries.append(("https://himalayas.app/jobs/api/search", {"q": q, "worldwide": "true", "page": 1}))
+
+    for endpoint, params in queries:
+        try:
+            resp = http.get(endpoint, params=params)
+            jobs = resp.json().get("jobs", [])
+        except Exception:
+            continue
+        for j in jobs:
+            row = _parse_himalayas_row(j, now)
+            if not row or row["url"] in seen_urls:
                 continue
-            locs = j.get("locationRestrictions") or []
-            region, rem_flag, work_mode = _region_info(", ".join(locs), True, locs, title=title, desc=desc)
-            if not region:
-                continue
-            mn, mx = j.get("minSalary") or 0, j.get("maxSalary") or 0
-            cur = j.get("currency") or "USD"
-            sal_str = ""
-            sal_usd = 0
-            if mx and cur == "USD" and mx >= 40000:
-                sal_str = f"${round(mn / 1000)}k – ${round(mx / 1000)}k/yr" if mn else f"Up to ${round(mx / 1000)}k/yr"
-                sal_usd = int(mx)
-            url = j.get("applicationLink") or j.get("guid") or ""
-            if not url:
-                continue
-            out.append({
-                "id": _job_id(f"him:{url}"),
-                "title": title,
-                "company": (j.get("companyName") or "Remote Company").strip(),
-                "location": ", ".join(locs) if locs else "Worldwide",
-                "region": region,
-                "is_remote": rem_flag,
-                "work_mode": work_mode,
-                "field": _classify_field(title, f"{cats} {desc[:250]}"),
-                "salary": sal_str,
-                "salary_usd": sal_usd,
-                "high_comp": sal_usd >= 120000,
-                "source": "Himalayas",
-                "posted": _parse_dt(j.get("pubDate"), now),
-                "url": url,
-                "summary": summarize(j.get("excerpt") or desc, 190),
-                "skills": _extract_skills(f"{title} {cats} {desc[:1200]}"),
-            })
+            seen_urls.add(row["url"])
+            out.append(row)
     return out
 
 
@@ -571,6 +598,75 @@ def _fetch_jobicy(http: HttpClient, now: datetime) -> list[dict]:
     return out
 
 
+def _workday_posted_iso(posted_on: str, now: datetime) -> str:
+    txt = (posted_on or "").lower()
+    days = 20
+    if "today" in txt:
+        days = 0
+    elif "yesterday" in txt:
+        days = 1
+    elif m := re.search(r"(\d+)\+\s*days", txt):
+        days = int(m.group(1)) + 5
+    elif m := re.search(r"(\d+)\s*days?", txt):
+        days = int(m.group(1))
+    return to_utc_iso(now - timedelta(days=days))
+
+
+def _fetch_salesforce_india(http: HttpClient, now: datetime) -> list[dict]:
+    base = "https://salesforce.wd12.myworkdayjobs.com"
+    api_url = f"{base}/wday/cxs/salesforce/External_Career_Site/jobs"
+    headers = {"Accept": "application/json", "Content-Type": "application/json"}
+    out = []
+    seen_paths: set[str] = set()
+    for offset in range(0, 160, 20):
+        resp = http.session.post(
+            api_url,
+            json={"limit": 20, "offset": offset, "searchText": "India", "appliedFacets": {}},
+            headers=headers,
+            timeout=20,
+        )
+        resp.raise_for_status()
+        rows = resp.json().get("jobPostings") or []
+        if not rows:
+            break
+        for j in rows:
+            title = (j.get("title") or "").strip()
+            ext_path = (j.get("externalPath") or "").strip()
+            if not title or not ext_path or ext_path in seen_paths:
+                continue
+            seen_paths.add(ext_path)
+            loc = (j.get("locationsText") or "").strip()
+            path_words = re.sub(r"[/\-_]+", " ", ext_path)
+            if not _INDIA_RE.search(f"{loc} {path_words}"):
+                continue
+            if not _is_relevant_ai_data(title, ai_native=True):
+                continue
+            is_rem = bool(_REMOTE_RE.search(f"{loc} {title}"))
+            display_loc = loc if _INDIA_RE.search(loc) else "India"
+            city_m = re.search(r"India\s+([A-Za-z]+)", path_words)
+            if display_loc == "India" and city_m and city_m.group(1).lower() not in {"remote", "virtual"}:
+                display_loc = f"India · {city_m.group(1)}"
+            out.append({
+                "id": _job_id(f"wd:salesforce:{ext_path}"),
+                "title": title,
+                "company": "Salesforce",
+                "location": display_loc,
+                "region": "india",
+                "is_remote": is_rem,
+                "work_mode": "India · Remote" if is_rem else f"India · {display_loc}",
+                "field": _classify_field(title, ""),
+                "salary": "",
+                "salary_usd": 0,
+                "high_comp": True,
+                "source": "Workday",
+                "posted": _workday_posted_iso(j.get("postedOn") or "", now),
+                "url": f"{base}/en-US/External_Career_Site{ext_path}",
+                "summary": f"{title} at Salesforce ({display_loc}). Live role on Salesforce Careers.",
+                "skills": _extract_skills(title),
+            })
+    return out
+
+
 def load_items() -> list[dict]:
     if not ITEMS_FILE.exists():
         return []
@@ -609,6 +705,7 @@ def refresh(now: datetime, force: bool = False) -> bool:
     tasks.append(("remotive", lambda: _fetch_remotive(http, now)))
     tasks.append(("workingnomads", lambda: _fetch_workingnomads(http, now)))
     tasks.append(("jobicy", lambda: _fetch_jobicy(http, now)))
+    tasks.append(("wd:salesforce", lambda: _fetch_salesforce_india(http, now)))
 
     collected: list[dict] = []
     ok_sources = 0
