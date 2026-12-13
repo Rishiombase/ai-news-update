@@ -1054,6 +1054,8 @@ const JobsView = {
         ${j.kpis.map((k) => `<div class="box jobs-kpi"><span class="jobs-kpi__val">${esc(k.value)}</span><strong>${esc(k.label)}</strong><p>${esc(k.detail)}</p></div>`).join("")}
       </section>
 
+      <section class="jobs-dash" id="jdash" aria-label="Visual market dashboard"></section>
+
       ${shiftHTML}
 
       <section class="jobs-pulse" aria-label="Skill demand summary">
@@ -1102,9 +1104,11 @@ const JobsView = {
   update(params) {
     const j = store.jobs;
     const pf = loadJobsPf();
-    this.params = { tab: "mapping", field: "all", exp: "all", mview: "cards", track: "all", sort: "demand", status: "all", cat: "all", sview: "table", q: "", ...params };
+    this.params = { tab: "mapping", dcur: "in", dexp: "2–5 yrs", field: "all", exp: "all", mview: "cards", track: "all", sort: "demand", status: "all", cat: "all", sview: "table", q: "", ...params };
     const p = this.params;
     const tab = ["mapping", "roles", "skills", "portfolio"].includes(p.tab) ? p.tab : "mapping";
+
+    this.renderDashboard(p, j);
 
     main.querySelectorAll("#jtabs [data-jtab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.jtab === tab)));
     const pfCount = main.querySelector("#jpfcount");
@@ -1114,6 +1118,148 @@ const JobsView = {
     else if (tab === "roles") this.renderRoles(p, j, pf);
     else if (tab === "skills") this.renderSkills(p, j, pf);
     else this.renderPortfolio(p, j, pf);
+  },
+  renderDashboard(p, j) {
+    const dash = main.querySelector("#jdash");
+    if (!dash) return;
+
+    // 1. Role Market Direction Donut (from j.roles)
+    const surgingN = j.roles.filter((r) => r.tier === "very-high").length;
+    const refreshN = j.roles.filter((r) => r.tier === "rising" || r.tier === "steady").length;
+    const coolingN = j.roles.filter((r) => r.tier === "declining").length;
+    const totalR = Math.max(1, surgingN + refreshN + coolingN);
+    const circ = 2 * Math.PI * 42;
+    const l1 = (surgingN / totalR) * circ;
+    const l2 = (refreshN / totalR) * circ;
+    const l3 = (coolingN / totalR) * circ;
+    const growthPct = Math.round(((surgingN + refreshN) / totalR) * 100);
+
+    // 2. Role Demand & YoY Momentum (selected benchmark roles spanning surging -> declining)
+    const benchIds = ["agentic-engineer", "ai-evals-engineer", "llmops-infra-engineer", "ai-architect", "agentops-engineer", "ai-governance-lead", "ml-platform-traditional", "standalone-prompt-eng", "basic-wrapper-crud"];
+    const benchRoles = benchIds.map((id) => j.roles.find((r) => r.id === id)).filter(Boolean);
+
+    // 3. Package Ladder Chart (from j.career_mapping for selected experience & currency)
+    const cur = p.dcur === "us" ? "us" : "in";
+    const dexp = ["0–2 yrs", "2–5 yrs", "5–9 yrs", "9+ yrs"].includes(p.dexp) ? p.dexp : "2–5 yrs";
+    const matchBand = (expStr) => {
+      if (dexp === "0–2 yrs") return expStr.includes("0–2") || expStr.includes("1–3");
+      if (dexp === "2–5 yrs") return expStr.includes("2–5") || expStr.includes("3–6");
+      if (dexp === "5–9 yrs") return expStr.includes("5–9") || expStr.includes("6–10");
+      return expStr.includes("9+") || expStr.includes("9–14") || expStr.includes("10+") || expStr.includes("14+");
+    };
+    const pkgRows = (j.career_mapping || [])
+      .filter((r) => matchBand(r.exp))
+      .map((r) => {
+        const rng = cur === "us" ? (r.us_range || [0, 0]) : (r.in_range || [0, 0]);
+        return { field: r.field, min: rng[0], max: rng[1], signal: r.signal };
+      })
+      .sort((a, b) => b.max - a.max);
+    const axisMax = Math.max(1, ...pkgRows.map((x) => x.max));
+    const fmtPkg = (mn, mx) => {
+      if (cur === "us") return `$${mn}–${mx}k`;
+      const f = (v) => (v >= 100 ? `${(v / 100).toFixed(v % 100 === 0 ? 0 : 1)}Cr` : `${v}L`);
+      return `₹${f(mn)}–${f(mx)}`;
+    };
+
+    // 4. Top 8 Actively Hired Skills
+    const topSkills = [...j.skills].sort((a, b) => b.demand_score - a.demand_score).slice(0, 8);
+
+    dash.innerHTML = `
+      <div class="box jobs-dcard">
+        <div class="jobs-dcard__head">
+          <div>
+            <span class="box-h">MARKET DIRECTION</span>
+            <h3>AI &amp; Data Role Split (${totalR} roles)</h3>
+          </div>
+          <button type="button" class="jobs-dlink" data-jtab="roles">View all roles &rarr;</button>
+        </div>
+        <div class="jobs-donut-wrap">
+          <svg class="jobs-donut" viewBox="0 0 110 110" aria-hidden="true">
+            <circle cx="55" cy="55" r="42" fill="none" stroke="rgba(15,26,58,0.07)" stroke-width="14"/>
+            <circle cx="55" cy="55" r="42" fill="none" stroke="#0E9F6E" stroke-width="14" stroke-dasharray="${l1.toFixed(1)} ${circ.toFixed(1)}" transform="rotate(-90 55 55)"/>
+            <circle cx="55" cy="55" r="42" fill="none" stroke="#5B3DF5" stroke-width="14" stroke-dasharray="${l2.toFixed(1)} ${circ.toFixed(1)}" stroke-dashoffset="${(-l1).toFixed(1)}" transform="rotate(-90 55 55)"/>
+            <circle cx="55" cy="55" r="42" fill="none" stroke="#DC2655" stroke-width="14" stroke-dasharray="${l3.toFixed(1)} ${circ.toFixed(1)}" stroke-dashoffset="${(-(l1 + l2)).toFixed(1)}" transform="rotate(-90 55 55)"/>
+            <text x="55" y="52" text-anchor="middle" class="jobs-donut__pct">${growthPct}%</text>
+            <text x="55" y="66" text-anchor="middle" class="jobs-donut__sub">Growing / Upskill</text>
+          </svg>
+          <ul class="jobs-dlegend">
+            <li><i style="background:#0E9F6E"></i><span><strong>${surgingN} roles</strong> Very high demand &amp; surging</span></li>
+            <li><i style="background:#5B3DF5"></i><span><strong>${refreshN} roles</strong> Rising &amp; role refresh</span></li>
+            <li><i style="background:#DC2655"></i><span><strong>${coolingN} roles</strong> Cooling / automated</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="box jobs-dcard">
+        <div class="jobs-dcard__head">
+          <div>
+            <span class="box-h">DEMAND VS. CONTRACTION</span>
+            <h3>Role Demand &amp; YoY Shift</h3>
+          </div>
+          <span class="jobs-dcard__hint">0–100 score</span>
+        </div>
+        <div class="jobs-bars">
+          ${benchRoles.map((r) => {
+            const cls = r.tier === "declining" ? "dn" : r.tier === "steady" ? "flat" : "up";
+            const short = r.title.split("(")[0].replace(" & Multi-Agent Systems", "").replace(" & AI Inference Infrastructure", "").replace(", Reliability & Guardrails", "").replace(", Risk & Compliance", "").trim();
+            return `<div class="jobs-bar-row">
+              <span class="jobs-bar-lbl" title="${esc(r.title)}">${esc(short)}</span>
+              <div class="jobs-bar-track"><div class="jobs-bar-fill jobs-bar-fill--${cls}" style="width:${r.demand_score}%"></div></div>
+              <span class="jobs-bar-val ${cls}">${r.demand_score} <small>${esc(r.trend_label.replace(" YoY", ""))}</small></span>
+            </div>`;
+          }).join("")}
+        </div>
+      </div>
+
+      <div class="box jobs-dcard">
+        <div class="jobs-dcard__head">
+          <div>
+            <span class="box-h">PACKAGE COMPARISON</span>
+            <h3>Expected Package by Field (${esc(dexp)})</h3>
+          </div>
+          <div class="jobs-dtoggles">
+            <div class="seg" role="group" aria-label="Currency">
+              <button type="button" data-dcur="in" aria-pressed="${cur === "in"}">India</button>
+              <button type="button" data-dcur="us" aria-pressed="${cur === "us"}">US</button>
+            </div>
+          </div>
+        </div>
+        <div class="chips jobs-dexp-chips" role="group" aria-label="Experience band">
+          ${["0–2 yrs", "2–5 yrs", "5–9 yrs", "9+ yrs"].map((ex) => `<button type="button" data-dexp="${esc(ex)}" aria-pressed="${dexp === ex}">${esc(ex)}</button>`).join("")}
+        </div>
+        <div class="jobs-rchart">
+          ${pkgRows.map((x) => {
+            const left = (100 * x.min / axisMax).toFixed(1);
+            const width = Math.max(4, (100 * (x.max - x.min) / axisMax)).toFixed(1);
+            const shortField = x.field.replace(" & Business Intelligence", "").replace(" & Lakehouse", "").replace(" & Predictive ML", "").replace("Management & Enablement", "PM").replace(", Risk, Security & Evals", " & Security");
+            return `<button type="button" class="jobs-rchart__row" data-jump-field="${esc(x.field)}" title="Filter mapping to ${esc(x.field)}">
+              <span class="jobs-rchart__lbl">${esc(shortField)}</span>
+              <span class="jobs-rchart__track"><i style="left:${left}%;width:${width}%"></i></span>
+              <span class="jobs-rchart__val">${esc(fmtPkg(x.min, x.max))}</span>
+            </button>`;
+          }).join("")}
+        </div>
+      </div>
+
+      <div class="box jobs-dcard">
+        <div class="jobs-dcard__head">
+          <div>
+            <span class="box-h">MOST WANTED SKILLS</span>
+            <h3>Top 8 Skills Companies Hire For</h3>
+          </div>
+          <button type="button" class="jobs-dlink" data-jtab="skills">All ${j.skills.length} skills &rarr;</button>
+        </div>
+        <div class="jobs-bars">
+          ${topSkills.map((s) => {
+            const cls = s.status === "rising" ? "up" : "must";
+            return `<button type="button" class="jobs-bar-row jobs-bar-row--btn" data-skill-jump="${esc(s.id)}" title="Inspect ${esc(s.name)}">
+              <span class="jobs-bar-lbl">${esc(s.name.split("(")[0].trim())}</span>
+              <div class="jobs-bar-track"><div class="jobs-bar-fill jobs-bar-fill--${cls}" style="width:${s.demand_score}%"></div></div>
+              <span class="jobs-bar-val">${s.demand_score}</span>
+            </button>`;
+          }).join("")}
+        </div>
+      </div>`;
   },
   renderMapping(p, j) {
     const rows = j.career_mapping || [];
@@ -1556,6 +1702,12 @@ const JobsView = {
     if (!t) return;
     const d = t.dataset;
     if (d.jtab) { this.set({ tab: d.jtab, focus: "" }, true); }
+    else if (d.dcur) { this.set({ dcur: d.dcur }); }
+    else if (d.dexp) { this.set({ dexp: d.dexp }); }
+    else if (d.jumpField) {
+      this.set({ tab: "mapping", field: d.jumpField }, true);
+      main.querySelector("#jtabs")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
     else if (d.exp !== undefined) { this.set({ exp: d.exp }, true); }
     else if (d.mview) { this.set({ mview: d.mview }, true); }
     else if (d.track !== undefined) { this.set({ track: d.track }, true); }

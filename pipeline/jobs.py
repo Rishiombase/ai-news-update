@@ -1684,6 +1684,31 @@ def compute_live_signals(articles: dict[str, dict], now: datetime, repo_themes: 
     return {"theme_date": theme_day, "items": signals}
 
 
+def _parse_in_range(text: str) -> list[int]:
+    vals = []
+    def _to_lpa(num_s: str, unit: str | None, tail: str) -> int:
+        num = float(num_s)
+        if unit == "Cr" or (unit is None and num < 3.0 and "Cr" in tail):
+            num *= 100.0
+        return round(num)
+
+    pat = r"₹\s*(\d+(?:\.\d+)?)\s*(LPA|L|Cr)?(?:\s*[–-]\s*₹?\s*(\d+(?:\.\d+)?)\s*(LPA|L|Cr)?)?"
+    for m in re.finditer(pat, text):
+        vals.append(_to_lpa(m.group(1), m.group(2), text[m.end(1):m.end(1) + 16]))
+        if m.group(3):
+            vals.append(_to_lpa(m.group(3), m.group(4), text[m.end(3):m.end(3) + 10]))
+    return [min(vals), max(vals)] if vals else [0, 0]
+
+
+def _parse_us_range(text: str) -> list[int]:
+    vals = [int(m.group(1)) for m in re.finditer(r"\$(\d+)k", text)]
+    return [min(vals), max(vals)] if vals else [0, 0]
+
+
+def _enrich_mapping(rows: list[dict]) -> list[dict]:
+    return [{**r, "in_range": _parse_in_range(r["pkg_in"]), "us_range": _parse_us_range(r["pkg_us"])} for r in rows]
+
+
 def site_payload(articles: dict[str, dict], now: datetime, repo_themes: dict | None = None) -> dict:
     """Build the JSON payload consumed by the Skills and Jobs frontend tab."""
     iso_year, iso_week, _ = now.isocalendar()
@@ -1694,7 +1719,7 @@ def site_payload(articles: dict[str, dict], now: datetime, repo_themes: dict | N
         "kpis": KPIS,
         "live_signals": compute_live_signals(articles, now, repo_themes),
         "it_market_shift": IT_MARKET_SHIFT,
-        "career_mapping": CAREER_MAPPING,
+        "career_mapping": _enrich_mapping(CAREER_MAPPING),
         "role_categories": ROLE_CATEGORIES,
         "roles": ROLES,
         "skills": SKILLS,

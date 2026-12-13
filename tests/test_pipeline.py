@@ -357,6 +357,9 @@ def test_jobs_payload_structure_and_live_signals():
     assert payload["roles"] and payload["skills"] and payload["portfolios"]
     assert payload["it_market_shift"]["migrations"] and len(payload["career_mapping"]) >= 40
     assert payload["week_label"].startswith("2026-W")
+    for row in payload["career_mapping"]:
+        assert 4 <= row["in_range"][0] <= row["in_range"][1] <= 200, f"Bad in_range on {row['field']} {row['exp']}"
+        assert 60 <= row["us_range"][0] <= row["us_range"][1] <= 600, f"Bad us_range on {row['field']} {row['exp']}"
     skill_ids = {s["id"] for s in payload["skills"]}
     for role in payload["roles"]:
         assert 0 <= role["demand_score"] <= 100

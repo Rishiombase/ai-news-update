@@ -786,3 +786,45 @@ button.cov__row:hover .cov__label { text-decoration: underline; }
 .jobs-map-table { min-width: 900px; }
 .jobs-pkg-cell { font-size: var(--fs-xs); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .jobs-pkg-cell b { color: #0B7A55; }
+
+.jobs-dash { display: grid; gap: 14px; grid-template-columns: 1fr; margin-bottom: 16px; }
+@media (min-width: 920px) { .jobs-dash { grid-template-columns: 1fr 1fr; } }
+.jobs-dcard { padding: 16px 18px; border-radius: var(--r-l); display: flex; flex-direction: column; gap: 10px; }
+.jobs-dcard__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.jobs-dcard__head h3 { margin: 2px 0 0; font-family: var(--serif); font-size: 1.1rem; line-height: 1.25; }
+.jobs-dcard__hint { font-size: var(--fs-xs); color: var(--slate); font-weight: 600; white-space: nowrap; }
+.jobs-dlink { background: none; border: 0; color: var(--brand-ink); font-size: var(--fs-xs); font-weight: 700; cursor: pointer; padding: 2px 0; white-space: nowrap; }
+.jobs-dlink:hover { text-decoration: underline; }
+.jobs-donut-wrap { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: auto 0; padding: 4px 0; }
+.jobs-donut { width: 122px; height: 122px; flex-shrink: 0; }
+.jobs-donut__pct { font-family: var(--serif); font-size: 1.25rem; font-weight: 700; fill: var(--ink); }
+.jobs-donut__sub { font-size: 0.45rem; font-weight: 700; fill: var(--slate); text-transform: uppercase; letter-spacing: 0.04em; }
+.jobs-dlegend { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: var(--fs-xs); color: var(--ink-2); }
+.jobs-dlegend li { display: flex; align-items: center; gap: 8px; }
+.jobs-dlegend i { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; }
+.jobs-bars { display: grid; gap: 6px; }
+.jobs-bar-row { display: grid; grid-template-columns: minmax(110px, 155px) 1fr auto; gap: 8px; align-items: center; font-size: var(--fs-xs); }
+.jobs-bar-row--btn { width: 100%; background: none; border: 0; padding: 2px 0; text-align: left; cursor: pointer; }
+.jobs-bar-row--btn:hover .jobs-bar-lbl { color: var(--brand-ink); text-decoration: underline; }
+.jobs-bar-lbl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink); font-weight: 600; }
+.jobs-bar-track { height: 8px; border-radius: 999px; background: rgba(15, 26, 58, 0.07); overflow: hidden; }
+.jobs-bar-fill { height: 100%; border-radius: 999px; background: var(--brand); }
+.jobs-bar-fill--up { background: linear-gradient(90deg, #0E9F6E, #22C55E); }
+.jobs-bar-fill--must { background: var(--grad); }
+.jobs-bar-fill--flat { background: #6A7392; }
+.jobs-bar-fill--dn { background: #DC2655; }
+.jobs-bar-val { font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ink); min-width: 68px; text-align: right; }
+.jobs-bar-val.up { color: #0B7A55; }
+.jobs-bar-val.dn { color: #C5164E; }
+.jobs-bar-val.flat { color: var(--slate); }
+.jobs-bar-val small { font-weight: 700; opacity: 0.85; }
+.jobs-dtoggles .seg button { padding: 4px 10px; font-size: 0.72rem; }
+.jobs-dexp-chips { gap: 4px; }
+.jobs-dexp-chips button { padding: 3px 9px; font-size: 0.72rem; }
+.jobs-rchart { display: grid; gap: 5px; }
+.jobs-rchart__row { display: grid; grid-template-columns: minmax(105px, 145px) 1fr auto; gap: 8px; align-items: center; background: none; border: 0; padding: 2px 0; font-size: 0.75rem; text-align: left; cursor: pointer; }
+.jobs-rchart__row:hover .jobs-rchart__lbl { color: var(--brand-ink); text-decoration: underline; }
+.jobs-rchart__lbl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink); font-weight: 600; }
+.jobs-rchart__track { position: relative; height: 8px; border-radius: 999px; background: rgba(15, 26, 58, 0.07); overflow: hidden; }
+.jobs-rchart__track i { position: absolute; top: 0; bottom: 0; border-radius: 999px; background: linear-gradient(90deg, #0E9F6E, #1E88F0); display: block; }
+.jobs-rchart__val { font-weight: 700; color: #0B7A55; font-variant-numeric: tabular-nums; white-space: nowrap; min-width: 66px; text-align: right; }
