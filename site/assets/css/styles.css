@@ -745,3 +745,44 @@ button.cov__row:hover .cov__label { text-decoration: underline; }
 .jobs-details__body { display: grid; gap: 10px; padding-top: 10px; }
 .jobs-dlist { margin: 0; padding-left: 17px; display: grid; gap: 4px; color: var(--ink-2); line-height: 1.48; }
 .jobs-cpath { margin: 0; color: var(--ink); font-weight: 600; line-height: 1.45; }
+
+.jobs-shift { padding: 18px 20px; border-radius: var(--r-l); margin-bottom: 14px; }
+.jobs-shift__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px 18px; margin-bottom: 12px; }
+.jobs-shift__title { margin: 4px 0 0; font-family: var(--serif); font-size: 1.15rem; line-height: 1.4; max-width: 72ch; color: var(--ink); }
+.jobs-cadence { font-size: var(--fs-xs); font-weight: 700; color: var(--brand-ink); background: rgba(91, 61, 245, 0.08); border: 1px solid rgba(91, 61, 245, 0.16); padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.jobs-shift__cols { display: grid; gap: 12px; grid-template-columns: 1fr; margin-bottom: 14px; }
+@media (min-width: 820px) { .jobs-shift__cols { grid-template-columns: 1fr 1fr; } }
+.jobs-shift__box { padding: 12px 14px; border-radius: var(--r-m); background: rgba(255, 255, 255, 0.72); border: 1px solid rgba(15, 26, 58, 0.08); }
+.jobs-shift__box--up { border-left: 3px solid #0E9F6E; }
+.jobs-shift__box--ref { border-left: 3px solid var(--brand); }
+.jobs-shift__box h3 { margin: 0 0 6px; font-size: var(--fs-sm); font-weight: 800; color: var(--ink); }
+.jobs-shift__box ul { margin: 0; padding-left: 16px; display: grid; gap: 4px; font-size: var(--fs-xs); color: var(--ink-2); line-height: 1.45; }
+.jobs-mig__grid { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr)); }
+.jobs-mig__item { padding: 10px 12px; border-radius: var(--r-m); background: rgba(255, 255, 255, 0.78); border: 1px solid rgba(15, 26, 58, 0.08); }
+.jobs-mig__flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: var(--fs-xs); line-height: 1.35; }
+.jobs-mig__flow .from { color: var(--slate); text-decoration: line-through; text-decoration-color: rgba(220, 38, 85, 0.45); }
+.jobs-mig__flow .arr { color: var(--brand-ink); font-weight: 800; }
+.jobs-mig__flow .to { color: var(--ink); }
+.jobs-mig__item p { margin: 4px 0 0; font-size: 0.75rem; color: var(--ink-2); line-height: 1.42; }
+
+@media (min-width: 980px) { .jobs-map-tools { grid-template-columns: minmax(210px, 280px) minmax(0, 1fr) auto auto auto; } }
+.jobs-map-list { display: grid; gap: 16px; margin-top: 8px; }
+.jobs-map-card { padding: 18px 20px; border-radius: var(--r-l); }
+.jobs-map-card__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--rule); margin-bottom: 10px; }
+.jobs-map-card__head h3 { margin: 0; font-family: var(--serif); font-size: 1.3rem; }
+.jobs-map-card__sub { margin: 2px 0 0; font-size: var(--fs-xs); color: var(--slate); }
+.jobs-ladder { display: grid; gap: 10px; }
+.jobs-rung { display: grid; gap: 10px; padding: 12px 14px; border-radius: var(--r-m); background: rgba(255, 255, 255, 0.76); border: 1px solid rgba(15, 26, 58, 0.08); }
+@media (min-width: 720px) { .jobs-rung { grid-template-columns: 118px minmax(0, 1fr); gap: 14px; align-items: start; } }
+.jobs-rung__left { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+.jobs-exp-pill { display: inline-block; font-size: var(--fs-xs); font-weight: 800; padding: 3px 9px; border-radius: 999px; background: rgba(91, 61, 245, 0.1); color: var(--brand-ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.jobs-lvl { font-size: 0.74rem; color: var(--slate); font-weight: 600; }
+.jobs-rung__main { min-width: 0; display: grid; gap: 6px; }
+.jobs-rung__top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px; align-items: baseline; }
+.jobs-rung__top strong { font-size: 0.98rem; color: var(--ink); }
+.jobs-rung__pkgs { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: var(--fs-xs); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.jobs-rung__pkgs b { color: #0B7A55; }
+.jobs-rung__chg { margin: 0; font-size: var(--fs-xs); color: var(--ink-2); line-height: 1.45; }
+.jobs-map-table { min-width: 900px; }
+.jobs-pkg-cell { font-size: var(--fs-xs); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.jobs-pkg-cell b { color: #0B7A55; }

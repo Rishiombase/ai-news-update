@@ -355,6 +355,8 @@ def test_jobs_payload_structure_and_live_signals():
     }
     payload = jobs.site_payload(sample_articles, NOW, repo_themes={"2026-11-12": {"ai-agents": 500.0, "mcp": 200.0}})
     assert payload["roles"] and payload["skills"] and payload["portfolios"]
+    assert payload["it_market_shift"]["migrations"] and len(payload["career_mapping"]) >= 40
+    assert payload["week_label"].startswith("2026-W")
     skill_ids = {s["id"] for s in payload["skills"]}
     for role in payload["roles"]:
         assert 0 <= role["demand_score"] <= 100

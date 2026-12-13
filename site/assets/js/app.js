@@ -1010,16 +1010,51 @@ const JobsView = {
       </a>`;
     }).join("");
 
+    const shift = j.it_market_shift || {};
+    const shiftHTML = shift.headline ? `
+      <section class="box jobs-shift" aria-label="IT and AI job market shift overview">
+        <div class="jobs-shift__head">
+          <div>
+            <span class="box-h">IT SECTOR MARKET SHIFT OVERVIEW</span>
+            <h2 class="jobs-shift__title">${esc(shift.headline)}</h2>
+          </div>
+          <span class="jobs-cadence">${esc(j.week_label || "")} &middot; ${esc(shift.refresh_cadence || "Weekly refresh")}</span>
+        </div>
+        <div class="jobs-shift__cols">
+          <div class="jobs-shift__box jobs-shift__box--up">
+            <h3>Where is the Growth</h3>
+            <ul>${(shift.growth_zones || []).map((g) => `<li>${esc(g)}</li>`).join("")}</ul>
+          </div>
+          <div class="jobs-shift__box jobs-shift__box--ref">
+            <h3>Where is the Refresh (Upskill)</h3>
+            <ul>${(shift.refresh_zones || []).map((r) => `<li>${esc(r)}</li>`).join("")}</ul>
+          </div>
+        </div>
+        <div class="jobs-mig">
+          <span class="jobs-lbl">Which jobs are moving where</span>
+          <div class="jobs-mig__grid">
+            ${(shift.migrations || []).map((m) => `<div class="jobs-mig__item">
+              <div class="jobs-mig__flow"><span class="from">${esc(m.from)}</span><span class="arr" aria-hidden="true">&rarr;</span><strong class="to">${esc(m.to)}</strong></div>
+              <p>${esc(m.driver)}</p>
+            </div>`).join("")}
+          </div>
+        </div>
+      </section>` : "";
+
+    const fieldCount = new Set((j.career_mapping || []).map((m) => m.field)).size;
+
     main.innerHTML = `
       <header class="page-head">
-        <span class="jobs-eyebrow">${esc(j.report_period)} &middot; Updated ${esc(fmtDate(j.generated))}</span>
+        <span class="jobs-eyebrow">${esc(j.report_period)} &middot; ${esc(j.week_label || "")} &middot; Updated ${esc(fmtDate(j.generated))}</span>
         <h1>Skills and Jobs</h1>
-        <p>Latest research report on AI roles and technical capabilities: which jobs are in very high demand, which skills are rising or going down, what employers treat as must-have, and the concrete portfolio proof that gets hired.</p>
+        <p>Weekly &amp; monthly research report on the IT, Data, and AI job market: where growth and role refreshes are happening, expected packages by experience level, required skill sets across every Data &amp; AI field, and portfolio proof that gets hired.</p>
       </header>
 
       <section class="jobs-kpis" aria-label="Market highlights">
         ${j.kpis.map((k) => `<div class="box jobs-kpi"><span class="jobs-kpi__val">${esc(k.value)}</span><strong>${esc(k.label)}</strong><p>${esc(k.detail)}</p></div>`).join("")}
       </section>
+
+      ${shiftHTML}
 
       <section class="jobs-pulse" aria-label="Skill demand summary">
         <div class="box jobs-pcol jobs-pcol--up">
@@ -1048,7 +1083,8 @@ const JobsView = {
       </section>
 
       <div class="repo-tabs" role="tablist" id="jtabs">
-        <button type="button" role="tab" data-jtab="roles" aria-selected="true">Jobs &amp; Demand Ratings <span class="count">${j.roles.length}</span></button>
+        <button type="button" role="tab" data-jtab="mapping" aria-selected="true">Data &amp; AI Career Mapping <span class="count">${fieldCount} fields</span></button>
+        <button type="button" role="tab" data-jtab="roles" aria-selected="false">All AI Roles (Detailed) <span class="count">${j.roles.length}</span></button>
         <button type="button" role="tab" data-jtab="skills" aria-selected="false">Skills Matrix <span class="count">${j.skills.length}</span></button>
         <button type="button" role="tab" data-jtab="portfolio" aria-selected="false">My Skills &amp; Portfolio <span class="count" id="jpfcount">0</span></button>
       </div>
@@ -1066,17 +1102,127 @@ const JobsView = {
   update(params) {
     const j = store.jobs;
     const pf = loadJobsPf();
-    this.params = { tab: "roles", track: "all", sort: "demand", status: "all", cat: "all", sview: "table", q: "", ...params };
+    this.params = { tab: "mapping", field: "all", exp: "all", mview: "cards", track: "all", sort: "demand", status: "all", cat: "all", sview: "table", q: "", ...params };
     const p = this.params;
-    const tab = ["roles", "skills", "portfolio"].includes(p.tab) ? p.tab : "roles";
+    const tab = ["mapping", "roles", "skills", "portfolio"].includes(p.tab) ? p.tab : "mapping";
 
     main.querySelectorAll("#jtabs [data-jtab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.jtab === tab)));
     const pfCount = main.querySelector("#jpfcount");
     if (pfCount) pfCount.textContent = String(pf.skills.length);
 
-    if (tab === "roles") this.renderRoles(p, j, pf);
+    if (tab === "mapping") this.renderMapping(p, j);
+    else if (tab === "roles") this.renderRoles(p, j, pf);
     else if (tab === "skills") this.renderSkills(p, j, pf);
     else this.renderPortfolio(p, j, pf);
+  },
+  renderMapping(p, j) {
+    const rows = j.career_mapping || [];
+    const fields = ["all", ...new Set(rows.map((r) => r.field))];
+    const exps = ["all", "0–2 yrs", "2–5 yrs", "5–9 yrs", "9+ yrs"];
+    const expMatch = (rowExp, selected) => {
+      if (selected === "all") return true;
+      if (selected === "0–2 yrs") return rowExp.includes("0–2") || rowExp.includes("1–3");
+      if (selected === "2–5 yrs") return rowExp.includes("2–5") || rowExp.includes("3–6");
+      if (selected === "5–9 yrs") return rowExp.includes("5–9") || rowExp.includes("6–10");
+      if (selected === "9+ yrs") return rowExp.includes("9+") || rowExp.includes("9–14") || rowExp.includes("10+") || rowExp.includes("14+");
+      return rowExp === selected;
+    };
+    const needle = fold(p.q || "");
+    const filtered = rows.filter((r) => {
+      if (p.field !== "all" && r.field !== p.field) return false;
+      if (!expMatch(r.exp, p.exp)) return false;
+      if (needle && !fold(`${r.field} ${r.exp} ${r.level} ${r.roles} ${r.pkg_in} ${r.pkg_us} ${r.skills.join(" ")} ${r.what_changed}`).includes(needle)) return false;
+      return true;
+    });
+
+    const sigBadge = (sig) => {
+      const cls = sig === "Surging" ? "jobs-sbadge--rising" : sig === "High Growth" ? "jobs-sbadge--must-have" : "";
+      return `<span class="jobs-sbadge ${cls}">${esc(sig)}</span>`;
+    };
+
+    const byField = [...new Set(filtered.map((r) => r.field))].map((fname) => {
+      const items = filtered.filter((r) => r.field === fname);
+      return `<article class="box jobs-map-card">
+        <div class="jobs-map-card__head">
+          <div>
+            <h3>${esc(fname)}</h3>
+            <p class="jobs-map-card__sub">${items.length} experience ${items.length === 1 ? "band" : "bands"} mapped</p>
+          </div>
+          ${sigBadge(items[0].signal)}
+        </div>
+        <div class="jobs-ladder">
+          ${items.map((r) => `<div class="jobs-rung">
+            <div class="jobs-rung__left">
+              <span class="jobs-exp-pill">${esc(r.exp)}</span>
+              <span class="jobs-lvl">${esc(r.level)}</span>
+            </div>
+            <div class="jobs-rung__main">
+              <div class="jobs-rung__top">
+                <strong>${esc(r.roles)}</strong>
+                <div class="jobs-rung__pkgs">
+                  <span><b>India:</b> ${esc(r.pkg_in)}</span>
+                  <span><b>US / Global:</b> ${esc(r.pkg_us)}</span>
+                </div>
+              </div>
+              <div class="jobs-ttools">${r.skills.map((sk) => `<span class="tag">${esc(sk)}</span>`).join("")}</div>
+              <p class="jobs-rung__chg"><strong>Market shift:</strong> ${esc(r.what_changed)}</p>
+            </div>
+          </div>`).join("")}
+        </div>
+      </article>`;
+    }).join("");
+
+    const tableHTML = `<div class="box jobs-table-wrap">
+      <table class="data jobs-table jobs-map-table">
+        <thead><tr><th>Data &amp; AI Field</th><th>Experience</th><th>Expected Job Titles</th><th>Expected Package (India / US)</th><th>Expected Skill Sets &amp; Market Shift</th></tr></thead>
+        <tbody>
+          ${filtered.map((r) => `<tr>
+            <td><strong>${esc(r.field)}</strong><div style="margin-top:4px">${sigBadge(r.signal)}</div></td>
+            <td><span class="jobs-exp-pill">${esc(r.exp)}</span><div class="jobs-tcat">${esc(r.level)}</div></td>
+            <td><strong>${esc(r.roles)}</strong></td>
+            <td class="jobs-pkg-cell"><div><b>IN:</b> ${esc(r.pkg_in)}</div><div><b>US:</b> ${esc(r.pkg_us)}</div></td>
+            <td>
+              <div class="jobs-ttools">${r.skills.map((sk) => `<span class="tag">${esc(sk)}</span>`).join("")}</div>
+              <div class="jobs-tsub" style="margin-top:5px">${esc(r.what_changed)}</div>
+            </td>
+          </tr>`).join("")}
+        </tbody>
+      </table>
+    </div>`;
+
+    const panel = main.querySelector("#jpanel");
+    panel.innerHTML = `
+      <div class="repo-tools jobs-tools jobs-map-tools">
+        <label class="search"><span class="visually-hidden">Search mapping</span>${searchIcon}<input id="jmq" type="search" placeholder="Search field, title, package, skill (dbt, Databricks, vLLM...)" value="${esc(p.q || "")}" autocomplete="off"></label>
+        <div class="chips" role="group" aria-label="Experience level">
+          ${exps.map((ex) => `<button type="button" data-exp="${esc(ex)}" aria-pressed="${p.exp === ex}">${esc(ex === "all" ? "All experience" : ex)}</button>`).join("")}
+        </div>
+        <label class="sortbox"><span class="visually-hidden">Data &amp; AI Field</span><select class="select" id="jmfield">
+          ${fields.map((f) => `<option value="${esc(f)}" ${p.field === f ? "selected" : ""}>${esc(f === "all" ? "All 11 Data & AI fields" : f)}</option>`).join("")}
+        </select></label>
+        <div class="seg" role="group" aria-label="Mapping layout">
+          <button type="button" data-mview="cards" aria-pressed="${p.mview !== "table"}">Ladders</button>
+          <button type="button" data-mview="table" aria-pressed="${p.mview === "table"}">Table</button>
+        </div>
+        <button type="button" class="btn jobs-expand-btn" id="jmcsv">Export CSV</button>
+      </div>
+      <p class="result-line">${plural(filtered.length, "career band")} mapped across ${new Set(filtered.map((r) => r.field)).size} Data &amp; AI ${new Set(filtered.map((r) => r.field)).size === 1 ? "field" : "fields"}${p.exp !== "all" ? ` &middot; <strong>${esc(p.exp)}</strong>` : ""}${p.q ? ` matching &ldquo;${esc(p.q)}&rdquo;` : ""}</p>
+      ${filtered.length ? (p.mview === "table" ? tableHTML : `<div class="jobs-map-list">${byField}</div>`) : `<p class="empty">No career bands match these filters.</p>`}`;
+
+    const q = panel.querySelector("#jmq"); let tm;
+    q.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => this.set({ q: q.value.trim() }), 150); });
+    panel.querySelector("#jmfield").addEventListener("change", (e) => this.set({ field: e.target.value }));
+    panel.querySelector("#jmcsv").addEventListener("click", () => {
+      const escCsv = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+      const header = ["Field", "Signal", "Experience", "Level", "Expected Roles", "India Package", "US Package", "Skills", "Market Shift"];
+      const lines = [header.map(escCsv).join(","), ...filtered.map((r) => [r.field, r.signal, r.exp, r.level, r.roles, r.pkg_in, r.pkg_us, r.skills.join(" | "), r.what_changed].map(escCsv).join(","))];
+      const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `data-ai-career-mapping-${new Date().toISOString().slice(0, 10)}.csv`;
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
   },
   renderRoles(p, j, pf) {
     const cats = j.role_categories || [];
@@ -1410,6 +1556,8 @@ const JobsView = {
     if (!t) return;
     const d = t.dataset;
     if (d.jtab) { this.set({ tab: d.jtab, focus: "" }, true); }
+    else if (d.exp !== undefined) { this.set({ exp: d.exp }, true); }
+    else if (d.mview) { this.set({ mview: d.mview }, true); }
     else if (d.track !== undefined) { this.set({ track: d.track }, true); }
     else if (d.toggleExpand !== undefined) { this.set({ expand: this.params.expand === "1" ? "" : "1" }); }
     else if (d.status !== undefined) { this.set({ status: d.status, focus: "" }, true); }
