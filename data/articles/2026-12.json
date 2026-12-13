@@ -1,6 +1,40 @@
 [
  {
   "categories": [
+   "open-source"
+  ],
+  "category_scores": {
+   "ai-ml": 0.294,
+   "genai-llm": 0.317,
+   "mlops": 0.344,
+   "open-source": 1.0,
+   "research": 0.278,
+   "tools-launches": 0.404
+  },
+  "coverage": [],
+  "extra": {
+   "authors": [
+    "Asif Razzaq"
+   ],
+   "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-3-scaled.png"
+  },
+  "fetched": "2026-12-13T06:32:21Z",
+  "focus": "tech",
+  "id": "12177d694df0",
+  "kind": "news",
+  "published": "2026-12-13T02:41:28Z",
+  "score": 26.0,
+  "source_id": "marktechpost",
+  "summary": "Cloudflare has released Clef 2 , the second generation of its open-weight decision models. The Cloudflare Clef 2 decision model is live on Workers AI as @cf/cloudflare/clef-2 . It ships under Apache 2.0 with weights on Hugging Face .",
+  "tags": [
+   "Open source",
+   "Available now"
+  ],
+  "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+  "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/"
+ },
+ {
+  "categories": [
    "enterprise"
   ],
   "category_scores": {
@@ -781,6 +815,12 @@
     "source_id": "simon-willison",
     "title": "GPT-6.3 Astra",
     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+   },
+   {
+    "published": "2026-12-13T03:17:46Z",
+    "source_id": "marktechpost",
+    "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+    "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
    }
   ],
   "extra": {
@@ -794,7 +834,7 @@
   "id": "b38dd6483ed8",
   "kind": "news",
   "published": "2026-12-11T19:00:00Z",
-  "score": 43.0,
+  "score": 48.0,
   "source_id": "verge",
   "summary": "OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.",
   "tags": [
@@ -7818,14 +7858,14 @@
    "github": "https://github.com/ky-ji/WM4VLA",
    "hf_url": "https://huggingface.co/papers/2612.17132",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17132.png",
-   "upvotes": 20
+   "upvotes": 21
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
   "id": "b2d8c67c9c2f",
   "kind": "paper",
   "published": "2026-12-10T00:00:00Z",
-  "score": 52.4,
+  "score": 52.8,
   "source_id": "hf-papers",
   "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment.",
   "tags": [
@@ -7970,7 +8010,7 @@
    "github": "https://github.com/Halley-Lab/Awesome-3D-Coding",
    "hf_url": "https://huggingface.co/papers/2612.17181",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17181.png",
-   "upvotes": 128
+   "upvotes": 130
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -8054,7 +8094,7 @@
    "github": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
    "hf_url": "https://huggingface.co/papers/2612.16984",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16984.png",
-   "upvotes": 31
+   "upvotes": 32
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -8470,14 +8510,14 @@
    "github": "https://github.com/ahmedheakl/EfficientStream",
    "hf_url": "https://huggingface.co/papers/2612.17232",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17232.png",
-   "upvotes": 4
+   "upvotes": 5
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
   "id": "35b8e42dcaf9",
   "kind": "paper",
   "published": "2026-12-10T00:00:00Z",
-  "score": 37.9,
+  "score": 39.5,
   "source_id": "hf-papers",
   "summary": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets the past, and most models answer before the awaited event and keep answering after it.",
   "tags": [
@@ -8545,7 +8585,7 @@
    "github": "https://github.com/muzishen/Awesome-Latent-Knowledge",
    "hf_url": "https://huggingface.co/papers/2612.17246",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17246.png",
-   "upvotes": 86
+   "upvotes": 87
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -8737,7 +8777,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.17172",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
-   "upvotes": 52
+   "upvotes": 53
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -8859,7 +8899,7 @@
    "github": "https://github.com/Weiyu0726/MiDiVLA",
    "hf_url": "https://huggingface.co/papers/2612.16918",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16918.png",
-   "upvotes": 36
+   "upvotes": 37
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -9971,14 +10011,14 @@
     "Hongzhou Lin",
     "Mikhail Belkin"
    ],
-   "upvotes": 3
+   "upvotes": 4
   },
   "fetched": "2026-12-10T18:30:50Z",
   "focus": "tech",
   "id": "5c73fc9e7017",
   "kind": "paper",
   "published": "2026-12-09T18:50:10Z",
-  "score": 20.0,
+  "score": 21.9,
   "source_id": "arxiv",
   "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the difference?",
   "tags": [
@@ -12592,14 +12632,14 @@
     "Yu Liu",
     "Yutong Wang"
    ],
-   "upvotes": 0
+   "upvotes": 1
   },
   "fetched": "2026-12-10T18:30:50Z",
   "focus": "tech",
   "id": "cd60867e7f29",
   "kind": "paper",
   "published": "2026-12-09T16:40:52Z",
-  "score": 10.0,
+  "score": 16.0,
   "source_id": "arxiv",
   "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise.",
   "tags": [
@@ -17694,14 +17734,14 @@
     "Yanchen Deng",
     "Tao Li"
    ],
-   "upvotes": 1
+   "upvotes": 2
   },
   "fetched": "2026-12-10T03:17:20Z",
   "focus": "tech",
   "id": "c9df2f84f92c",
   "kind": "paper",
   "published": "2026-12-09T00:15:44Z",
-  "score": 14.0,
+  "score": 17.5,
   "source_id": "arxiv",
   "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior.",
   "tags": [
@@ -18226,14 +18266,14 @@
    "github": "https://github.com/kaname-madoka18/MobileRUA",
    "hf_url": "https://huggingface.co/papers/2612.14377",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14377.png",
-   "upvotes": 30
+   "upvotes": 31
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
   "id": "a95ade6afc28",
   "kind": "paper",
   "published": "2026-12-09T00:00:00Z",
-  "score": 55.7,
+  "score": 56.0,
   "source_id": "hf-papers",
   "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context.",
   "tags": [
@@ -18763,7 +18803,7 @@
    "github": "https://github.com/QwenLM/Qwen-SVG",
    "hf_url": "https://huggingface.co/papers/2612.15631",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15631.png",
-   "upvotes": 56
+   "upvotes": 57
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
@@ -21895,14 +21935,14 @@
     "Mingze Zhou",
     "Weijia Wu"
    ],
-   "upvotes": 2
+   "upvotes": 3
   },
   "fetched": "2026-12-09T11:39:06Z",
   "focus": "tech",
   "id": "59cd82a560ad",
   "kind": "paper",
   "published": "2026-12-08T18:02:58Z",
-  "score": 19.5,
+  "score": 22.0,
   "source_id": "arxiv",
   "summary": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation.",
   "tags": [
@@ -27190,14 +27230,14 @@
    "github": "https://github.com/PeiYangLiu/GoodCodeBench",
    "hf_url": "https://huggingface.co/papers/2612.07307",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07307.png",
-   "upvotes": 3
+   "upvotes": 5
   },
   "fetched": "2026-12-11T10:56:47Z",
   "focus": "tech",
   "id": "3be47d06fef4",
   "kind": "paper",
   "published": "2026-12-08T00:00:00Z",
-  "score": 38.0,
+  "score": 41.5,
   "source_id": "hf-papers",
   "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass.",
   "tags": [
