@@ -443,14 +443,14 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-15T02:05:03Z",
+  "as_of": "2026-12-15T23:24:28Z",
   "gems": [
    {
     "created": "2026-11-20T00:06:24Z",
-    "day": 41,
+    "day": 87,
     "desc": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic",
     "est": false,
-    "forks": 364,
+    "forks": 372,
     "full": "ThreatDefence/agentic-attack-detections",
     "home": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
     "id": "threatdefence/agentic-attack-detections",
@@ -458,14 +458,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-14T21:23:10Z",
+    "pushed": "2026-12-15T04:07:43Z",
     "quickstart": "pip install -r tools/requirements.txt",
-    "reason": "Small but healthy: updated today, release v2.16.0, about 2,795 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v2.16.0, about 2,992 new stars a month, MIT license",
     "release": {
      "date": "2026-12-11T02:03:41Z",
      "tag": "v2.16.0"
     },
-    "stars": 2104,
+    "stars": 2150,
     "topics": [
      "agentic-ai",
      "ai-security",
@@ -478,15 +478,15 @@
     "uses": [
      "Agents"
     ],
-    "week": 650,
+    "week": 696,
     "why": null
    },
    {
     "created": "2026-09-15T03:39:15Z",
-    "day": 11,
+    "day": 29,
     "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
     "est": false,
-    "forks": 614,
+    "forks": 617,
     "full": "agentvivekkumar/dontbemichael",
     "home": "https://dontbemichael.com",
     "id": "agentvivekkumar/dontbemichael",
@@ -494,14 +494,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-14T02:44:38Z",
+    "pushed": "2026-12-15T04:51:45Z",
     "quickstart": "npm install",
-    "reason": "Small but healthy: updated today, release v0.6.1, about 2,584 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.6.2, about 2,661 new stars a month, MIT license",
     "release": {
-     "date": "2026-12-14T02:51:08Z",
-     "tag": "v0.6.1"
+     "date": "2026-12-15T05:00:20Z",
+     "tag": "v0.6.2"
     },
-    "stars": 1510,
+    "stars": 1528,
     "topics": [
      "agentic",
      "agentic-ai",
@@ -514,15 +514,53 @@
     "uses": [
      "Agents"
     ],
-    "week": 601,
+    "week": 619,
+    "why": null
+   },
+   {
+    "created": "2026-10-11T23:52:13Z",
+    "day": 425,
+    "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "est": false,
+    "forks": 114,
+    "full": "Zaneris/passenger",
+    "home": "https://passenger-ide.net",
+    "id": "zaneris/passenger",
+    "lang": "C#",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-15T23:11:58Z",
+    "quickstart": null,
+    "reason": "Small but healthy: updated today, release v0.5.6, about 2,072 new stars a month, MIT license",
+    "release": {
+     "date": "2026-12-15T23:00:52Z",
+     "tag": "v0.5.6"
+    },
+    "stars": 1546,
+    "topics": [
+     "avalonia",
+     "csharp",
+     "debugger",
+     "dotnet",
+     "ide"
+    ],
+    "unverified": false,
+    "url": "https://github.com/Zaneris/passenger",
+    "uses": [
+     "Agents",
+     "MCP",
+     "Coding tools"
+    ],
+    "week": 482,
     "why": null
    },
    {
     "created": "2026-09-25T03:58:19Z",
-    "day": 15,
+    "day": 36,
     "desc": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
     "est": false,
-    "forks": 230,
+    "forks": 237,
     "full": "respanai/respan-gateway",
     "home": "https://respan.ai/ai-gateway",
     "id": "respanai/respan-gateway",
@@ -530,14 +568,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-14T06:56:50Z",
+    "pushed": "2026-12-15T20:14:51Z",
     "quickstart": "pip install respan-gateway",
-    "reason": "Small but healthy: updated today, release v0.3.0, about 632 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.3.0, about 722 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-10-25T06:27:24Z",
      "tag": "v0.3.0"
     },
-    "stars": 1475,
+    "stars": 1496,
     "topics": [
      "ai-agents",
      "ai-gateway",
@@ -550,54 +588,17 @@
     "uses": [
      "Agents"
     ],
-    "week": 147,
-    "why": null
-   },
-   {
-    "created": "2026-10-13T17:56:45Z",
-    "day": 9,
-    "desc": "One open-source modeler for structures, heat and fluids, built from scratch in pure Rust: parametric part in, verified results out. Automatic all-hex and tet meshing, our own nonlinear implicit and explicit FEA, heat transfer and lattice Boltzmann CFD — every result checked again",
-    "est": false,
-    "forks": 156,
-    "full": "tangency-labs/fieldcraft",
-    "home": "https://tangency-labs.github.io/fieldcraft/",
-    "id": "tangency-labs/fieldcraft",
-    "lang": "Rust",
-    "license": "Apache-2.0",
-    "owner_type": "Organization",
-    "permissive": true,
-    "pushed": "2026-12-15T00:12:58Z",
-    "quickstart": null,
-    "reason": "Small but healthy: updated today, release v0.10.1, about 408 new stars a month, Apache-2.0 license",
-    "release": {
-     "date": "2026-12-09T17:31:12Z",
-     "tag": "v0.10.1"
-    },
-    "stars": 1029,
-    "topics": [
-     "cae",
-     "cfd",
-     "computational-mechanics",
-     "explicit-dynamics",
-     "fea"
-    ],
-    "unverified": false,
-    "url": "https://github.com/tangency-labs/fieldcraft",
-    "uses": [
-     "Agents",
-     "MCP"
-    ],
-    "week": 95,
+    "week": 168,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-12-10T16:25:28Z",
-    "day": 301,
+    "day": 635,
     "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "est": false,
-    "forks": 683,
+    "forks": 720,
     "full": "51bodila/all-uncensored-ai",
     "home": "https://0xcodila.com/uncensored-ai/",
     "id": "51bodila/all-uncensored-ai",
@@ -607,9 +608,9 @@
     "permissive": true,
     "pushed": "2026-12-14T08:12:37Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash",
-    "reason": "4 days old with 6,668 stars, +6,668 this week",
+    "reason": "5 days old with 7,002 stars, +7,002 this week",
     "release": null,
-    "stars": 6668,
+    "stars": 7002,
     "topics": [
      "abliterated",
      "gguf",
@@ -623,48 +624,15 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 6668,
-    "why": null
-   },
-   {
-    "created": "2026-09-23T16:22:35Z",
-    "day": 234,
-    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-    "est": false,
-    "forks": 4574,
-    "full": "yetone/magpie",
-    "home": "https://usemagpie.ai",
-    "id": "yetone/magpie",
-    "lang": "Go",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-15T02:04:51Z",
-    "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "82 days old with 48,745 stars, +1,932 this week",
-    "release": {
-     "date": "2026-12-15T01:54:00Z",
-     "tag": "v0.1.6497"
-    },
-    "stars": 48745,
-    "topics": [
-     "ai-agents"
-    ],
-    "unverified": false,
-    "url": "https://github.com/yetone/magpie",
-    "uses": [
-     "Agents",
-     "Coding tools"
-    ],
-    "week": 1932,
+    "week": 7002,
     "why": null
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 1074,
+    "day": 2228,
     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 15006,
+    "forks": 15404,
     "full": "BaaRai/ARTEX",
     "home": null,
     "id": "baarai/artex",
@@ -672,14 +640,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-15T00:56:50Z",
+    "pushed": "2026-12-15T23:14:36Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "67 days old with 41,670 stars, +7,152 this week",
+    "reason": "68 days old with 42,824 stars, +8,306 this week",
     "release": {
      "date": "2026-12-14T16:45:04Z",
      "tag": "v0.7.2"
     },
-    "stars": 41670,
+    "stars": 42824,
     "topics": [
      "rea",
      "ai-agents",
@@ -691,15 +659,48 @@
     "uses": [
      "Agents"
     ],
-    "week": 7152,
+    "week": 8306,
+    "why": null
+   },
+   {
+    "created": "2026-09-23T16:22:35Z",
+    "day": 600,
+    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+    "est": false,
+    "forks": 4609,
+    "full": "yetone/magpie",
+    "home": "https://usemagpie.ai",
+    "id": "yetone/magpie",
+    "lang": "Go",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-15T23:27:55Z",
+    "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
+    "reason": "83 days old with 49,111 stars, +2,298 this week",
+    "release": {
+     "date": "2026-12-15T23:28:13Z",
+     "tag": "v0.1.6601"
+    },
+    "stars": 49111,
+    "topics": [
+     "ai-agents"
+    ],
+    "unverified": false,
+    "url": "https://github.com/yetone/magpie",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 2298,
     "why": null
    },
    {
     "created": "2026-12-06T05:12:35Z",
-    "day": 268,
+    "day": 616,
     "desc": "Game-Anything: Play Games. Learn Anything",
     "est": true,
-    "forks": 697,
+    "forks": 739,
     "full": "HKUDS/Game-Anything",
     "home": "https://agx.cool",
     "id": "hkuds/game-anything",
@@ -707,14 +708,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-14T13:39:17Z",
+    "pushed": "2026-12-15T17:59:51Z",
     "quickstart": "npm install\nnode harness/cli/ga.mjs --help",
-    "reason": "8 days old with 7,399 stars",
+    "reason": "9 days old with 7,747 stars",
     "release": {
      "date": "2026-12-14T06:56:15Z",
      "tag": "v0.1.3"
     },
-    "stars": 7399,
+    "stars": 7747,
     "topics": [
      "agentic-ai",
      "ai-agents",
@@ -727,17 +728,17 @@
     "uses": [
      "Agents"
     ],
-    "week": 5839,
+    "week": 5557,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 2542,
+    "day": 5302,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
-    "forks": 11807,
+    "forks": 11963,
     "full": "stablyai/orca",
     "home": "https://orca.dev",
     "id": "stablyai/orca",
@@ -745,14 +746,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-15T02:10:18Z",
+    "pushed": "2026-12-15T23:27:05Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+17,993 stars this week, +2,542 today",
+    "reason": "+20,753 stars this week, +5,302 today",
     "release": {
-     "date": "2026-12-14T10:06:33Z",
-     "tag": "v1.4.310"
+     "date": "2026-12-15T22:50:43Z",
+     "tag": "v1.4.311"
     },
-    "stars": 183164,
+    "stars": 185924,
     "topics": [
      "ghostty",
      "terminal",
@@ -766,15 +767,52 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 17993,
+    "week": 20753,
+    "why": null
+   },
+   {
+    "created": "2026-10-25T08:09:52Z",
+    "day": 4365,
+    "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "est": false,
+    "forks": 2257,
+    "full": "ccch1mneyyy/dsh-Go",
+    "home": null,
+    "id": "ccch1mneyyy/dsh-go",
+    "lang": "Dart",
+    "license": "AGPL-3.0",
+    "owner_type": "User",
+    "permissive": false,
+    "pushed": "2026-12-15T20:49:56Z",
+    "quickstart": null,
+    "reason": "+16,076 stars this week, +4,365 today",
+    "release": {
+     "date": "2026-12-15T20:36:54Z",
+     "tag": "v2.0.0"
+    },
+    "stars": 56687,
+    "topics": [
+     "ai-agent",
+     "android-app",
+     "coding-agent",
+     "deepseek-harness",
+     "dsh"
+    ],
+    "unverified": false,
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 16076,
     "why": null
    },
    {
     "created": "2026-12-02T18:09:07Z",
-    "day": 2081,
+    "day": 4022,
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "est": true,
-    "forks": 2045,
+    "forks": 2175,
     "full": "wrong-nebula/sculta",
     "home": null,
     "id": "wrong-nebula/sculta",
@@ -784,12 +822,12 @@
     "permissive": false,
     "pushed": "2026-12-14T15:15:39Z",
     "quickstart": "npm install sculta-3d",
-    "reason": "+14,942 stars this week (average since launch), +2,081 today",
+    "reason": "+14,965 stars this week (average since launch), +4,022 today",
     "release": {
      "date": "2026-12-14T08:53:40Z",
      "tag": "v0.4.7"
     },
-    "stars": 26321,
+    "stars": 28262,
     "topics": [
      "3d",
      "3mf",
@@ -804,92 +842,58 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 14942,
+    "week": 14965,
     "why": null
    },
    {
-    "created": "2026-10-25T08:09:52Z",
-    "day": 1999,
-    "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "created": "2026-03-10T01:51:06Z",
+    "day": 4413,
+    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "est": false,
-    "forks": 2203,
-    "full": "ccch1mneyyy/dsh-Go",
-    "home": null,
-    "id": "ccch1mneyyy/dsh-go",
-    "lang": "Dart",
-    "license": "AGPL-3.0",
-    "owner_type": "User",
-    "permissive": false,
-    "pushed": "2026-12-15T02:07:11Z",
-    "quickstart": null,
-    "reason": "+13,710 stars this week, +1,999 today",
-    "release": {
-     "date": "2026-12-13T19:56:03Z",
-     "tag": "v1.9.2"
-    },
-    "stars": 54321,
-    "topics": [
-     "ai-agent",
-     "android-app",
-     "coding-agent",
-     "deepseek-harness",
-     "dsh"
-    ],
-    "unverified": false,
-    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "uses": [
-     "Agents",
-     "Coding tools"
-    ],
-    "week": 13710,
-    "why": null
-   },
-   {
-    "created": "2026-02-08T23:46:22Z",
-    "day": 1131,
-    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "est": false,
-    "forks": 16968,
-    "full": "pingdotgg/t3code",
-    "home": "https://t3.codes",
-    "id": "pingdotgg/t3code",
+    "forks": 10083,
+    "full": "heygen-com/hyperframes",
+    "home": "https://hyperframes.studio",
+    "id": "heygen-com/hyperframes",
     "lang": "TypeScript",
-    "license": "MIT",
+    "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-15T02:10:06Z",
-    "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
-    "reason": "+7,780 stars this week, +1,131 today",
+    "pushed": "2026-12-15T23:08:56Z",
+    "quickstart": "npx skills add heygen-com/hyperframes",
+    "reason": "+9,320 stars this week, +4,413 today",
     "release": {
-     "date": "2026-12-12T12:02:00Z",
-     "tag": "v0.1.16"
+     "date": "2026-12-15T11:08:02Z",
+     "tag": "v0.10.46"
     },
-    "stars": 100740,
+    "stars": 106642,
     "topics": [
-     "agent-orchestration",
-     "agents",
-     "code"
+     "animation",
+     "ffmpeg",
+     "gsap",
+     "html",
+     "mcp"
     ],
     "unverified": false,
-    "url": "https://github.com/pingdotgg/t3code",
+    "url": "https://github.com/heygen-com/hyperframes",
     "uses": [
-     "Agents",
-     "Coding tools"
+     "MCP",
+     "Coding tools",
+     "Multimodal"
     ],
-    "week": 7780,
+    "week": 9320,
     "why": null
    }
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-15T02:05:03Z",
+  "as_of": "2026-12-15T23:24:28Z",
   "gems": [
    {
     "created": "2026-11-20T00:06:24Z",
-    "day": 41,
+    "day": 87,
     "desc": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic",
     "est": false,
-    "forks": 364,
+    "forks": 372,
     "full": "ThreatDefence/agentic-attack-detections",
     "home": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
     "id": "threatdefence/agentic-attack-detections",
@@ -897,14 +901,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-14T21:23:10Z",
+    "pushed": "2026-12-15T04:07:43Z",
     "quickstart": "pip install -r tools/requirements.txt",
-    "reason": "Small but healthy: updated today, release v2.16.0, about 2,795 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v2.16.0, about 2,992 new stars a month, MIT license",
     "release": {
      "date": "2026-12-11T02:03:41Z",
      "tag": "v2.16.0"
     },
-    "stars": 2104,
+    "stars": 2150,
     "topics": [
      "agentic-ai",
      "ai-security",
@@ -917,15 +921,15 @@
     "uses": [
      "Agents"
     ],
-    "week": 650,
+    "week": 696,
     "why": null
    },
    {
     "created": "2026-09-15T03:39:15Z",
-    "day": 11,
+    "day": 29,
     "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
     "est": false,
-    "forks": 614,
+    "forks": 617,
     "full": "agentvivekkumar/dontbemichael",
     "home": "https://dontbemichael.com",
     "id": "agentvivekkumar/dontbemichael",
@@ -933,14 +937,14 @@
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-14T02:44:38Z",
+    "pushed": "2026-12-15T04:51:45Z",
     "quickstart": "npm install",
-    "reason": "Small but healthy: updated today, release v0.6.1, about 2,584 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.6.2, about 2,661 new stars a month, MIT license",
     "release": {
-     "date": "2026-12-14T02:51:08Z",
-     "tag": "v0.6.1"
+     "date": "2026-12-15T05:00:20Z",
+     "tag": "v0.6.2"
     },
-    "stars": 1510,
+    "stars": 1528,
     "topics": [
      "agentic",
      "agentic-ai",
@@ -953,15 +957,53 @@
     "uses": [
      "Agents"
     ],
-    "week": 601,
+    "week": 619,
+    "why": null
+   },
+   {
+    "created": "2026-10-11T23:52:13Z",
+    "day": 425,
+    "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+    "est": false,
+    "forks": 114,
+    "full": "Zaneris/passenger",
+    "home": "https://passenger-ide.net",
+    "id": "zaneris/passenger",
+    "lang": "C#",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-15T23:11:58Z",
+    "quickstart": null,
+    "reason": "Small but healthy: updated today, release v0.5.6, about 2,072 new stars a month, MIT license",
+    "release": {
+     "date": "2026-12-15T23:00:52Z",
+     "tag": "v0.5.6"
+    },
+    "stars": 1546,
+    "topics": [
+     "avalonia",
+     "csharp",
+     "debugger",
+     "dotnet",
+     "ide"
+    ],
+    "unverified": false,
+    "url": "https://github.com/Zaneris/passenger",
+    "uses": [
+     "Agents",
+     "MCP",
+     "Coding tools"
+    ],
+    "week": 482,
     "why": null
    },
    {
     "created": "2026-09-25T03:58:19Z",
-    "day": 15,
+    "day": 36,
     "desc": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
     "est": false,
-    "forks": 230,
+    "forks": 237,
     "full": "respanai/respan-gateway",
     "home": "https://respan.ai/ai-gateway",
     "id": "respanai/respan-gateway",
@@ -969,14 +1011,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-14T06:56:50Z",
+    "pushed": "2026-12-15T20:14:51Z",
     "quickstart": "pip install respan-gateway",
-    "reason": "Small but healthy: updated today, release v0.3.0, about 632 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.3.0, about 722 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-10-25T06:27:24Z",
      "tag": "v0.3.0"
     },
-    "stars": 1475,
+    "stars": 1496,
     "topics": [
      "ai-agents",
      "ai-gateway",
@@ -989,54 +1031,17 @@
     "uses": [
      "Agents"
     ],
-    "week": 147,
-    "why": null
-   },
-   {
-    "created": "2026-10-13T17:56:45Z",
-    "day": 9,
-    "desc": "One open-source modeler for structures, heat and fluids, built from scratch in pure Rust: parametric part in, verified results out. Automatic all-hex and tet meshing, our own nonlinear implicit and explicit FEA, heat transfer and lattice Boltzmann CFD — every result checked again",
-    "est": false,
-    "forks": 156,
-    "full": "tangency-labs/fieldcraft",
-    "home": "https://tangency-labs.github.io/fieldcraft/",
-    "id": "tangency-labs/fieldcraft",
-    "lang": "Rust",
-    "license": "Apache-2.0",
-    "owner_type": "Organization",
-    "permissive": true,
-    "pushed": "2026-12-15T00:12:58Z",
-    "quickstart": null,
-    "reason": "Small but healthy: updated today, release v0.10.1, about 408 new stars a month, Apache-2.0 license",
-    "release": {
-     "date": "2026-12-09T17:31:12Z",
-     "tag": "v0.10.1"
-    },
-    "stars": 1029,
-    "topics": [
-     "cae",
-     "cfd",
-     "computational-mechanics",
-     "explicit-dynamics",
-     "fea"
-    ],
-    "unverified": false,
-    "url": "https://github.com/tangency-labs/fieldcraft",
-    "uses": [
-     "Agents",
-     "MCP"
-    ],
-    "week": 95,
+    "week": 168,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-12-10T16:25:28Z",
-    "day": 301,
+    "day": 635,
     "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "est": false,
-    "forks": 683,
+    "forks": 720,
     "full": "51bodila/all-uncensored-ai",
     "home": "https://0xcodila.com/uncensored-ai/",
     "id": "51bodila/all-uncensored-ai",
@@ -1046,9 +1051,9 @@
     "permissive": true,
     "pushed": "2026-12-14T08:12:37Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/51bodila/all-uncensored-ai/main/install.sh | bash",
-    "reason": "4 days old with 6,668 stars, +6,668 this week",
+    "reason": "5 days old with 7,002 stars, +7,002 this week",
     "release": null,
-    "stars": 6668,
+    "stars": 7002,
     "topics": [
      "abliterated",
      "gguf",
@@ -1062,48 +1067,15 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 6668,
-    "why": null
-   },
-   {
-    "created": "2026-09-23T16:22:35Z",
-    "day": 234,
-    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-    "est": false,
-    "forks": 4574,
-    "full": "yetone/magpie",
-    "home": "https://usemagpie.ai",
-    "id": "yetone/magpie",
-    "lang": "Go",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-15T02:04:51Z",
-    "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "82 days old with 48,745 stars, +1,932 this week",
-    "release": {
-     "date": "2026-12-15T01:54:00Z",
-     "tag": "v0.1.6497"
-    },
-    "stars": 48745,
-    "topics": [
-     "ai-agents"
-    ],
-    "unverified": false,
-    "url": "https://github.com/yetone/magpie",
-    "uses": [
-     "Agents",
-     "Coding tools"
-    ],
-    "week": 1932,
+    "week": 7002,
     "why": null
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 1074,
+    "day": 2228,
     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 15006,
+    "forks": 15404,
     "full": "BaaRai/ARTEX",
     "home": null,
     "id": "baarai/artex",
@@ -1111,14 +1083,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-15T00:56:50Z",
+    "pushed": "2026-12-15T23:14:36Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "67 days old with 41,670 stars, +7,152 this week",
+    "reason": "68 days old with 42,824 stars, +8,306 this week",
     "release": {
      "date": "2026-12-14T16:45:04Z",
      "tag": "v0.7.2"
     },
-    "stars": 41670,
+    "stars": 42824,
     "topics": [
      "rea",
      "ai-agents",
@@ -1130,15 +1102,48 @@
     "uses": [
      "Agents"
     ],
-    "week": 7152,
+    "week": 8306,
+    "why": null
+   },
+   {
+    "created": "2026-09-23T16:22:35Z",
+    "day": 600,
+    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+    "est": false,
+    "forks": 4609,
+    "full": "yetone/magpie",
+    "home": "https://usemagpie.ai",
+    "id": "yetone/magpie",
+    "lang": "Go",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-15T23:27:55Z",
+    "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
+    "reason": "83 days old with 49,111 stars, +2,298 this week",
+    "release": {
+     "date": "2026-12-15T23:28:13Z",
+     "tag": "v0.1.6601"
+    },
+    "stars": 49111,
+    "topics": [
+     "ai-agents"
+    ],
+    "unverified": false,
+    "url": "https://github.com/yetone/magpie",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 2298,
     "why": null
    },
    {
     "created": "2026-12-06T05:12:35Z",
-    "day": 268,
+    "day": 616,
     "desc": "Game-Anything: Play Games. Learn Anything",
     "est": true,
-    "forks": 697,
+    "forks": 739,
     "full": "HKUDS/Game-Anything",
     "home": "https://agx.cool",
     "id": "hkuds/game-anything",
@@ -1146,14 +1151,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-14T13:39:17Z",
+    "pushed": "2026-12-15T17:59:51Z",
     "quickstart": "npm install\nnode harness/cli/ga.mjs --help",
-    "reason": "8 days old with 7,399 stars",
+    "reason": "9 days old with 7,747 stars",
     "release": {
      "date": "2026-12-14T06:56:15Z",
      "tag": "v0.1.3"
     },
-    "stars": 7399,
+    "stars": 7747,
     "topics": [
      "agentic-ai",
      "ai-agents",
@@ -1166,17 +1171,17 @@
     "uses": [
      "Agents"
     ],
-    "week": 5839,
+    "week": 5557,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 2542,
+    "day": 5302,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
-    "forks": 11807,
+    "forks": 11963,
     "full": "stablyai/orca",
     "home": "https://orca.dev",
     "id": "stablyai/orca",
@@ -1184,14 +1189,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-15T02:10:18Z",
+    "pushed": "2026-12-15T23:27:05Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+17,993 stars this week, +2,542 today",
+    "reason": "+20,753 stars this week, +5,302 today",
     "release": {
-     "date": "2026-12-14T10:06:33Z",
-     "tag": "v1.4.310"
+     "date": "2026-12-15T22:50:43Z",
+     "tag": "v1.4.311"
     },
-    "stars": 183164,
+    "stars": 185924,
     "topics": [
      "ghostty",
      "terminal",
@@ -1205,15 +1210,52 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 17993,
+    "week": 20753,
+    "why": null
+   },
+   {
+    "created": "2026-10-25T08:09:52Z",
+    "day": 4365,
+    "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "est": false,
+    "forks": 2257,
+    "full": "ccch1mneyyy/dsh-Go",
+    "home": null,
+    "id": "ccch1mneyyy/dsh-go",
+    "lang": "Dart",
+    "license": "AGPL-3.0",
+    "owner_type": "User",
+    "permissive": false,
+    "pushed": "2026-12-15T20:49:56Z",
+    "quickstart": null,
+    "reason": "+16,076 stars this week, +4,365 today",
+    "release": {
+     "date": "2026-12-15T20:36:54Z",
+     "tag": "v2.0.0"
+    },
+    "stars": 56687,
+    "topics": [
+     "ai-agent",
+     "android-app",
+     "coding-agent",
+     "deepseek-harness",
+     "dsh"
+    ],
+    "unverified": false,
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 16076,
     "why": null
    },
    {
     "created": "2026-12-02T18:09:07Z",
-    "day": 2081,
+    "day": 4022,
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "est": true,
-    "forks": 2045,
+    "forks": 2175,
     "full": "wrong-nebula/sculta",
     "home": null,
     "id": "wrong-nebula/sculta",
@@ -1223,12 +1265,12 @@
     "permissive": false,
     "pushed": "2026-12-14T15:15:39Z",
     "quickstart": "npm install sculta-3d",
-    "reason": "+14,942 stars this week (average since launch), +2,081 today",
+    "reason": "+14,965 stars this week (average since launch), +4,022 today",
     "release": {
      "date": "2026-12-14T08:53:40Z",
      "tag": "v0.4.7"
     },
-    "stars": 26321,
+    "stars": 28262,
     "topics": [
      "3d",
      "3mf",
@@ -1243,79 +1285,45 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 14942,
+    "week": 14965,
     "why": null
    },
    {
-    "created": "2026-10-25T08:09:52Z",
-    "day": 1999,
-    "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+    "created": "2026-03-10T01:51:06Z",
+    "day": 4413,
+    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "est": false,
-    "forks": 2203,
-    "full": "ccch1mneyyy/dsh-Go",
-    "home": null,
-    "id": "ccch1mneyyy/dsh-go",
-    "lang": "Dart",
-    "license": "AGPL-3.0",
-    "owner_type": "User",
-    "permissive": false,
-    "pushed": "2026-12-15T02:07:11Z",
-    "quickstart": null,
-    "reason": "+13,710 stars this week, +1,999 today",
-    "release": {
-     "date": "2026-12-13T19:56:03Z",
-     "tag": "v1.9.2"
-    },
-    "stars": 54321,
-    "topics": [
-     "ai-agent",
-     "android-app",
-     "coding-agent",
-     "deepseek-harness",
-     "dsh"
-    ],
-    "unverified": false,
-    "url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "uses": [
-     "Agents",
-     "Coding tools"
-    ],
-    "week": 13710,
-    "why": null
-   },
-   {
-    "created": "2026-02-08T23:46:22Z",
-    "day": 1131,
-    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "est": false,
-    "forks": 16968,
-    "full": "pingdotgg/t3code",
-    "home": "https://t3.codes",
-    "id": "pingdotgg/t3code",
+    "forks": 10083,
+    "full": "heygen-com/hyperframes",
+    "home": "https://hyperframes.studio",
+    "id": "heygen-com/hyperframes",
     "lang": "TypeScript",
-    "license": "MIT",
+    "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-15T02:10:06Z",
-    "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
-    "reason": "+7,780 stars this week, +1,131 today",
+    "pushed": "2026-12-15T23:08:56Z",
+    "quickstart": "npx skills add heygen-com/hyperframes",
+    "reason": "+9,320 stars this week, +4,413 today",
     "release": {
-     "date": "2026-12-12T12:02:00Z",
-     "tag": "v0.1.16"
+     "date": "2026-12-15T11:08:02Z",
+     "tag": "v0.10.46"
     },
-    "stars": 100740,
+    "stars": 106642,
     "topics": [
-     "agent-orchestration",
-     "agents",
-     "code"
+     "animation",
+     "ffmpeg",
+     "gsap",
+     "html",
+     "mcp"
     ],
     "unverified": false,
-    "url": "https://github.com/pingdotgg/t3code",
+    "url": "https://github.com/heygen-com/hyperframes",
     "uses": [
-     "Agents",
-     "Coding tools"
+     "MCP",
+     "Coding tools",
+     "Multimodal"
     ],
-    "week": 7780,
+    "week": 9320,
     "why": null
    }
   ]
