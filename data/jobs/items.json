@@ -1,5 +1,41 @@
 [
  {
+  "id": "e31d1e2f7975",
+  "title": "AI/ML Technical Architect/Senior Technical Architect",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-15T02:05:03Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "bf2ce2d2673e",
+  "title": "Director – AI and Innovation Lab",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-15T02:05:03Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director---AI-and-Innovation-Lab_JR372189",
+  "summary": "Director – AI and Innovation Lab at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "2148c05c04cb",
   "title": "Product Management Director, AI SRE and Event Intelligence",
   "company": "Salesforce",
@@ -12,10 +48,408 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-14T05:43:55Z",
+  "posted": "2026-12-15T02:05:03Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
   "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
+ },
+ {
+  "id": "6ab0b64c186d",
+  "title": "Principal DevOps Engineer",
+  "company": "Zscaler",
+  "location": "Bangalore, IND",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, IND",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298619007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "LLM / Agents",
+   "Kubernetes"
+  ]
+ },
+ {
+  "id": "23dc8fdf2ff5",
+  "title": "Principal Machine Learning Engineer",
+  "company": "Zscaler",
+  "location": "Bangalore, IND",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, IND",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267225007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": []
+ },
+ {
+  "id": "d4b775bc9fa2",
+  "title": "Principal Software Development Engineer - Agentic Systems",
+  "company": "Zscaler",
+  "location": "Bangalore, IND",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, IND",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5233066007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "434d3707189e",
+  "title": "Senior AI Business Process Analyst (Partner/Channel Selling)",
+  "company": "Zscaler",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5127087007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "0c3d9d3b8e89",
+  "title": "Senior AI Platform Engineer",
+  "company": "Zscaler",
+  "location": "Pune, IND",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Pune, IND",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278563007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "AWS / GCP / Azure"
+  ]
+ },
+ {
+  "id": "3a2b16723b72",
+  "title": "Senior Principal Engineer – Agentic AI & Distributed Systems",
+  "company": "Zscaler",
+  "location": "Bangalore, IND",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, IND",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5290020007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "32a3671351d6",
+  "title": "Senior Software Development Engineer",
+  "company": "Zscaler",
+  "location": "Bangalore, IND; Mohali, IND",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, IND; Mohali, IND",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "d7dd6567e99c",
+  "title": "Senior Software Development Engineer- (Rust/C++/Go) + Networking",
+  "company": "Zscaler",
+  "location": "Bangalore, IND",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, IND",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291924007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "2320f9a6bccb",
+  "title": "Senior Staff Software Development Engineer- (Rust/C++/Go) + Networking",
+  "company": "Zscaler",
+  "location": "Bangalore, IND",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, IND",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291922007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "258a2f07c86b",
+  "title": "Sr. Software Development Engineer - Java/ Agentic AI/ Big Data",
+  "company": "Zscaler",
+  "location": "Bangalore, IND",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, IND",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "e85500032815",
+  "title": "Staff AI Business Process Analyst, Go To Market (GTM)",
+  "company": "Zscaler",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T21:21:56Z",
+  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5167455007",
+  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "81ace4f368c3",
+  "title": "Principal Data Scientist",
+  "company": "Globalization Partners",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-14T16:44:06Z",
+  "url": "https://himalayas.app/companies/globalization-partners/jobs/principal-data-scientist?utm_source=api",
+  "summary": "About Us Our leading SaaS-based Global Employment PlatformTM enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local…",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "a99af5a033aa",
+  "title": "Senior AI Engineer",
+  "company": "Jeeves",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-14T16:43:45Z",
+  "url": "https://himalayas.app/companies/jeeves/jobs/senior-ai-engineer-2817266137?utm_source=api",
+  "summary": "Jeeves is a groundbreaking financial operating system built for global businesses that provides corporate cards, cross-border payments, and spend management software within one unified…",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "511a678700e8",
+  "title": "AI-Automation Engineer Intern",
+  "company": "Vilambo Private Limited",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-14T16:43:30Z",
+  "url": "https://himalayas.app/companies/vilambo-private-limited/jobs/ai-automation-engineer-intern-3441651097?utm_source=api",
+  "summary": "Job Description: We are seeking a motivated and innovative AI Automation Developer with a strong understanding of automation workflows, AI integration, and custom Large Language Models…",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "a39d1eb3365b",
+  "title": "Senior AI Engineer - Enterprise Agentic Systems",
+  "company": "Rubrik",
+  "location": "Bangalore, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, India",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T16:24:42Z",
+  "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
+  "summary": "About the role .",
+  "skills": [
+   "LLM / Agents",
+   "Evals / Safety"
+  ]
+ },
+ {
+  "id": "50b92edee280",
+  "title": "Staff Machine Learning Engineer (L4)",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T15:29:18Z",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
+  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
+  "skills": []
+ },
+ {
+  "id": "693c0f590818",
+  "title": "Machine Learning Engineer (L3)",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T15:28:55Z",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
+  "skills": []
+ },
+ {
+  "id": "20a86e1ea3dc",
+  "title": "AI Engineer, AI FDE",
+  "company": "Databricks",
+  "location": "Bengaluru, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bengaluru, India",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T12:47:06Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+  "summary": "CSQ326R35 . Mission .",
+  "skills": [
+   "LLM / Agents",
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "b66943151831",
+  "title": "Manager/Senior Manager, Forward Deployed Engineering",
+  "company": "Databricks",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T11:01:16Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
+  "summary": "CSQ427R331. About the Team. Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "906e60c04faf",
+  "title": "Senior Solutions Architect",
+  "company": "MongoDB",
+  "location": "Bengaluru",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bengaluru",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-14T10:05:51Z",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8484559",
+  "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs…",
+  "skills": [
+   "Python",
+   "SQL"
+  ]
  },
  {
   "id": "6f58318ebf33",
@@ -30,10 +464,31 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
-  "posted": "2026-12-14T05:34:08Z",
+  "posted": "2026-12-14T09:20:10Z",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8484337",
-  "summary": "The Opportunity. MongoDB is building a new India-based Solutions Architecture Center of Excellence focused on supporting some of our most strategic global customers.",
+  "summary": "We are looking to speak to candidates who are based in Hyderabad and Chennai for our hybrid working model. The Opportunity.",
   "skills": []
+ },
+ {
+  "id": "a84dd9d76ad1",
+  "title": "Software Engineer - AI Tooling Infrastructure",
+  "company": "Supabase",
+  "location": "Anywhere",
+  "region": "remote",
+  "is_remote": true,
+  "work_mode": "Remote · Worldwide (India Eligible)",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Jobicy",
+  "posted": "2026-12-14T08:26:54Z",
+  "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
+  "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers.",
+  "skills": [
+   "LLM / Agents",
+   "MCP"
+  ]
  },
  {
   "id": "7d698e31fbda",
@@ -54,6 +509,24 @@
   "skills": [
    "Spark / Databricks"
   ]
+ },
+ {
+  "id": "9e3df4b16310",
+  "title": "Binance Accelerator Program - Applied AI Application Engineer",
+  "company": "Binance",
+  "location": "APAC",
+  "region": "remote",
+  "is_remote": true,
+  "work_mode": "Remote · APAC (India Eligible)",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Jobicy",
+  "posted": "2026-12-14T03:19:15Z",
+  "url": "https://jobicy.com/jobs/153014-binance-accelerator-program-applied-ai-application-engineer",
+  "summary": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users.",
+  "skills": []
  },
  {
   "id": "f60eaea553a9",
@@ -371,42 +844,6 @@
   "posted": "2026-12-11T16:43:16Z",
   "url": "https://himalayas.app/companies/lumiq-ai/jobs/lead-data-engineer?utm_source=api",
   "summary": "Who we are: LUMIQ is the leading Data and Analytics company in the Financial Services and Insurance (FSI) industry.",
-  "skills": []
- },
- {
-  "id": "50b92edee280",
-  "title": "Staff Machine Learning Engineer (L4)",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-11T15:28:19Z",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
-  "skills": []
- },
- {
-  "id": "693c0f590818",
-  "title": "Machine Learning Engineer (L3)",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-11T15:28:04Z",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
   "skills": []
  },
  {
@@ -895,27 +1332,6 @@
   "skills": []
  },
  {
-  "id": "a39d1eb3365b",
-  "title": "Senior AI Engineer - Enterprise Agentic Systems",
-  "company": "Rubrik",
-  "location": "Bangalore, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, India",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-09T18:23:52Z",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
-  "summary": "About the role .",
-  "skills": [
-   "LLM / Agents",
-   "Evals / Safety"
-  ]
- },
- {
   "id": "afeed3f15047",
   "title": "AI Builders",
   "company": "Brillio",
@@ -1086,26 +1502,6 @@
   "skills": []
  },
  {
-  "id": "2320f9a6bccb",
-  "title": "Senior Staff Software Development Engineer- (Rust/C++/Go) + Networking",
-  "company": "Zscaler",
-  "location": "Bangalore, IND",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, IND",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-09T03:24:52Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291922007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
   "id": "b1d923441777",
   "title": "Senior Software Engineer (Machine Learning)",
   "company": "Maropost",
@@ -1258,27 +1654,6 @@
   "skills": [
    "Python",
    "TypeScript"
-  ]
- },
- {
-  "id": "c438d8957e78",
-  "title": "Senior Solutions Architect",
-  "company": "MongoDB",
-  "location": "Mumbai",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Mumbai",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-08T19:28:38Z",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8055422",
-  "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs…",
-  "skills": [
-   "Python",
-   "SQL"
   ]
  },
  {
@@ -2259,27 +2634,6 @@
   "skills": []
  },
  {
-  "id": "6ab0b64c186d",
-  "title": "Principal DevOps Engineer",
-  "company": "Zscaler",
-  "location": "Bangalore, IND",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, IND",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-03T09:57:45Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298619007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": [
-   "LLM / Agents",
-   "Kubernetes"
-  ]
- },
- {
   "id": "f6485d025b75",
   "title": "Data Scientist",
   "company": "SME Careers",
@@ -2500,42 +2854,6 @@
    "MCP",
    "Evals / Safety"
   ]
- },
- {
-  "id": "921e8b7f0438",
-  "title": "Salesforce Solution Architect (Lifesciences/Health/Real Estate Domain)",
-  "company": "Salesforce",
-  "location": "India · Gurgaon",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Gurgaon",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-02T05:43:55Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Gurgaon/Salesforce-Solution-Architect--Lifesciences-Health-Real-Estate-Domain-_JR369759",
-  "summary": "Salesforce Solution Architect (Lifesciences/Health/Real Estate Domain) at Salesforce (India · Gurgaon). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "8c4fddfa02ac",
-  "title": "Solution Architect (Salesforce Exp. Mandatory)",
-  "company": "Salesforce",
-  "location": "India · Mumbai",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Mumbai",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-02T05:43:55Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Mumbai/Solution-Architect--Salesforce-Exp-Mandatory-_JR369586",
-  "summary": "Solution Architect (Salesforce Exp. Mandatory) at Salesforce (India · Mumbai). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "a13afa8a84e5",
@@ -2823,26 +3141,6 @@
   "skills": []
  },
  {
-  "id": "e30246c69f26",
-  "title": "LLM Agent Engineer - Specialist",
-  "company": "Mercor",
-  "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-01T08:33:39Z",
-  "url": "https://himalayas.app/companies/mercor/jobs/llm-agent-engineer-specialist?utm_source=api",
-  "summary": "About the job Mercor connects elite creative and technical talent with leading AI research labs.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
   "id": "2deec8e151ea",
   "title": "Applied Scientist III",
   "company": "InMobi",
@@ -2943,26 +3241,6 @@
   ]
  },
  {
-  "id": "32a3671351d6",
-  "title": "Senior Software Development Engineer",
-  "company": "Zscaler",
-  "location": "Bangalore, IND; Mohali, IND",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, IND; Mohali, IND",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-01T05:22:12Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
   "id": "aa8732f91ab9",
   "title": "Member of Technical Staff, Flash Blade (AI Infrastructure/Systems)",
   "company": "Pure Storage",
@@ -3016,164 +3294,6 @@
   "posted": "2026-11-30T22:27:11Z",
   "url": "https://himalayas.app/companies/cotiviti/jobs/ai-architect-2232467393?utm_source=api",
   "summary": "Overview Cotiviti is seeking an experienced AI Engineer to design, build, and maintain a cutting-edge agentic framework and centralized AI platform that will serve as the backbone of our…",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "23dc8fdf2ff5",
-  "title": "Principal Machine Learning Engineer",
-  "company": "Zscaler",
-  "location": "Bangalore, IND",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, IND",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-11-30T20:55:51Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267225007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": []
- },
- {
-  "id": "d4b775bc9fa2",
-  "title": "Principal Software Development Engineer - Agentic Systems",
-  "company": "Zscaler",
-  "location": "Bangalore, IND",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, IND",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-11-30T20:55:51Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5233066007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "434d3707189e",
-  "title": "Senior AI Business Process Analyst (Partner/Channel Selling)",
-  "company": "Zscaler",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-11-30T20:55:51Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5127087007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "0c3d9d3b8e89",
-  "title": "Senior AI Platform Engineer",
-  "company": "Zscaler",
-  "location": "Pune, IND",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Pune, IND",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-11-30T20:55:51Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5278563007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": [
-   "AWS / GCP / Azure"
-  ]
- },
- {
-  "id": "3a2b16723b72",
-  "title": "Senior Principal Engineer – Agentic AI & Distributed Systems",
-  "company": "Zscaler",
-  "location": "Bangalore, IND",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, IND",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-11-30T20:55:51Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5290020007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "d7dd6567e99c",
-  "title": "Senior Software Development Engineer- (Rust/C++/Go) + Networking",
-  "company": "Zscaler",
-  "location": "Bangalore, IND",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, IND",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-11-30T20:55:51Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291924007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "258a2f07c86b",
-  "title": "Sr. Software Development Engineer - Java/ Agentic AI/ Big Data",
-  "company": "Zscaler",
-  "location": "Bangalore, IND",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, IND",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-11-30T20:55:51Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267221007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "e85500032815",
-  "title": "Staff AI Business Process Analyst, Go To Market (GTM)",
-  "company": "Zscaler",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-11-30T20:55:51Z",
-  "url": "https://job-boards.greenhouse.io/zscaler/jobs/5167455007",
-  "summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure.",
   "skills": [
    "LLM / Agents"
   ]
@@ -3611,28 +3731,7 @@
   "skills": []
  },
  {
-  "id": "00b13946d4ba",
-  "title": "ServiceNow AI Developer",
-  "company": "NTT DATA",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-26T08:27:49Z",
-  "url": "https://himalayas.app/companies/global/jobs/servicenow-ai-developer?utm_source=api",
-  "summary": "Make an impact with NTT DATA Join a company that is pushing the boundaries of what is possible.",
-  "skills": [
-   "LLM / Agents",
-   "AWS / GCP / Azure"
-  ]
- },
- {
-  "id": "cdb6ad32bf24",
+  "id": "5fcedbeb6105",
   "title": "Forward Deployed Architect II",
   "company": "HighRadius",
   "location": "Hyderabad, Telangana, India",
@@ -3645,8 +3744,8 @@
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-11-26T05:01:47Z",
-  "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807744003",
-  "summary": "Forward Deployed Architect (Autonomous Finance) . Job Summary . About HighRadius: HighRadius guarantees Value Creation for the Office of the CFO with a single Agentic AI platform.",
+  "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811494003",
+  "summary": "About Us . HighRadius provides a single Agentic AI platform for the Office of the CFO.",
   "skills": [
    "LLM / Agents"
   ]
@@ -4037,24 +4136,6 @@
   ]
  },
  {
-  "id": "12fc2189251d",
-  "title": "Senior Technical Consultant - AI Platform Engineer",
-  "company": "AHEAD",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T18:15:26Z",
-  "url": "https://himalayas.app/companies/ahead/jobs/senior-technical-consultant-ai-platform-engineer?utm_source=api",
-  "summary": "AHEAD builds platforms for digital business.",
-  "skills": []
- },
- {
   "id": "2e8ab3a9b831",
   "title": "Machine Learning Engineer - IV (Biometrics)",
   "company": "Jumio",
@@ -4133,46 +4214,6 @@
   "url": "https://himalayas.app/companies/blend360/jobs/data-engineer-2509824281?utm_source=api",
   "summary": "We are implementing a Media Mix Optimization (MMO) platform designed to analyze and optimize marketing investments across multiple channels.",
   "skills": []
- },
- {
-  "id": "81ace4f368c3",
-  "title": "Principal Data Scientist",
-  "company": "Globalization Partners",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T17:24:44Z",
-  "url": "https://himalayas.app/companies/globalization-partners/jobs/principal-data-scientist?utm_source=api",
-  "summary": "About Us Our leading SaaS-based Global Employment PlatformTM enables clients to expand into over 180 countries quickly and efficiently, without the complexities of establishing local…",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "a99af5a033aa",
-  "title": "Senior AI Engineer",
-  "company": "Jeeves",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T17:24:44Z",
-  "url": "https://himalayas.app/companies/jeeves/jobs/senior-ai-engineer-2817266137?utm_source=api",
-  "summary": "Jeeves is a groundbreaking financial operating system built for global businesses that provides corporate cards, cross-border payments, and spend management software within one unified…",
-  "skills": [
-   "LLM / Agents"
-  ]
  },
  {
   "id": "3cf21fbeb1a8",
@@ -4742,24 +4783,6 @@
   ]
  },
  {
-  "id": "4b24e4330406",
-  "title": "Principal Data Engineer (RWE)",
-  "company": "Veramed",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T16:51:58Z",
-  "url": "https://himalayas.app/companies/veramed/jobs/principal-data-engineer-rwe?utm_source=api",
-  "summary": "India based role 1.",
-  "skills": []
- },
- {
   "id": "a04c857f61a1",
   "title": "Senior Artificial Intelligence/Machine Learning Engineer",
   "company": "Description Ciklum",
@@ -4941,24 +4964,6 @@
   ]
  },
  {
-  "id": "8dbfbf3abd47",
-  "title": "Solution Architect - Slack exp mandatory",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-11-14T05:43:55Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
-  "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
   "id": "fe711c27c668",
   "title": "Software Engineer - AI Tooling",
   "company": "Supabase",
@@ -4979,6 +4984,24 @@
    "MCP",
    "Evals / Safety"
   ]
+ },
+ {
+  "id": "8dbfbf3abd47",
+  "title": "Solution Architect - Slack exp mandatory",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-11-10T02:05:03Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
+  "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
  },
  {
   "id": "ef6d33e9b1d5",
@@ -5088,27 +5111,6 @@
   ]
  },
  {
-  "id": "e834c8c0a268",
-  "title": "Software Engineer - AI Tooling Infrastructure",
-  "company": "Supabase",
-  "location": "Remote, Global",
-  "region": "remote",
-  "is_remote": true,
-  "work_mode": "Remote · Worldwide (India Eligible)",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Ashby",
-  "posted": "2026-10-31T08:47:34Z",
-  "url": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11/application",
-  "summary": "About Supabase . Supabase is the Postgres development platform, built by developers for developers.",
-  "skills": [
-   "LLM / Agents",
-   "MCP"
-  ]
- },
- {
   "id": "cad01b460774",
   "title": "Senior Product Security Engineer",
   "company": "Anyscale",
@@ -5125,26 +5127,6 @@
   "url": "https://jobs.ashbyhq.com/anyscale/c1eaa6cb-86ef-416d-a452-8031b8ba9e15/application",
   "summary": "At Anyscale , we're on a mission to democratize distributed computing and make it accessible to software developers of all skill levels.",
   "skills": []
- },
- {
-  "id": "9ef4e1bd4df4",
-  "title": "Manager, AI Engineering",
-  "company": "h2o.ai",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-10-21T21:38:47Z",
-  "url": "https://himalayas.app/companies/h2o-ai/jobs/manager-ai-engineering?utm_source=api",
-  "summary": "H2O. ai is on a mission to democratize AI for Good.",
-  "skills": [
-   "LLM / Agents"
-  ]
  },
  {
   "id": "07176a13592a",
