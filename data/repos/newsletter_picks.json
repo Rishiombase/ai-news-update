@@ -443,11 +443,11 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-15T23:24:28Z",
+  "as_of": "2026-12-16T11:48:08Z",
   "gems": [
    {
     "created": "2026-11-20T00:06:24Z",
-    "day": 87,
+    "day": 0,
     "desc": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic",
     "est": false,
     "forks": 372,
@@ -460,7 +460,7 @@
     "permissive": true,
     "pushed": "2026-12-15T04:07:43Z",
     "quickstart": "pip install -r tools/requirements.txt",
-    "reason": "Small but healthy: updated today, release v2.16.0, about 2,992 new stars a month, MIT license",
+    "reason": "Small but healthy: updated yesterday, release v2.16.0, about 1,741 new stars a month, MIT license",
     "release": {
      "date": "2026-12-11T02:03:41Z",
      "tag": "v2.16.0"
@@ -478,48 +478,12 @@
     "uses": [
      "Agents"
     ],
-    "week": 696,
-    "why": null
-   },
-   {
-    "created": "2026-09-15T03:39:15Z",
-    "day": 29,
-    "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
-    "est": false,
-    "forks": 617,
-    "full": "agentvivekkumar/dontbemichael",
-    "home": "https://dontbemichael.com",
-    "id": "agentvivekkumar/dontbemichael",
-    "lang": "TypeScript",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-15T04:51:45Z",
-    "quickstart": "npm install",
-    "reason": "Small but healthy: updated today, release v0.6.2, about 2,661 new stars a month, MIT license",
-    "release": {
-     "date": "2026-12-15T05:00:20Z",
-     "tag": "v0.6.2"
-    },
-    "stars": 1528,
-    "topics": [
-     "agentic",
-     "agentic-ai",
-     "ai-agents",
-     "ai-assistant",
-     "business-automation"
-    ],
-    "unverified": false,
-    "url": "https://github.com/agentvivekkumar/dontbemichael",
-    "uses": [
-     "Agents"
-    ],
-    "week": 619,
+    "week": 405,
     "why": null
    },
    {
     "created": "2026-10-11T23:52:13Z",
-    "day": 425,
+    "day": 0,
     "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
     "est": false,
     "forks": 114,
@@ -532,7 +496,7 @@
     "permissive": true,
     "pushed": "2026-12-15T23:11:58Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v0.5.6, about 2,072 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.5.6, about 2,021 new stars a month, MIT license",
     "release": {
      "date": "2026-12-15T23:00:52Z",
      "tag": "v0.5.6"
@@ -552,50 +516,86 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 482,
+    "week": 470,
     "why": null
    },
    {
-    "created": "2026-09-25T03:58:19Z",
-    "day": 36,
-    "desc": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
+    "created": "2026-09-15T03:39:15Z",
+    "day": 0,
+    "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
     "est": false,
-    "forks": 237,
-    "full": "respanai/respan-gateway",
-    "home": "https://respan.ai/ai-gateway",
-    "id": "respanai/respan-gateway",
-    "lang": "Rust",
-    "license": "Apache-2.0",
-    "owner_type": "Organization",
+    "forks": 617,
+    "full": "agentvivekkumar/dontbemichael",
+    "home": "https://dontbemichael.com",
+    "id": "agentvivekkumar/dontbemichael",
+    "lang": "TypeScript",
+    "license": "MIT",
+    "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-15T20:14:51Z",
-    "quickstart": "pip install respan-gateway",
-    "reason": "Small but healthy: updated today, release v0.3.0, about 722 new stars a month, Apache-2.0 license",
+    "pushed": "2026-12-15T04:51:45Z",
+    "quickstart": "npm install",
+    "reason": "Small but healthy: updated yesterday, release v0.6.2, about 1,831 new stars a month, MIT license",
     "release": {
-     "date": "2026-10-25T06:27:24Z",
-     "tag": "v0.3.0"
+     "date": "2026-12-15T05:00:20Z",
+     "tag": "v0.6.2"
     },
-    "stars": 1496,
+    "stars": 1528,
     "topics": [
+     "agentic",
+     "agentic-ai",
      "ai-agents",
-     "ai-gateway",
-     "llm-gateway",
-     "llm-proxy",
-     "llmops"
+     "ai-assistant",
+     "business-automation"
     ],
     "unverified": false,
-    "url": "https://github.com/respanai/respan-gateway",
+    "url": "https://github.com/agentvivekkumar/dontbemichael",
     "uses": [
      "Agents"
     ],
-    "week": 168,
+    "week": 426,
+    "why": null
+   },
+   {
+    "created": "2026-11-24T02:39:01Z",
+    "day": 0,
+    "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+    "est": true,
+    "forks": 163,
+    "full": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "home": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
+    "id": "brainintelli/biosignal-guided-llm-reinforcement-learning",
+    "lang": "Python",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-10T05:20:12Z",
+    "quickstart": null,
+    "reason": "Small but healthy: updated 6 days ago, release research-artifacts-v1, about 1,073 new stars a month, MIT license",
+    "release": {
+     "date": "2026-11-24T05:37:42Z",
+     "tag": "research-artifacts-v1"
+    },
+    "stars": 801,
+    "topics": [
+     "electrophysiology",
+     "godot",
+     "language-models",
+     "microelectrode-arrays",
+     "organoid"
+    ],
+    "unverified": false,
+    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "uses": [
+     "Agents"
+    ],
+    "week": 250,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-12-10T16:25:28Z",
-    "day": 635,
+    "day": 0,
     "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "est": false,
     "forks": 720,
@@ -629,7 +629,7 @@
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 2228,
+    "day": 0,
     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
     "forks": 15404,
@@ -642,7 +642,7 @@
     "permissive": false,
     "pushed": "2026-12-15T23:14:36Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "68 days old with 42,824 stars, +8,306 this week",
+    "reason": "68 days old with 42,824 stars, +7,566 this week",
     "release": {
      "date": "2026-12-14T16:45:04Z",
      "tag": "v0.7.2"
@@ -659,12 +659,12 @@
     "uses": [
      "Agents"
     ],
-    "week": 8306,
+    "week": 7566,
     "why": null
    },
    {
     "created": "2026-09-23T16:22:35Z",
-    "day": 600,
+    "day": 0,
     "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "est": false,
     "forks": 4609,
@@ -677,7 +677,7 @@
     "permissive": true,
     "pushed": "2026-12-15T23:27:55Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "83 days old with 49,111 stars, +2,298 this week",
+    "reason": "83 days old with 49,111 stars, +1,962 this week",
     "release": {
      "date": "2026-12-15T23:28:13Z",
      "tag": "v0.1.6601"
@@ -692,12 +692,12 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 2298,
+    "week": 1962,
     "why": null
    },
    {
     "created": "2026-12-06T05:12:35Z",
-    "day": 616,
+    "day": 0,
     "desc": "Game-Anything: Play Games. Learn Anything",
     "est": true,
     "forks": 739,
@@ -710,7 +710,7 @@
     "permissive": true,
     "pushed": "2026-12-15T17:59:51Z",
     "quickstart": "npm install\nnode harness/cli/ga.mjs --help",
-    "reason": "9 days old with 7,747 stars",
+    "reason": "10 days old with 7,747 stars",
     "release": {
      "date": "2026-12-14T06:56:15Z",
      "tag": "v0.1.3"
@@ -728,14 +728,14 @@
     "uses": [
      "Agents"
     ],
-    "week": 5557,
+    "week": 5277,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 5302,
+    "day": 0,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
     "forks": 11963,
@@ -748,7 +748,7 @@
     "permissive": true,
     "pushed": "2026-12-15T23:27:05Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+20,753 stars this week, +5,302 today",
+    "reason": "+17,653 stars this week",
     "release": {
      "date": "2026-12-15T22:50:43Z",
      "tag": "v1.4.311"
@@ -767,12 +767,12 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 20753,
+    "week": 17653,
     "why": null
    },
    {
     "created": "2026-10-25T08:09:52Z",
-    "day": 4365,
+    "day": 0,
     "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "est": false,
     "forks": 2257,
@@ -785,7 +785,7 @@
     "permissive": false,
     "pushed": "2026-12-15T20:49:56Z",
     "quickstart": null,
-    "reason": "+16,076 stars this week, +4,365 today",
+    "reason": "+15,339 stars this week",
     "release": {
      "date": "2026-12-15T20:36:54Z",
      "tag": "v2.0.0"
@@ -804,12 +804,12 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 16076,
+    "week": 15339,
     "why": null
    },
    {
     "created": "2026-12-02T18:09:07Z",
-    "day": 4022,
+    "day": 0,
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "est": true,
     "forks": 2175,
@@ -822,7 +822,7 @@
     "permissive": false,
     "pushed": "2026-12-14T15:15:39Z",
     "quickstart": "npm install sculta-3d",
-    "reason": "+14,965 stars this week (average since launch), +4,022 today",
+    "reason": "+14,403 stars this week (average since launch)",
     "release": {
      "date": "2026-12-14T08:53:40Z",
      "tag": "v0.4.7"
@@ -842,12 +842,12 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 14965,
+    "week": 14403,
     "why": null
    },
    {
     "created": "2026-03-10T01:51:06Z",
-    "day": 4413,
+    "day": 0,
     "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "est": false,
     "forks": 10083,
@@ -860,7 +860,7 @@
     "permissive": true,
     "pushed": "2026-12-15T23:08:56Z",
     "quickstart": "npx skills add heygen-com/hyperframes",
-    "reason": "+9,320 stars this week, +4,413 today",
+    "reason": "+8,877 stars this week",
     "release": {
      "date": "2026-12-15T11:08:02Z",
      "tag": "v0.10.46"
@@ -880,17 +880,17 @@
      "Coding tools",
      "Multimodal"
     ],
-    "week": 9320,
+    "week": 8877,
     "why": null
    }
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-15T23:24:28Z",
+  "as_of": "2026-12-16T11:48:08Z",
   "gems": [
    {
     "created": "2026-11-20T00:06:24Z",
-    "day": 87,
+    "day": 0,
     "desc": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic",
     "est": false,
     "forks": 372,
@@ -903,7 +903,7 @@
     "permissive": true,
     "pushed": "2026-12-15T04:07:43Z",
     "quickstart": "pip install -r tools/requirements.txt",
-    "reason": "Small but healthy: updated today, release v2.16.0, about 2,992 new stars a month, MIT license",
+    "reason": "Small but healthy: updated yesterday, release v2.16.0, about 1,741 new stars a month, MIT license",
     "release": {
      "date": "2026-12-11T02:03:41Z",
      "tag": "v2.16.0"
@@ -921,48 +921,12 @@
     "uses": [
      "Agents"
     ],
-    "week": 696,
-    "why": null
-   },
-   {
-    "created": "2026-09-15T03:39:15Z",
-    "day": 29,
-    "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
-    "est": false,
-    "forks": 617,
-    "full": "agentvivekkumar/dontbemichael",
-    "home": "https://dontbemichael.com",
-    "id": "agentvivekkumar/dontbemichael",
-    "lang": "TypeScript",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-15T04:51:45Z",
-    "quickstart": "npm install",
-    "reason": "Small but healthy: updated today, release v0.6.2, about 2,661 new stars a month, MIT license",
-    "release": {
-     "date": "2026-12-15T05:00:20Z",
-     "tag": "v0.6.2"
-    },
-    "stars": 1528,
-    "topics": [
-     "agentic",
-     "agentic-ai",
-     "ai-agents",
-     "ai-assistant",
-     "business-automation"
-    ],
-    "unverified": false,
-    "url": "https://github.com/agentvivekkumar/dontbemichael",
-    "uses": [
-     "Agents"
-    ],
-    "week": 619,
+    "week": 405,
     "why": null
    },
    {
     "created": "2026-10-11T23:52:13Z",
-    "day": 425,
+    "day": 0,
     "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
     "est": false,
     "forks": 114,
@@ -975,7 +939,7 @@
     "permissive": true,
     "pushed": "2026-12-15T23:11:58Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v0.5.6, about 2,072 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.5.6, about 2,021 new stars a month, MIT license",
     "release": {
      "date": "2026-12-15T23:00:52Z",
      "tag": "v0.5.6"
@@ -995,50 +959,86 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 482,
+    "week": 470,
     "why": null
    },
    {
-    "created": "2026-09-25T03:58:19Z",
-    "day": 36,
-    "desc": "Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.",
+    "created": "2026-09-15T03:39:15Z",
+    "day": 0,
+    "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
     "est": false,
-    "forks": 237,
-    "full": "respanai/respan-gateway",
-    "home": "https://respan.ai/ai-gateway",
-    "id": "respanai/respan-gateway",
-    "lang": "Rust",
-    "license": "Apache-2.0",
-    "owner_type": "Organization",
+    "forks": 617,
+    "full": "agentvivekkumar/dontbemichael",
+    "home": "https://dontbemichael.com",
+    "id": "agentvivekkumar/dontbemichael",
+    "lang": "TypeScript",
+    "license": "MIT",
+    "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-15T20:14:51Z",
-    "quickstart": "pip install respan-gateway",
-    "reason": "Small but healthy: updated today, release v0.3.0, about 722 new stars a month, Apache-2.0 license",
+    "pushed": "2026-12-15T04:51:45Z",
+    "quickstart": "npm install",
+    "reason": "Small but healthy: updated yesterday, release v0.6.2, about 1,831 new stars a month, MIT license",
     "release": {
-     "date": "2026-10-25T06:27:24Z",
-     "tag": "v0.3.0"
+     "date": "2026-12-15T05:00:20Z",
+     "tag": "v0.6.2"
     },
-    "stars": 1496,
+    "stars": 1528,
     "topics": [
+     "agentic",
+     "agentic-ai",
      "ai-agents",
-     "ai-gateway",
-     "llm-gateway",
-     "llm-proxy",
-     "llmops"
+     "ai-assistant",
+     "business-automation"
     ],
     "unverified": false,
-    "url": "https://github.com/respanai/respan-gateway",
+    "url": "https://github.com/agentvivekkumar/dontbemichael",
     "uses": [
      "Agents"
     ],
-    "week": 168,
+    "week": 426,
+    "why": null
+   },
+   {
+    "created": "2026-11-24T02:39:01Z",
+    "day": 0,
+    "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+    "est": true,
+    "forks": 163,
+    "full": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "home": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
+    "id": "brainintelli/biosignal-guided-llm-reinforcement-learning",
+    "lang": "Python",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-10T05:20:12Z",
+    "quickstart": null,
+    "reason": "Small but healthy: updated 6 days ago, release research-artifacts-v1, about 1,073 new stars a month, MIT license",
+    "release": {
+     "date": "2026-11-24T05:37:42Z",
+     "tag": "research-artifacts-v1"
+    },
+    "stars": 801,
+    "topics": [
+     "electrophysiology",
+     "godot",
+     "language-models",
+     "microelectrode-arrays",
+     "organoid"
+    ],
+    "unverified": false,
+    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "uses": [
+     "Agents"
+    ],
+    "week": 250,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-12-10T16:25:28Z",
-    "day": 635,
+    "day": 0,
     "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "est": false,
     "forks": 720,
@@ -1072,7 +1072,7 @@
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 2228,
+    "day": 0,
     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
     "forks": 15404,
@@ -1085,7 +1085,7 @@
     "permissive": false,
     "pushed": "2026-12-15T23:14:36Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "68 days old with 42,824 stars, +8,306 this week",
+    "reason": "68 days old with 42,824 stars, +7,566 this week",
     "release": {
      "date": "2026-12-14T16:45:04Z",
      "tag": "v0.7.2"
@@ -1102,12 +1102,12 @@
     "uses": [
      "Agents"
     ],
-    "week": 8306,
+    "week": 7566,
     "why": null
    },
    {
     "created": "2026-09-23T16:22:35Z",
-    "day": 600,
+    "day": 0,
     "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
     "est": false,
     "forks": 4609,
@@ -1120,7 +1120,7 @@
     "permissive": true,
     "pushed": "2026-12-15T23:27:55Z",
     "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "83 days old with 49,111 stars, +2,298 this week",
+    "reason": "83 days old with 49,111 stars, +1,962 this week",
     "release": {
      "date": "2026-12-15T23:28:13Z",
      "tag": "v0.1.6601"
@@ -1135,12 +1135,12 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 2298,
+    "week": 1962,
     "why": null
    },
    {
     "created": "2026-12-06T05:12:35Z",
-    "day": 616,
+    "day": 0,
     "desc": "Game-Anything: Play Games. Learn Anything",
     "est": true,
     "forks": 739,
@@ -1153,7 +1153,7 @@
     "permissive": true,
     "pushed": "2026-12-15T17:59:51Z",
     "quickstart": "npm install\nnode harness/cli/ga.mjs --help",
-    "reason": "9 days old with 7,747 stars",
+    "reason": "10 days old with 7,747 stars",
     "release": {
      "date": "2026-12-14T06:56:15Z",
      "tag": "v0.1.3"
@@ -1171,14 +1171,14 @@
     "uses": [
      "Agents"
     ],
-    "week": 5557,
+    "week": 5277,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 5302,
+    "day": 0,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
     "forks": 11963,
@@ -1191,7 +1191,7 @@
     "permissive": true,
     "pushed": "2026-12-15T23:27:05Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+20,753 stars this week, +5,302 today",
+    "reason": "+17,653 stars this week",
     "release": {
      "date": "2026-12-15T22:50:43Z",
      "tag": "v1.4.311"
@@ -1210,12 +1210,12 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 20753,
+    "week": 17653,
     "why": null
    },
    {
     "created": "2026-10-25T08:09:52Z",
-    "day": 4365,
+    "day": 0,
     "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
     "est": false,
     "forks": 2257,
@@ -1228,7 +1228,7 @@
     "permissive": false,
     "pushed": "2026-12-15T20:49:56Z",
     "quickstart": null,
-    "reason": "+16,076 stars this week, +4,365 today",
+    "reason": "+15,339 stars this week",
     "release": {
      "date": "2026-12-15T20:36:54Z",
      "tag": "v2.0.0"
@@ -1247,12 +1247,12 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 16076,
+    "week": 15339,
     "why": null
    },
    {
     "created": "2026-12-02T18:09:07Z",
-    "day": 4022,
+    "day": 0,
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "est": true,
     "forks": 2175,
@@ -1265,7 +1265,7 @@
     "permissive": false,
     "pushed": "2026-12-14T15:15:39Z",
     "quickstart": "npm install sculta-3d",
-    "reason": "+14,965 stars this week (average since launch), +4,022 today",
+    "reason": "+14,403 stars this week (average since launch)",
     "release": {
      "date": "2026-12-14T08:53:40Z",
      "tag": "v0.4.7"
@@ -1285,12 +1285,12 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 14965,
+    "week": 14403,
     "why": null
    },
    {
     "created": "2026-03-10T01:51:06Z",
-    "day": 4413,
+    "day": 0,
     "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
     "est": false,
     "forks": 10083,
@@ -1303,7 +1303,7 @@
     "permissive": true,
     "pushed": "2026-12-15T23:08:56Z",
     "quickstart": "npx skills add heygen-com/hyperframes",
-    "reason": "+9,320 stars this week, +4,413 today",
+    "reason": "+8,877 stars this week",
     "release": {
      "date": "2026-12-15T11:08:02Z",
      "tag": "v0.10.46"
@@ -1323,7 +1323,7 @@
      "Coding tools",
      "Multimodal"
     ],
-    "week": 9320,
+    "week": 8877,
     "why": null
    }
   ]
