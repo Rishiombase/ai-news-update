@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-17T01:49:15Z",
+  "as_of": "2026-12-17T10:01:37Z",
   "gems": [
    {
     "created": "2026-10-11T23:52:13Z",
@@ -498,7 +498,7 @@
     "permissive": true,
     "pushed": "2026-12-15T04:07:43Z",
     "quickstart": "pip install -r tools/requirements.txt",
-    "reason": "Small but healthy: updated yesterday, release v2.16.0, about 1,431 new stars a month, MIT license",
+    "reason": "Small but healthy: updated 2 days ago, release v2.16.0, about 1,431 new stars a month, MIT license",
     "release": {
      "date": "2026-12-11T02:03:41Z",
      "tag": "v2.16.0"
@@ -517,42 +517,6 @@
      "Agents"
     ],
     "week": 333,
-    "why": null
-   },
-   {
-    "created": "2026-11-24T02:39:01Z",
-    "day": 0,
-    "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-    "est": true,
-    "forks": 167,
-    "full": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "home": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
-    "id": "brainintelli/biosignal-guided-llm-reinforcement-learning",
-    "lang": "Python",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-10T05:20:12Z",
-    "quickstart": null,
-    "reason": "Small but healthy: updated 6 days ago, release research-artifacts-v1, about 1,046 new stars a month, MIT license",
-    "release": {
-     "date": "2026-11-24T05:37:42Z",
-     "tag": "research-artifacts-v1"
-    },
-    "stars": 801,
-    "topics": [
-     "electrophysiology",
-     "godot",
-     "language-models",
-     "microelectrode-arrays",
-     "organoid"
-    ],
-    "unverified": false,
-    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "uses": [
-     "Agents"
-    ],
-    "week": 244,
     "why": null
    },
    {
@@ -589,6 +553,42 @@
      "Agents"
     ],
     "week": 95,
+    "why": null
+   },
+   {
+    "created": "2026-09-15T03:39:15Z",
+    "day": 0,
+    "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
+    "est": false,
+    "forks": 621,
+    "full": "agentvivekkumar/dontbemichael",
+    "home": "https://dontbemichael.com",
+    "id": "agentvivekkumar/dontbemichael",
+    "lang": "TypeScript",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-16T19:30:21Z",
+    "quickstart": "npm install",
+    "reason": "Small but healthy: updated today, release v0.6.3, about 774 new stars a month, MIT license",
+    "release": {
+     "date": "2026-12-16T19:40:03Z",
+     "tag": "v0.6.3"
+    },
+    "stars": 1538,
+    "topics": [
+     "agentic",
+     "agentic-ai",
+     "ai-agents",
+     "ai-assistant",
+     "business-automation"
+    ],
+    "unverified": false,
+    "url": "https://github.com/agentvivekkumar/dontbemichael",
+    "uses": [
+     "Agents"
+    ],
+    "week": 180,
     "why": null
    }
   ],
@@ -629,6 +629,39 @@
     "why": null
    },
    {
+    "created": "2026-09-23T16:22:35Z",
+    "day": 0,
+    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+    "est": false,
+    "forks": 4656,
+    "full": "yetone/magpie",
+    "home": "https://usemagpie.ai",
+    "id": "yetone/magpie",
+    "lang": "Go",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-16T20:58:30Z",
+    "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
+    "reason": "84 days old with 49,492 stars, +1,911 this week",
+    "release": {
+     "date": "2026-12-16T19:26:16Z",
+     "tag": "v0.1.6636"
+    },
+    "stars": 49492,
+    "topics": [
+     "ai-agents"
+    ],
+    "unverified": false,
+    "url": "https://github.com/yetone/magpie",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 1911,
+    "why": null
+   },
+   {
     "created": "2026-12-10T16:25:28Z",
     "day": 0,
     "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
@@ -663,39 +696,6 @@
     "why": null
    },
    {
-    "created": "2026-09-23T16:22:35Z",
-    "day": 0,
-    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-    "est": false,
-    "forks": 4656,
-    "full": "yetone/magpie",
-    "home": "https://usemagpie.ai",
-    "id": "yetone/magpie",
-    "lang": "Go",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-16T20:58:30Z",
-    "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "84 days old with 49,492 stars, +1,911 this week",
-    "release": {
-     "date": "2026-12-16T19:26:16Z",
-     "tag": "v0.1.6636"
-    },
-    "stars": 49492,
-    "topics": [
-     "ai-agents"
-    ],
-    "unverified": false,
-    "url": "https://github.com/yetone/magpie",
-    "uses": [
-     "Agents",
-     "Coding tools"
-    ],
-    "week": 1911,
-    "why": null
-   },
-   {
     "created": "2026-12-06T05:12:35Z",
     "day": 0,
     "desc": "Game-Anything: Play Games. Learn Anything",
@@ -710,7 +710,7 @@
     "permissive": true,
     "pushed": "2026-12-16T18:43:34Z",
     "quickstart": "npm install\nnode harness/cli/ga.mjs --help",
-    "reason": "10 days old with 8,022 stars",
+    "reason": "11 days old with 8,022 stars",
     "release": {
      "date": "2026-12-14T06:56:15Z",
      "tag": "v0.1.3"
@@ -728,7 +728,7 @@
     "uses": [
      "Agents"
     ],
-    "week": 5171,
+    "week": 5013,
     "why": null
    }
   ],
@@ -822,7 +822,7 @@
     "permissive": false,
     "pushed": "2026-12-14T15:15:39Z",
     "quickstart": "npm install sculta-3d",
-    "reason": "+14,584 stars this week (average since launch)",
+    "reason": "+14,244 stars this week (average since launch)",
     "release": {
      "date": "2026-12-14T08:53:40Z",
      "tag": "v0.4.7"
@@ -842,7 +842,7 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 14584,
+    "week": 14244,
     "why": null
    },
    {
@@ -886,7 +886,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-17T01:49:15Z",
+  "as_of": "2026-12-17T10:01:37Z",
   "gems": [
    {
     "created": "2026-10-11T23:52:13Z",
@@ -941,7 +941,7 @@
     "permissive": true,
     "pushed": "2026-12-15T04:07:43Z",
     "quickstart": "pip install -r tools/requirements.txt",
-    "reason": "Small but healthy: updated yesterday, release v2.16.0, about 1,431 new stars a month, MIT license",
+    "reason": "Small but healthy: updated 2 days ago, release v2.16.0, about 1,431 new stars a month, MIT license",
     "release": {
      "date": "2026-12-11T02:03:41Z",
      "tag": "v2.16.0"
@@ -960,42 +960,6 @@
      "Agents"
     ],
     "week": 333,
-    "why": null
-   },
-   {
-    "created": "2026-11-24T02:39:01Z",
-    "day": 0,
-    "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-    "est": true,
-    "forks": 167,
-    "full": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "home": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
-    "id": "brainintelli/biosignal-guided-llm-reinforcement-learning",
-    "lang": "Python",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-10T05:20:12Z",
-    "quickstart": null,
-    "reason": "Small but healthy: updated 6 days ago, release research-artifacts-v1, about 1,046 new stars a month, MIT license",
-    "release": {
-     "date": "2026-11-24T05:37:42Z",
-     "tag": "research-artifacts-v1"
-    },
-    "stars": 801,
-    "topics": [
-     "electrophysiology",
-     "godot",
-     "language-models",
-     "microelectrode-arrays",
-     "organoid"
-    ],
-    "unverified": false,
-    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "uses": [
-     "Agents"
-    ],
-    "week": 244,
     "why": null
    },
    {
@@ -1032,6 +996,42 @@
      "Agents"
     ],
     "week": 95,
+    "why": null
+   },
+   {
+    "created": "2026-09-15T03:39:15Z",
+    "day": 0,
+    "desc": "A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents",
+    "est": false,
+    "forks": 621,
+    "full": "agentvivekkumar/dontbemichael",
+    "home": "https://dontbemichael.com",
+    "id": "agentvivekkumar/dontbemichael",
+    "lang": "TypeScript",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-16T19:30:21Z",
+    "quickstart": "npm install",
+    "reason": "Small but healthy: updated today, release v0.6.3, about 774 new stars a month, MIT license",
+    "release": {
+     "date": "2026-12-16T19:40:03Z",
+     "tag": "v0.6.3"
+    },
+    "stars": 1538,
+    "topics": [
+     "agentic",
+     "agentic-ai",
+     "ai-agents",
+     "ai-assistant",
+     "business-automation"
+    ],
+    "unverified": false,
+    "url": "https://github.com/agentvivekkumar/dontbemichael",
+    "uses": [
+     "Agents"
+    ],
+    "week": 180,
     "why": null
    }
   ],
@@ -1072,6 +1072,39 @@
     "why": null
    },
    {
+    "created": "2026-09-23T16:22:35Z",
+    "day": 0,
+    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+    "est": false,
+    "forks": 4656,
+    "full": "yetone/magpie",
+    "home": "https://usemagpie.ai",
+    "id": "yetone/magpie",
+    "lang": "Go",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-16T20:58:30Z",
+    "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
+    "reason": "84 days old with 49,492 stars, +1,911 this week",
+    "release": {
+     "date": "2026-12-16T19:26:16Z",
+     "tag": "v0.1.6636"
+    },
+    "stars": 49492,
+    "topics": [
+     "ai-agents"
+    ],
+    "unverified": false,
+    "url": "https://github.com/yetone/magpie",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 1911,
+    "why": null
+   },
+   {
     "created": "2026-12-10T16:25:28Z",
     "day": 0,
     "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
@@ -1106,39 +1139,6 @@
     "why": null
    },
    {
-    "created": "2026-09-23T16:22:35Z",
-    "day": 0,
-    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-    "est": false,
-    "forks": 4656,
-    "full": "yetone/magpie",
-    "home": "https://usemagpie.ai",
-    "id": "yetone/magpie",
-    "lang": "Go",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-16T20:58:30Z",
-    "quickstart": "curl -fsSL https://usemagpie.ai/install.sh | sh",
-    "reason": "84 days old with 49,492 stars, +1,911 this week",
-    "release": {
-     "date": "2026-12-16T19:26:16Z",
-     "tag": "v0.1.6636"
-    },
-    "stars": 49492,
-    "topics": [
-     "ai-agents"
-    ],
-    "unverified": false,
-    "url": "https://github.com/yetone/magpie",
-    "uses": [
-     "Agents",
-     "Coding tools"
-    ],
-    "week": 1911,
-    "why": null
-   },
-   {
     "created": "2026-12-06T05:12:35Z",
     "day": 0,
     "desc": "Game-Anything: Play Games. Learn Anything",
@@ -1153,7 +1153,7 @@
     "permissive": true,
     "pushed": "2026-12-16T18:43:34Z",
     "quickstart": "npm install\nnode harness/cli/ga.mjs --help",
-    "reason": "10 days old with 8,022 stars",
+    "reason": "11 days old with 8,022 stars",
     "release": {
      "date": "2026-12-14T06:56:15Z",
      "tag": "v0.1.3"
@@ -1171,7 +1171,7 @@
     "uses": [
      "Agents"
     ],
-    "week": 5171,
+    "week": 5013,
     "why": null
    }
   ],
@@ -1265,7 +1265,7 @@
     "permissive": false,
     "pushed": "2026-12-14T15:15:39Z",
     "quickstart": "npm install sculta-3d",
-    "reason": "+14,584 stars this week (average since launch)",
+    "reason": "+14,244 stars this week (average since launch)",
     "release": {
      "date": "2026-12-14T08:53:40Z",
      "tag": "v0.4.7"
@@ -1285,7 +1285,7 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 14584,
+    "week": 14244,
     "why": null
    },
    {
