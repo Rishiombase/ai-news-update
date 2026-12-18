@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-18T05:34:44Z",
+  "as_of": "2026-12-18T12:58:14Z",
   "gems": [
    {
     "created": "2026-10-11T23:52:13Z",
@@ -571,7 +571,7 @@
     "permissive": true,
     "pushed": "2026-12-17T18:02:40Z",
     "quickstart": "brew install --cask infinitary-labs/tap/infinitary",
-    "reason": "Small but healthy: updated today, release v0.8.19, about 1,627 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.8.19, about 1,610 new stars a month, MIT license",
     "release": {
      "date": "2026-12-14T23:07:08Z",
      "tag": "v0.8.19"
@@ -589,7 +589,7 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 379,
+    "week": 375,
     "why": null
    }
   ],
@@ -693,7 +693,7 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 6807,
+    "week": 6541,
     "why": null
    },
    {
@@ -711,7 +711,7 @@
     "permissive": true,
     "pushed": "2026-12-17T17:37:49Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "31 days old with 17,239 stars, +1,022 this week",
+    "reason": "32 days old with 17,239 stars, +1,022 this week",
     "release": {
      "date": "2026-12-14T20:56:15Z",
      "tag": "v6.1.0"
@@ -889,7 +889,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-18T05:34:44Z",
+  "as_of": "2026-12-18T12:58:14Z",
   "gems": [
    {
     "created": "2026-10-11T23:52:13Z",
@@ -1017,7 +1017,7 @@
     "permissive": true,
     "pushed": "2026-12-17T18:02:40Z",
     "quickstart": "brew install --cask infinitary-labs/tap/infinitary",
-    "reason": "Small but healthy: updated today, release v0.8.19, about 1,627 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.8.19, about 1,610 new stars a month, MIT license",
     "release": {
      "date": "2026-12-14T23:07:08Z",
      "tag": "v0.8.19"
@@ -1035,7 +1035,7 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 379,
+    "week": 375,
     "why": null
    }
   ],
@@ -1139,7 +1139,7 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 6807,
+    "week": 6541,
     "why": null
    },
    {
@@ -1157,7 +1157,7 @@
     "permissive": true,
     "pushed": "2026-12-17T17:37:49Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "31 days old with 17,239 stars, +1,022 this week",
+    "reason": "32 days old with 17,239 stars, +1,022 this week",
     "release": {
      "date": "2026-12-14T20:56:15Z",
      "tag": "v6.1.0"
