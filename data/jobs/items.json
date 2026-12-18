@@ -1,20 +1,20 @@
 [
  {
-  "id": "b48f3f974eea",
-  "title": "Artemis AI Data Rater - English (Canada)",
-  "company": "Welo Global",
-  "location": "India",
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
   "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
   "salary": "",
   "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-17T20:46:56Z",
-  "url": "https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-english-canada?utm_source=api",
-  "summary": "OVERVIEW Are you tech-savvy? Have a passion for quality?",
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-18T05:34:44Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
  },
  {
@@ -92,6 +92,44 @@
   "skills": []
  },
  {
+  "id": "f32cc9f7ff21",
+  "title": "Director, Technical Consulting (Data & AI)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-17T05:34:44Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
+  "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "9e7d0c60ce3a",
+  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "AI Research & Fine-Tuning",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-17T05:34:44Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
   "id": "6121859130cc",
   "title": "Senior AI Creative Innovator (Paid Ads)",
   "company": "OKX",
@@ -125,44 +163,6 @@
   "posted": "2026-12-17T01:37:50Z",
   "url": "https://himalayas.app/companies/motorola-solutions/jobs/genai-machine-learning-intern?utm_source=api",
   "summary": "Company Overview At Motorola Solutions, we believe that everything starts with our people.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "f32cc9f7ff21",
-  "title": "Director, Technical Consulting (Data & AI)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-16T22:13:40Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
-  "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "9e7d0c60ce3a",
-  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "AI Research & Fine-Tuning",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-16T22:13:40Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
   "skills": [
    "LLM / Agents"
   ]
@@ -556,20 +556,20 @@
   ]
  },
  {
-  "id": "1b66368eefe7",
+  "id": "b423e3996072",
   "title": "Specialist Solutions Architect - AI/ML",
   "company": "Databricks",
-  "location": "Mumbai, India",
+  "location": "Bengaluru, India",
   "region": "india",
   "is_remote": false,
-  "work_mode": "India · Mumbai, India",
+  "work_mode": "India · Bengaluru, India",
   "field": "AI Architecture & Solutions",
   "salary": "",
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-16T00:19:12Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
   "summary": "FEQ327R299. As an AI/ML Specialist Solutions Architect (SSA), you will be the trusted technical ML & AI expert to both Databricks customers and the Field Engineering organization.",
   "skills": [
    "LLM / Agents",
@@ -752,7 +752,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-14T22:13:40Z",
+  "posted": "2026-12-15T05:34:44Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
   "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -770,7 +770,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-14T22:13:40Z",
+  "posted": "2026-12-15T05:34:44Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director---AI-and-Innovation-Lab_JR372189",
   "summary": "Director – AI and Innovation Lab at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -5022,7 +5022,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-12T22:13:40Z",
+  "posted": "2026-11-13T05:34:44Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -5040,7 +5040,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-12T22:13:40Z",
+  "posted": "2026-11-13T05:34:44Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Systems-Engineer---Workday---Finance-ERP_JR363887",
   "summary": "Systems Engineer- Workday - Finance ERP at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
   "skills": []
