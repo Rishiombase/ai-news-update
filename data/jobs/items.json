@@ -12,10 +12,53 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-18T19:49:50Z",
+  "posted": "2026-12-19T00:39:25Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
   "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
+ },
+ {
+  "id": "7d2e7a3f55ab",
+  "title": "Developer Relations Manager - Robotics and Generative AI",
+  "company": "NVIDIA",
+  "location": "American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-18T21:24:08Z",
+  "url": "https://himalayas.app/companies/nvidia/jobs/developer-relations-manager-robotics-and-generative-ai?utm_source=api",
+  "summary": "At NVIDIA, we’re solving the world’s most ambitious problems with our groundbreaking developments in Artificial Intelligence, High-Performance Computing, and Visualization.",
+  "skills": [
+   "LLM / Agents",
+   "CUDA / GPU"
+  ]
+ },
+ {
+  "id": "d8deb664ffe0",
+  "title": "ML Engineer",
+  "company": "IDT Corporation",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-18T21:18:34Z",
+  "url": "https://himalayas.app/companies/idt-corporation/jobs/ml-engineer?utm_source=api",
+  "summary": "IDT () is a communications and financial services company founded in 1990 and headquartered in New Jersey, US.",
+  "skills": [
+   "LLM / Agents",
+   "vLLM / Inference",
+   "dbt / Snowflake"
+  ]
  },
  {
   "id": "f4016de85ce0",
@@ -30,13 +73,67 @@
   "salary_usd": 0,
   "high_comp": false,
   "source": "Himalayas",
-  "posted": "2026-12-18T17:41:16Z",
+  "posted": "2026-12-18T21:18:22Z",
   "url": "https://himalayas.app/companies/blend360/jobs/lead-manager-agentic-ai-engineer-claude-code-codex?utm_source=api",
   "summary": "We are looking for an Lead or a Manager, Agentic AI Engineer to design, build, and deploy production-grade AI agents capable of executing complex, multi-step workflows through natural…",
   "skills": [
    "LLM / Agents",
    "MCP"
   ]
+ },
+ {
+  "id": "547293d69c59",
+  "title": "Enterprise Applications Developer, Enterprise AI",
+  "company": "GitLab",
+  "location": "Bangalore, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, India",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-18T21:06:59Z",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+  "summary": "GitLab is the intelligent orchestration platform for DevSecOps.",
+  "skills": []
+ },
+ {
+  "id": "fd4515dd1b45",
+  "title": "Senior Solutions Architect (Mumbai)",
+  "company": "GitLab",
+  "location": "Remote, India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-18T21:06:59Z",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8829837002",
+  "summary": "GitLab is the intelligent orchestration platform for DevSecOps.",
+  "skills": []
+ },
+ {
+  "id": "4c83ec98ce75",
+  "title": "Threat Research Engineer",
+  "company": "GitLab",
+  "location": "Bangalore, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, India",
+  "field": "AI Research & Fine-Tuning",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-18T21:06:59Z",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
+  "summary": "GitLab is the intelligent orchestration platform for DevSecOps.",
+  "skills": []
  },
  {
   "id": "50b92edee280",
@@ -72,24 +169,6 @@
   "posted": "2026-12-18T15:28:34Z",
   "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
   "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
-  "skills": []
- },
- {
-  "id": "ed2287c10db0",
-  "title": "Director, Data Science & AI",
-  "company": "Trusted Media Brands",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-18T14:24:38Z",
-  "url": "https://himalayas.app/companies/trusted-media-brands/jobs/director-data-science-ai-1119236679?utm_source=api",
-  "summary": "About Us: TMB is the community-driven entertainment company engaging more than 250 million consumers worldwide across streaming TV, social media, web, and print.",
   "skills": []
  },
  {
@@ -209,6 +288,26 @@
   ]
  },
  {
+  "id": "30f114f54603",
+  "title": "Senior Software Engineer AI Enablement",
+  "company": "NinjaOne",
+  "location": "Worldwide",
+  "region": "remote",
+  "is_remote": true,
+  "work_mode": "Remote · Worldwide (India Eligible)",
+  "field": "AI Product & Enablement",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "RemoteOK",
+  "posted": "2026-12-18T00:00:40Z",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+  "summary": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching…",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
   "id": "60878b2ef3ac",
   "title": "(IND) DISTINGUISHED, DATA SCIENTIST",
   "company": "Walmart - Internal",
@@ -229,24 +328,6 @@
   ]
  },
  {
-  "id": "b3b2fe810e18",
-  "title": "Data Scientist - Senior",
-  "company": "Cummins",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-17T09:29:11Z",
-  "url": "https://himalayas.app/companies/cummins/jobs/data-scientist-senior?utm_source=api",
-  "summary": "Job Summary: Solves complex analytical problems using quantitative approaches through a combination of analytical, mathematical and technical skills.",
-  "skills": []
- },
- {
   "id": "6121859130cc",
   "title": "Senior AI Creative Innovator (Paid Ads)",
   "company": "OKX",
@@ -263,6 +344,44 @@
   "url": "https://jobicy.com/jobs/153286-senior-ai-creative-innovator-paid-ads",
   "summary": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.",
   "skills": []
+ },
+ {
+  "id": "f32cc9f7ff21",
+  "title": "Director, Technical Consulting (Data & AI)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-17T00:39:25Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
+  "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "9e7d0c60ce3a",
+  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "AI Research & Fine-Tuning",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-17T00:39:25Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": [
+   "LLM / Agents"
+  ]
  },
  {
   "id": "b75db62df619",
@@ -301,44 +420,6 @@
   "url": "https://himalayas.app/companies/saks-off-5th/jobs/sr-data-scientist-4365815181?utm_source=api",
   "summary": "Saks OFF 5TH is the premier luxury off-price destination.",
   "skills": []
- },
- {
-  "id": "f32cc9f7ff21",
-  "title": "Director, Technical Consulting (Data & AI)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-16T19:49:50Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
-  "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "9e7d0c60ce3a",
-  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "AI Research & Fine-Tuning",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-16T19:49:50Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": [
-   "LLM / Agents"
-  ]
  },
  {
   "id": "75c0c31d165d",
@@ -815,6 +896,42 @@
   "skills": []
  },
  {
+  "id": "e31d1e2f7975",
+  "title": "AI/ML Technical Architect/Senior Technical Architect",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-15T00:39:25Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "bf2ce2d2673e",
+  "title": "Director – AI and Innovation Lab",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-15T00:39:25Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director---AI-and-Innovation-Lab_JR372189",
+  "summary": "Director – AI and Innovation Lab at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "6ab0b64c186d",
   "title": "Principal DevOps Engineer",
   "company": "Zscaler",
@@ -932,42 +1049,6 @@
   "skills": [
    "LLM / Agents"
   ]
- },
- {
-  "id": "e31d1e2f7975",
-  "title": "AI/ML Technical Architect/Senior Technical Architect",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-14T19:49:50Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "bf2ce2d2673e",
-  "title": "Director – AI and Innovation Lab",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-14T19:49:50Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director---AI-and-Innovation-Lab_JR372189",
-  "summary": "Director – AI and Innovation Lab at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "81ace4f368c3",
@@ -2755,24 +2836,6 @@
   ]
  },
  {
-  "id": "fd4515dd1b45",
-  "title": "Senior Solutions Architect (Mumbai)",
-  "company": "GitLab",
-  "location": "Remote, India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-04T04:06:35Z",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8829837002",
-  "summary": "GitLab is the intelligent orchestration platform for DevSecOps.",
-  "skills": []
- },
- {
   "id": "b73a66967324",
   "title": "Lead AI Engineer..",
   "company": "Srijan Technologies",
@@ -2830,24 +2893,6 @@
   "posted": "2026-12-03T22:10:58Z",
   "url": "https://himalayas.app/companies/mashreq/jobs/assistant-vice-president-technology-data-engineer?utm_source=api",
   "summary": "Job Purpose Drive the Bank’s Data & Analytics transformation by designing and delivering scalable, resilient and high-performing data engineering solutions supporting Corporate, Investment…",
-  "skills": []
- },
- {
-  "id": "4c83ec98ce75",
-  "title": "Threat Research Engineer",
-  "company": "GitLab",
-  "location": "Bangalore, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, India",
-  "field": "AI Research & Fine-Tuning",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-03T11:36:18Z",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
-  "summary": "GitLab is the intelligent orchestration platform for DevSecOps.",
   "skills": []
  },
  {
@@ -3340,24 +3385,6 @@
   ]
  },
  {
-  "id": "547293d69c59",
-  "title": "Enterprise Applications Developer, Enterprise AI",
-  "company": "GitLab",
-  "location": "Bangalore, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, India",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-01T12:37:56Z",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
-  "summary": "GitLab is the intelligent orchestration platform for DevSecOps.",
-  "skills": []
- },
- {
   "id": "2deec8e151ea",
   "title": "Applied Scientist III",
   "company": "InMobi",
@@ -3571,24 +3598,6 @@
   "posted": "2026-11-30T17:10:36Z",
   "url": "https://himalayas.app/companies/nagarro/jobs/staff-engineer-machine-learning?utm_source=api",
   "summary": "By this point in your career, it is not just about the tech you know or how well you can code.",
-  "skills": []
- },
- {
-  "id": "12081d7053a0",
-  "title": "Lead Software Development Engineer in Test - AI",
-  "company": "HighLevel",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-30T17:09:59Z",
-  "url": "https://himalayas.app/companies/highlevel/jobs/lead-software-development-engineer-in-test-ai?utm_source=api",
-  "summary": "About HighLevel: HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale.",
   "skills": []
  },
  {
@@ -5030,7 +5039,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-13T19:49:50Z",
+  "posted": "2026-11-14T00:39:25Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -5120,27 +5129,6 @@
    "Kubernetes",
    "vLLM / Inference",
    "CUDA / GPU"
-  ]
- },
- {
-  "id": "7b2c0cd2bfba",
-  "title": "Senior AI Engineer - Chat & Agent Systems",
-  "company": "Kantiv (formerly Joist AI)",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-01T04:37:59Z",
-  "url": "https://himalayas.app/companies/kantiv-formerly-joist-ai/jobs/senior-ai-engineer-chat-agent-systems?utm_source=api",
-  "summary": "We’re looking for a strong AI engineer with roughly 4–5 years of experience to play a central role in our chat team.",
-  "skills": [
-   "Python",
-   "LLM / Agents"
   ]
  },
  {
