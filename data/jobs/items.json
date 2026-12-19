@@ -1,5 +1,44 @@
 [
  {
+  "id": "81a71a9862a9",
+  "title": "AI Engineering Manager",
+  "company": "Zensar",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-19T16:55:24Z",
+  "url": "https://himalayas.app/companies/zensar/jobs/ai-engineering-manager-9722349436?utm_source=api",
+  "summary": "Zensar Technologies Limited is seeking an experienced AI Engineering Manager to head a high‐performing AI group focused on Retrieval‐Augmented Generation (RAG) projects.",
+  "skills": [
+   "Python",
+   "RAG"
+  ]
+ },
+ {
+  "id": "1241eb468c23",
+  "title": "Principal AI/ML Architect",
+  "company": "GE Vernova",
+  "location": "India, Spain, United Kingdom, United States",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-19T15:41:41Z",
+  "url": "https://himalayas.app/companies/ge-vernova/jobs/principal-ai-ml-architect?utm_source=api",
+  "summary": "Job Description Summary The Principal Engineer - AI/ML Engineering is the technical authority for the machine learning and generative AI side of every solution the Electrification AI Center…",
+  "skills": []
+ },
+ {
   "id": "a062c8267e3d",
   "title": "Manager, Curriculum (AI)",
   "company": "KodeKloud",
@@ -154,6 +193,24 @@
   "skills": []
  },
  {
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-18T17:11:13Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "50b92edee280",
   "title": "Staff Machine Learning Engineer (L4)",
   "company": "Twilio",
@@ -226,24 +283,6 @@
   "skills": [
    "LLM / Agents"
   ]
- },
- {
-  "id": "2148c05c04cb",
-  "title": "Product Management Director, AI SRE and Event Intelligence",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-18T09:23:34Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "4f27e1f8c5bf",
@@ -447,6 +486,44 @@
   ]
  },
  {
+  "id": "f32cc9f7ff21",
+  "title": "Director, Technical Consulting (Data & AI)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-16T17:11:13Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
+  "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "9e7d0c60ce3a",
+  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "AI Research & Fine-Tuning",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-16T17:11:13Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
   "id": "0fd4726ccfc6",
   "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
   "company": "ClanX",
@@ -468,44 +545,6 @@
    "LLM / Agents",
    "vLLM / Inference",
    "Evals / Safety"
-  ]
- },
- {
-  "id": "f32cc9f7ff21",
-  "title": "Director, Technical Consulting (Data & AI)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-16T09:23:34Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
-  "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "9e7d0c60ce3a",
-  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "AI Research & Fine-Tuning",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-16T09:23:34Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": [
-   "LLM / Agents"
   ]
  },
  {
@@ -2364,26 +2403,6 @@
   ]
  },
  {
-  "id": "298074bde118",
-  "title": "Senior Data Scientist I",
-  "company": "RELX",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-05T08:07:37Z",
-  "url": "https://himalayas.app/companies/relx/jobs/senior-data-scientist-i?utm_source=api",
-  "summary": "Senior Data Scientist I Are you interested in working with data and analytics to solve problems?",
-  "skills": [
-   "RAG"
-  ]
- },
- {
   "id": "bb7b5b88469d",
   "title": "Senior Software Engineer – C#(LLM Evaluation & Repository Validation)",
   "company": "Turing",
@@ -4219,24 +4238,6 @@
   ]
  },
  {
-  "id": "98bc0d456007",
-  "title": "Data Scientist II",
-  "company": "Mrsool",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-20T16:52:33Z",
-  "url": "https://himalayas.app/companies/mrsool/jobs/data-scientist-ii-5418699843?utm_source=api",
-  "summary": "Who Are We❓ Welcome to the world of Mrsool! 🌍✨ Where on-demand delivery meets unparalleled user needs to deliver anything you desire.",
-  "skills": []
- },
- {
   "id": "6a9cd1a1a308",
   "title": "AI Engineer / AI Automation Specialist",
   "company": "Pavago",
@@ -4373,24 +4374,6 @@
   "skills": [
    "LLM / Agents"
   ]
- },
- {
-  "id": "442aa280b4ed",
-  "title": "AI Machine Learning Trainer - Remote Job",
-  "company": "EnthuZiastic",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T17:14:30Z",
-  "url": "https://himalayas.app/companies/enthuziastic/jobs/ai-machine-learning-trainer-remote-job?utm_source=api",
-  "summary": "Category: Education Location: • Identify demanding courses, plan, design and create courses • Build the content for courses in both pdf and video format • Build standard lab exercises for…",
-  "skills": []
  },
  {
   "id": "bf81b4b3b561",
@@ -4534,6 +4517,26 @@
   "summary": "ABOUT DYSRUPIT DysrupIT is a leading global-based cloud services company.",
   "skills": [
    "AWS / GCP / Azure"
+  ]
+ },
+ {
+  "id": "609c22a18600",
+  "title": "Data Scientist - Time series and forecasting",
+  "company": "Lingaro",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-11-19T17:03:34Z",
+  "url": "https://himalayas.app/companies/lingaro/jobs/data-scientist-time-series-and-forecasting?utm_source=api",
+  "summary": "Data Scientist - Time series, Forecasting India, Remote Growth through diversity, equity, and inclusion.",
+  "skills": [
+   "Evals / Safety"
   ]
  },
  {
@@ -4823,28 +4826,6 @@
   ]
  },
  {
-  "id": "8198169549d8",
-  "title": "Data Engineer",
-  "company": "OneForma",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T16:52:08Z",
-  "url": "https://himalayas.app/companies/oneforma/jobs/data-engineer?utm_source=api",
-  "summary": "About Centific At Centific, people are at the center of our culture.",
-  "skills": [
-   "Python",
-   "Spark / Databricks",
-   "AWS / GCP / Azure"
-  ]
- },
- {
   "id": "a04c857f61a1",
   "title": "Senior Artificial Intelligence/Machine Learning Engineer",
   "company": "Description Ciklum",
@@ -4976,7 +4957,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-14T09:23:34Z",
+  "posted": "2026-11-14T17:11:13Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -5105,28 +5086,6 @@
   "url": "https://himalayas.app/companies/nextgen-healthcare/jobs/principal-data-engineer?utm_source=api",
   "summary": "Job Description: The Principal Data Engineer defines the long-term technical vision and enterprise architecture for data platforms supporting analytics, AI/ML, and regulated healthcare…",
   "skills": []
- },
- {
-  "id": "07176a13592a",
-  "title": "Technical Lead - Data Engineer (Data&AI)",
-  "company": "Srijan Technologies",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-10-20T16:59:05Z",
-  "url": "https://himalayas.app/companies/srijan-technologies/jobs/technical-lead-data-engineer-data-ai?utm_source=api",
-  "summary": "Lead Data Engineer Overview We are looking for a Lead Data Engineer who combines hands-on multi-platform expertise with strong leadership in data architecture, pipelines, and CI/CD.",
-  "skills": [
-   "Spark / Databricks",
-   "dbt / Snowflake",
-   "AWS / GCP / Azure"
-  ]
  },
  {
   "id": "66b7ba0585f8",
