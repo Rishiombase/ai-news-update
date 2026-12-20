@@ -1,5 +1,146 @@
 [
  {
+  "id": "95990a611774",
+  "title": "Junior Full-Stack Developer (AI & API Integration)",
+  "company": "Berry Virtual | MedVirtual | AI Virtual",
+  "location": "Colombia, Honduras, India, Mexico, Philippines",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-20T02:12:29Z",
+  "url": "https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/junior-full-stack-developer-ai-api-integration?utm_source=api",
+  "summary": "Key Responsibilities: • Develop, maintain, and improve full-stack applications using Python, TypeScript, and Node.",
+  "skills": [
+   "Python",
+   "TypeScript"
+  ]
+ },
+ {
+  "id": "28dab92a24ef",
+  "title": "Full Stack Developer – Agentic AI & Automation",
+  "company": "Hyre",
+  "location": "Argentina, Belize, Brazil, Cameroon, Colombia, Guatemala, India, Kenya, Mexico, Pakistan, Peru, Philippines, Venezuela",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-20T02:12:28Z",
+  "url": "https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation?utm_source=api",
+  "summary": "Full Stack Developer – Agentic AI & Automation About the Role We are looking for a Full Stack Developer with strong experience in application development, AI integration, and workflow…",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "ec35edc10489",
+  "title": "Associate Machine Learning Scientist",
+  "company": "Wadhwani AI",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-20T01:51:17Z",
+  "url": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api",
+  "summary": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the…",
+  "skills": []
+ },
+ {
+  "id": "ba3976df2ab5",
+  "title": "Machine Learning Scientist (ASR)",
+  "company": "Wadhwani AI",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-20T01:27:39Z",
+  "url": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api",
+  "summary": "SUMMARY We are looking for a Machine Learning Scientist who is passionate about applying AI and ML to solve high-impact societal challenges.",
+  "skills": []
+ },
+ {
+  "id": "e154bbfc657e",
+  "title": "Gen AI Engineer",
+  "company": "Rezifi",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-19T23:43:58Z",
+  "url": "https://himalayas.app/companies/rezifi/jobs/gen-ai-engineer?utm_source=api",
+  "summary": "Run the LLM work inside Rezifi: the resume tailor, the copilot that reads any job form, and the evals that keep both of them accurate and honest.",
+  "skills": [
+   "Python",
+   "TypeScript",
+   "LLM / Agents",
+   "AWS / GCP / Azure",
+   "Evals / Safety"
+  ]
+ },
+ {
+  "id": "07176a13592a",
+  "title": "Technical Lead - Data Engineer (Data&AI)",
+  "company": "Srijan Technologies",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-19T21:38:29Z",
+  "url": "https://himalayas.app/companies/srijan-technologies/jobs/technical-lead-data-engineer-data-ai?utm_source=api",
+  "summary": "Lead Data Engineer Overview We are looking for a Lead Data Engineer who combines hands-on multi-platform expertise with strong leadership in data architecture, pipelines, and CI/CD.",
+  "skills": [
+   "Spark / Databricks",
+   "dbt / Snowflake",
+   "AWS / GCP / Azure"
+  ]
+ },
+ {
+  "id": "442aa280b4ed",
+  "title": "AI Machine Learning Trainer - Remote Job",
+  "company": "EnthuZiastic",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-19T19:31:47Z",
+  "url": "https://himalayas.app/companies/enthuziastic/jobs/ai-machine-learning-trainer-remote-job?utm_source=api",
+  "summary": "Category: Education Location: • Identify demanding courses, plan, design and create courses • Build the content for courses in both pdf and video format • Build standard lab exercises for…",
+  "skills": []
+ },
+ {
   "id": "1241eb468c23",
   "title": "Principal AI/ML Architect",
   "company": "GE Vernova",
@@ -36,6 +177,24 @@
   "skills": []
  },
  {
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-19T05:15:54Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "21d2c780d157",
   "title": "Senior Solutions Architect, APJ",
   "company": "Temporal Technologies",
@@ -51,24 +210,6 @@
   "posted": "2026-12-19T02:49:55Z",
   "url": "https://jobicy.com/jobs/163151-senior-solutions-architect-apj",
   "summary": "Role Summary The Senior Solutions Architect is Temporal's primary customer-facing technical leader within Singapore, focusing on the APJ region.",
-  "skills": []
- },
- {
-  "id": "2148c05c04cb",
-  "title": "Product Management Director, AI SRE and Event Intelligence",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-18T21:27:33Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
  },
  {
@@ -362,26 +503,6 @@
   ]
  },
  {
-  "id": "b75db62df619",
-  "title": "Lead Data Engineer",
-  "company": "Forbes",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-16T21:44:30Z",
-  "url": "https://himalayas.app/companies/forbes/jobs/lead-data-engineer-6557350662?utm_source=api",
-  "summary": "Forbes Advisor is a high-growth digital media and technology company dedicated to helping consumers make confident, informed decisions about their money, health, careers and everyday life.",
-  "skills": [
-   "AWS / GCP / Azure"
-  ]
- },
- {
   "id": "f32cc9f7ff21",
   "title": "Director, Technical Consulting (Data & AI)",
   "company": "Salesforce",
@@ -394,7 +515,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-16T21:27:33Z",
+  "posted": "2026-12-17T05:15:54Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
   "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -412,11 +533,31 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-16T21:27:33Z",
+  "posted": "2026-12-17T05:15:54Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
   "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
   "skills": [
    "LLM / Agents"
+  ]
+ },
+ {
+  "id": "b75db62df619",
+  "title": "Lead Data Engineer",
+  "company": "Forbes",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-16T21:44:30Z",
+  "url": "https://himalayas.app/companies/forbes/jobs/lead-data-engineer-6557350662?utm_source=api",
+  "summary": "Forbes Advisor is a high-growth digital media and technology company dedicated to helping consumers make confident, informed decisions about their money, health, careers and everyday life.",
+  "skills": [
+   "AWS / GCP / Azure"
   ]
  },
  {
@@ -1277,46 +1418,6 @@
    "LLM / Agents",
    "RAG"
   ]
- },
- {
-  "id": "8341a92395c1",
-  "title": "FinOps Data Engineer",
-  "company": "Supabase",
-  "location": "Anywhere",
-  "region": "remote",
-  "is_remote": true,
-  "work_mode": "Remote · Worldwide (India Eligible)",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Jobicy",
-  "posted": "2026-12-13T03:32:35Z",
-  "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
-  "summary": "About the Role We're looking for a FinOps Data Engineer to help drive cost optimization and cloud financial governance across our AWS infrastructure and GCP footprint.",
-  "skills": [
-   "Python",
-   "dbt / Snowflake",
-   "AWS / GCP / Azure"
-  ]
- },
- {
-  "id": "c3ef20c19efc",
-  "title": "Engineering Manager - MLOps & Analytics",
-  "company": "Canonical",
-  "location": "Anywhere",
-  "region": "remote",
-  "is_remote": true,
-  "work_mode": "Remote · Worldwide (India Eligible)",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Jobicy",
-  "posted": "2026-12-13T03:32:16Z",
-  "url": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2",
-  "summary": "The role of an Engineering Manager at Canonical As an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop…",
-  "skills": []
  },
  {
   "id": "dc4238109bb2",
@@ -2358,26 +2459,6 @@
   "summary": "We are looking for a Machine Learning Scientist with specific background and skills in the LLM space, who is passionate about applying AI and ML to solve high-impact societal challenges.",
   "skills": [
    "LLM / Agents",
-   "RAG"
-  ]
- },
- {
-  "id": "cf33af777738",
-  "title": "Senior Data Scientist I",
-  "company": "Elsevier",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-05T08:08:02Z",
-  "url": "https://himalayas.app/companies/elsevier/jobs/senior-data-scientist-i?utm_source=api",
-  "summary": "Senior Data Scientist I Are you interested in working with data and analytics to solve problems?",
-  "skills": [
    "RAG"
   ]
  },
@@ -4033,27 +4114,6 @@
   ]
  },
  {
-  "id": "7778a5146f52",
-  "title": "Applied Scientist / Applied ML Engineer",
-  "company": "Tolken",
-  "location": "India, United States",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-23T03:19:49Z",
-  "url": "https://himalayas.app/companies/tolken/jobs/applied-scientist-applied-ml-engineer?utm_source=api",
-  "summary": "The Role We are looking for an Applied Scientist / Applied ML Engineer to design, build, and deploy machine learning models that power pricing, bidding, and decisioning on a cross-border…",
-  "skills": [
-   "Python",
-   "PyTorch"
-  ]
- },
- {
   "id": "483fa369f197",
   "title": "Lead Data Scientist",
   "company": "DemandMatrix",
@@ -4149,27 +4209,6 @@
   "url": "https://himalayas.app/companies/comscore/jobs/data-scientist-5887863512?utm_source=api",
   "summary": "This person will extract, transform, and analyze data, finding insights and answering questions about the content of the data.",
   "skills": []
- },
- {
-  "id": "4382e64abc25",
-  "title": "Senior Full-Stack AI Engineer – DeepLaw",
-  "company": "Jouster",
-  "location": "Afghanistan, Albania, Andorra, Armenia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Bhutan, Bosnia and Herzegovina, Brunei Darussalam, Bulgaria, Cambodia, China, Croatia, Cyprus, Czechia, Denmark, Egypt, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Japan, Jersey, Jordan, Kazakhstan, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Liechtenstein, Lithuania, Luxembourg, Macao, Malaysia, Maldives, Malta, Moldova, Monaco, Mongolia, Montenegro, Myanmar, Nepal, Netherlands, North Macedonia, Norway, Oman, Pakistan, Palestine, State of, Philippines, Poland, Portugal, Qatar, Romania, Russian Federation, San Marino, Saudi Arabia, Serbia, Singapore, Slovakia, Slovenia, South Korea, Spain, Sri Lanka, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Vietnam, Yemen, Åland Islands",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "$50k – $75k/yr",
-  "salary_usd": 75000,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-21T18:00:03Z",
-  "url": "https://himalayas.app/companies/jouster/jobs/senior-full-stack-ai-engineer-deeplaw-7265200202?utm_source=api",
-  "summary": "DeepLaw is building an intelligent AI agent that reviews contracts — not just for legal risk, but through a business lens.",
-  "skills": [
-   "LLM / Agents",
-   "RAG"
-  ]
  },
  {
   "id": "13d539a7d223",
@@ -4805,6 +4844,28 @@
   ]
  },
  {
+  "id": "8198169549d8",
+  "title": "Data Engineer",
+  "company": "OneForma",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-11-19T16:52:08Z",
+  "url": "https://himalayas.app/companies/oneforma/jobs/data-engineer?utm_source=api",
+  "summary": "About Centific At Centific, people are at the center of our culture.",
+  "skills": [
+   "Python",
+   "Spark / Databricks",
+   "AWS / GCP / Azure"
+  ]
+ },
+ {
   "id": "a04c857f61a1",
   "title": "Senior Artificial Intelligence/Machine Learning Engineer",
   "company": "Description Ciklum",
@@ -4936,7 +4997,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-14T21:27:33Z",
+  "posted": "2026-11-15T05:15:54Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -5065,6 +5126,28 @@
   "url": "https://himalayas.app/companies/nextgen-healthcare/jobs/principal-data-engineer?utm_source=api",
   "summary": "Job Description: The Principal Data Engineer defines the long-term technical vision and enterprise architecture for data platforms supporting analytics, AI/ML, and regulated healthcare…",
   "skills": []
+ },
+ {
+  "id": "2b823a1a6af0",
+  "title": "FinOps Data Engineer",
+  "company": "Supabase",
+  "location": "Remote, Global",
+  "region": "remote",
+  "is_remote": true,
+  "work_mode": "Remote · Worldwide (India Eligible)",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Ashby",
+  "posted": "2026-10-14T16:54:28Z",
+  "url": "https://jobs.ashbyhq.com/supabase/73ddf93b-fe0c-455d-ba27-cdde0d3fb94f/application",
+  "summary": "About the Role . We're looking for a FinOps Data Engineer to help drive cost optimization and cloud financial governance across our AWS infrastructure and GCP footprint.",
+  "skills": [
+   "Python",
+   "dbt / Snowflake",
+   "AWS / GCP / Azure"
+  ]
  },
  {
   "id": "66b7ba0585f8",
