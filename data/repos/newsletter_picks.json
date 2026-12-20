@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-20T05:15:54Z",
+  "as_of": "2026-12-20T12:34:01Z",
   "gems": [
    {
     "created": "2026-10-11T23:52:13Z",
@@ -498,7 +498,7 @@
     "permissive": true,
     "pushed": "2026-12-19T12:27:47Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v1.5.9, about 3,908 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated yesterday, release v1.5.9, about 3,908 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-17T21:37:18Z",
      "tag": "v1.5.9"
@@ -710,7 +710,7 @@
     "permissive": true,
     "pushed": "2026-12-19T15:52:26Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "33 days old with 17,568 stars, +1,189 this week",
+    "reason": "34 days old with 17,568 stars, +1,189 this week",
     "release": {
      "date": "2026-12-18T21:37:38Z",
      "tag": "v6.3.0"
@@ -888,7 +888,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-20T05:15:54Z",
+  "as_of": "2026-12-20T12:34:01Z",
   "gems": [
    {
     "created": "2026-10-11T23:52:13Z",
@@ -943,7 +943,7 @@
     "permissive": true,
     "pushed": "2026-12-19T12:27:47Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v1.5.9, about 3,908 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated yesterday, release v1.5.9, about 3,908 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-17T21:37:18Z",
      "tag": "v1.5.9"
@@ -1155,7 +1155,7 @@
     "permissive": true,
     "pushed": "2026-12-19T15:52:26Z",
     "quickstart": "cargo install rust-anything",
-    "reason": "33 days old with 17,568 stars, +1,189 this week",
+    "reason": "34 days old with 17,568 stars, +1,189 this week",
     "release": {
      "date": "2026-12-18T21:37:38Z",
      "tag": "v6.3.0"
