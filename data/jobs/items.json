@@ -18,42 +18,6 @@
   "skills": []
  },
  {
-  "id": "ec35edc10489",
-  "title": "Associate Machine Learning Scientist",
-  "company": "Wadhwani AI",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-20T01:51:17Z",
-  "url": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api",
-  "summary": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the…",
-  "skills": []
- },
- {
-  "id": "ba3976df2ab5",
-  "title": "Machine Learning Scientist (ASR)",
-  "company": "Wadhwani AI",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-20T01:27:39Z",
-  "url": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api",
-  "summary": "SUMMARY We are looking for a Machine Learning Scientist who is passionate about applying AI and ML to solve high-impact societal challenges.",
-  "skills": []
- },
- {
   "id": "e154bbfc657e",
   "title": "Gen AI Engineer",
   "company": "Rezifi",
@@ -290,6 +254,24 @@
   "skills": []
  },
  {
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-18T19:23:50Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "50b92edee280",
   "title": "Staff Machine Learning Engineer (L4)",
   "company": "Twilio",
@@ -341,24 +323,6 @@
   "posted": "2026-12-18T12:37:08Z",
   "url": "https://himalayas.app/companies/oportun/jobs/sr-staff-machine-learning-scientist-r14404?utm_source=api",
   "summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
-  "skills": []
- },
- {
-  "id": "2148c05c04cb",
-  "title": "Product Management Director, AI SRE and Event Intelligence",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-18T12:34:01Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
  },
  {
@@ -418,26 +382,6 @@
   "url": "https://himalayas.app/companies/oportun/jobs/sr-machine-learning-scientist-r14407?utm_source=api",
   "summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
   "skills": []
- },
- {
-  "id": "52e7255ea221",
-  "title": "Solutions Architect",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-18T06:06:37Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002",
-  "summary": "FEQ128R3 . As a Solutions Architect, you will shape the future of the Data & AI landscape by working with the most sophisticated data engineering and data science teams in the world.",
-  "skills": [
-   "Spark / Databricks"
-  ]
  },
  {
   "id": "30f114f54603",
@@ -583,6 +527,24 @@
   ]
  },
  {
+  "id": "f32cc9f7ff21",
+  "title": "Director, Technical Consulting (Data & AI)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-16T19:23:50Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
+  "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "0fd4726ccfc6",
   "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
   "company": "ClanX",
@@ -604,44 +566,6 @@
    "LLM / Agents",
    "vLLM / Inference",
    "Evals / Safety"
-  ]
- },
- {
-  "id": "f32cc9f7ff21",
-  "title": "Director, Technical Consulting (Data & AI)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-16T12:34:01Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
-  "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "9e7d0c60ce3a",
-  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "AI Research & Fine-Tuning",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-16T12:34:01Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": [
-   "LLM / Agents"
   ]
  },
  {
@@ -762,6 +686,26 @@
    "Kubernetes",
    "Spark / Databricks",
    "AWS / GCP / Azure"
+  ]
+ },
+ {
+  "id": "c0ec729d52c0",
+  "title": "Solutions Architect",
+  "company": "Databricks",
+  "location": "Bengaluru, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bengaluru, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-16T00:36:48Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8795446002",
+  "summary": "FEQ427R545.",
+  "skills": [
+   "Spark / Databricks"
   ]
  },
  {
@@ -2168,6 +2112,24 @@
   "posted": "2026-12-08T19:28:38Z",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304154",
   "summary": "MongoDB is looking for an outstanding person to join our newly created Field Engineering team and take on a key role in our extended R&D organization.",
+  "skills": []
+ },
+ {
+  "id": "3a366c559060",
+  "title": "Data Scientist",
+  "company": "PriceLabs",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-08T17:05:49Z",
+  "url": "https://himalayas.app/companies/pricelabs-co/jobs/data-scientist?utm_source=api",
+  "summary": "About the Role: • Build and improve the pricing and demand-forecasting models behind our dynamic pricing engine.",
   "skills": []
  },
  {
@@ -4333,28 +4295,6 @@
   ]
  },
  {
-  "id": "95762eb73443",
-  "title": "ML/AI Engineer",
-  "company": "Lingaro",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T18:07:42Z",
-  "url": "https://himalayas.app/companies/lingaro/jobs/ml-ai-engineer-3566224246?utm_source=api",
-  "summary": "ML/AI Engineer India, Remote Job Description: Microsoft Copilot Studio / Azure AI Foundry Developer with hands-on experience in building enterprise AI agents.",
-  "skills": [
-   "LLM / Agents",
-   "RAG",
-   "AWS / GCP / Azure"
-  ]
- },
- {
   "id": "69033b0b9a24",
   "title": "Data Engineer",
   "company": "Blend360",
@@ -4534,6 +4474,26 @@
   "summary": "ABOUT DYSRUPIT DysrupIT is a leading global-based cloud services company.",
   "skills": [
    "AWS / GCP / Azure"
+  ]
+ },
+ {
+  "id": "609c22a18600",
+  "title": "Data Scientist - Time series and forecasting",
+  "company": "Lingaro",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-11-19T17:03:34Z",
+  "url": "https://himalayas.app/companies/lingaro/jobs/data-scientist-time-series-and-forecasting?utm_source=api",
+  "summary": "Data Scientist - Time series, Forecasting India, Remote Growth through diversity, equity, and inclusion.",
+  "skills": [
+   "Evals / Safety"
   ]
  },
  {
@@ -4954,7 +4914,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-15T12:34:01Z",
+  "posted": "2026-11-15T19:23:50Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
