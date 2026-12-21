@@ -1,5 +1,353 @@
 [
  {
+  "id": "fe30c5537ec9",
+  "title": "Sr. Solutions Architect",
+  "company": "Databricks",
+  "location": "Mumbai, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Mumbai, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T09:22:26Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002",
+  "summary": "FEQ128R12. As a Senior Solutions Architect, you will shape the future of the Data & AI landscape by working with the most sophisticated data engineering and data science teams in the world.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "7305f4553c17",
+  "title": "Software Engineer (Infrastructure)",
+  "company": "Databricks",
+  "location": "Bengaluru, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bengaluru, India",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T09:17:45Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+  "summary": "GAQ327R265. About the Role .",
+  "skills": [
+   "Kubernetes",
+   "Spark / Databricks",
+   "AWS / GCP / Azure"
+  ]
+ },
+ {
+  "id": "c0ec729d52c0",
+  "title": "Solutions Architect",
+  "company": "Databricks",
+  "location": "Bengaluru, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bengaluru, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T09:08:56Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8795446002",
+  "summary": "FEQ427R545.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "b66943151831",
+  "title": "Sr Manager - FDE (Forward Deployed Engineering)",
+  "company": "Databricks",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T09:05:24Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
+  "summary": "CSQ427R331. About the Team. Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "7aaffdc3cd8f",
+  "title": "Delivery Solutions Architect",
+  "company": "Databricks",
+  "location": "Mumbai, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Mumbai, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T09:04:46Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735814002",
+  "summary": "CSQ427R264. At Databricks, we are on a mission to empower our customers to solve the world's toughest data problems by utilising the the Databricks Data Intelligence Platform.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "4464576f0a6b",
+  "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
+  "company": "Databricks",
+  "location": "Bengaluru, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bengaluru, India",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T09:02:11Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+  "summary": "GAQ226R75 . About the Role .",
+  "skills": [
+   "Python",
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "d63740b25b1c",
+  "title": "Senior Solutions Architect",
+  "company": "Databricks",
+  "location": "Bengaluru, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bengaluru, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T08:59:51Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8652984002",
+  "summary": "FEQ227R223. As a Senior Solutions Architect, you will shape the future of the Data & AI landscape by working with the most sophisticated data engineering and data science teams in the world.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "c95440751e32",
+  "title": "Manager/Sr. Manager, AI Forward Deployed Engineering",
+  "company": "Databricks",
+  "location": "Bengaluru, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bengaluru, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T08:58:28Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630019002",
+  "summary": "CSQ427R238 . Sr. Manager, AI Forward Deployed Engineering (FDE) . Mission . The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "ad23c047a385",
+  "title": "Solutions Architect - Core FSI",
+  "company": "Databricks",
+  "location": "Mumbai, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Mumbai, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T08:57:31Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8637781002",
+  "summary": "FEQ425R228. As a Solutions Architect, you will shape the future of the Data & AI landscape by working with the most sophisticated data engineering and data science teams in the world.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "1b66368eefe7",
+  "title": "Specialist Solutions Architect - AI/ML",
+  "company": "Databricks",
+  "location": "Mumbai, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Mumbai, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T08:56:11Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
+  "summary": "FEQ327R299. As an AI/ML Specialist Solutions Architect (SSA), you will be the trusted technical ML & AI expert to both Databricks customers and the Field Engineering organization.",
+  "skills": [
+   "LLM / Agents",
+   "RAG",
+   "vLLM / Inference",
+   "Spark / Databricks",
+   "Evals / Safety"
+  ]
+ },
+ {
+  "id": "a2e65dcd48e5",
+  "title": "Senior Solutions Architect (Lakebase)",
+  "company": "Databricks",
+  "location": "Mumbai, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Mumbai, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T08:53:10Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8568023002",
+  "summary": "FEQ327R245. Mission .",
+  "skills": [
+   "Spark / Databricks",
+   "Evals / Safety"
+  ]
+ },
+ {
+  "id": "981ef1666c18",
+  "title": "Staff Forward Deployed Engineer",
+  "company": "Databricks",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T08:51:33Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
+  "summary": "CSQ427R195. As a Staff FDE in our Professional Services team, you will partner with a diverse range of customers to tackle their big data challenges using the Databricks Platform.",
+  "skills": [
+   "Spark / Databricks",
+   "Evals / Safety"
+  ]
+ },
+ {
+  "id": "4f27e1f8c5bf",
+  "title": "Manager, FDE (Forward Deployed Engineering)",
+  "company": "Databricks",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T08:51:09Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002",
+  "summary": "CSQ227R28 As a Manager (Forward Deployed Engineering) , you will hire & manage Big Data Engineers / Architects and participate in technical and design discussions with regions and customers.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "d6dbf1247664",
+  "title": "Senior Manager - Technical Solutions (Big Data / AI)",
+  "company": "Databricks",
+  "location": "Bengaluru, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bengaluru, India",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-21T08:48:02Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407895002",
+  "summary": "CSQ127R179. MissionThe .",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "3992db6eafef",
+  "title": "AI Engineer Intern (India)",
+  "company": "HypeOn AI",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-21T08:05:33Z",
+  "url": "https://himalayas.app/companies/hypeon-ai/jobs/ai-engineer-intern-india?utm_source=api",
+  "summary": "HypeOn AI is AI marketing intelligence for D2C brands.",
+  "skills": [
+   "Python",
+   "TypeScript",
+   "LLM / Agents",
+   "SQL"
+  ]
+ },
+ {
+  "id": "ba3976df2ab5",
+  "title": "Machine Learning Scientist (ASR)",
+  "company": "Wadhwani AI",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-21T05:37:08Z",
+  "url": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api",
+  "summary": "SUMMARY We are looking for a Machine Learning Scientist who is passionate about applying AI and ML to solve high-impact societal challenges.",
+  "skills": []
+ },
+ {
+  "id": "ec35edc10489",
+  "title": "Associate Machine Learning Scientist",
+  "company": "Wadhwani AI",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-21T05:37:08Z",
+  "url": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api",
+  "summary": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the…",
+  "skills": []
+ },
+ {
   "id": "b44e3b036a5a",
   "title": "Principal Data Scientist",
   "company": "Cytel",
@@ -115,42 +463,6 @@
   "posted": "2026-12-19T06:31:31Z",
   "url": "https://himalayas.app/companies/kodekloud/jobs/manager-curriculum-ai?utm_source=api",
   "summary": "About us: KodeKloud is a fast-growing EdTech SaaS company dedicated to transforming the way businesses upskill their teams in DevOps, Cloud Computing, and IT by offering hands-on, practical…",
-  "skills": []
- },
- {
-  "id": "21d2c780d157",
-  "title": "Senior Solutions Architect, APJ",
-  "company": "Temporal Technologies",
-  "location": "APAC",
-  "region": "remote",
-  "is_remote": true,
-  "work_mode": "Remote · APAC (India Eligible)",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Jobicy",
-  "posted": "2026-12-19T02:49:55Z",
-  "url": "https://jobicy.com/jobs/163151-senior-solutions-architect-apj",
-  "summary": "Role Summary The Senior Solutions Architect is Temporal's primary customer-facing technical leader within Singapore, focusing on the APJ region.",
-  "skills": []
- },
- {
-  "id": "2148c05c04cb",
-  "title": "Product Management Director, AI SRE and Event Intelligence",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-19T00:29:10Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
  },
  {
@@ -326,6 +638,24 @@
   "skills": []
  },
  {
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-18T10:50:25Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "ab9108728cb3",
   "title": "Full stack AI Engineer",
   "company": "Celonis",
@@ -343,26 +673,6 @@
   "summary": "Celonis is the trusted platform to industrialize Enterprise AI.",
   "skills": [
    "LLM / Agents"
-  ]
- },
- {
-  "id": "4f27e1f8c5bf",
-  "title": "Manager, FDE (Forward Deployed Engineering)",
-  "company": "Databricks",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-18T07:04:34Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002",
-  "summary": "CSQ227R28 As a Manager (Forward Deployed Engineering) , you will hire & manage Big Data Engineers / Architects and participate in technical and design discussions with regions and customers.",
-  "skills": [
-   "Spark / Databricks"
   ]
  },
  {
@@ -422,24 +732,6 @@
   "skills": [
    "LLM / Agents"
   ]
- },
- {
-  "id": "f32cc9f7ff21",
-  "title": "Director, Technical Consulting (Data & AI)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-17T00:29:10Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
-  "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "b75db62df619",
@@ -645,255 +937,6 @@
   "url": "https://himalayas.app/companies/oportun/jobs/sr-machine-learning-scientist-r14403?utm_source=api",
   "summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
   "skills": []
- },
- {
-  "id": "fe30c5537ec9",
-  "title": "Sr. Solutions Architect",
-  "company": "Databricks",
-  "location": "Mumbai, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Mumbai, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:58:58Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002",
-  "summary": "FEQ128R12. As a Senior Solutions Architect, you will shape the future of the Data & AI landscape by working with the most sophisticated data engineering and data science teams in the world.",
-  "skills": [
-   "Spark / Databricks"
-  ]
- },
- {
-  "id": "7305f4553c17",
-  "title": "Software Engineer (Infrastructure)",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:52:13Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-  "summary": "GAQ327R265. About the Role .",
-  "skills": [
-   "Kubernetes",
-   "Spark / Databricks",
-   "AWS / GCP / Azure"
-  ]
- },
- {
-  "id": "c0ec729d52c0",
-  "title": "Solutions Architect",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:36:48Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8795446002",
-  "summary": "FEQ427R545.",
-  "skills": [
-   "Spark / Databricks"
-  ]
- },
- {
-  "id": "7aaffdc3cd8f",
-  "title": "Delivery Solutions Architect",
-  "company": "Databricks",
-  "location": "Mumbai, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Mumbai, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:30:50Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8735814002",
-  "summary": "CSQ427R264. At Databricks, we are on a mission to empower our customers to solve the world's toughest data problems by utilising the the Databricks Data Intelligence Platform.",
-  "skills": [
-   "Spark / Databricks"
-  ]
- },
- {
-  "id": "4464576f0a6b",
-  "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:27:03Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
-  "summary": "GAQ226R75 . About the Role .",
-  "skills": [
-   "Python",
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "d63740b25b1c",
-  "title": "Senior Solutions Architect",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:24:14Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8652984002",
-  "summary": "FEQ227R223. As a Senior Solutions Architect, you will shape the future of the Data & AI landscape by working with the most sophisticated data engineering and data science teams in the world.",
-  "skills": [
-   "Spark / Databricks"
-  ]
- },
- {
-  "id": "c95440751e32",
-  "title": "Manager/Sr. Manager, AI Forward Deployed Engineering",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:22:17Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630019002",
-  "summary": "CSQ427R238 . Sr. Manager, AI Forward Deployed Engineering (FDE) . Mission . The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks.",
-  "skills": [
-   "Spark / Databricks"
-  ]
- },
- {
-  "id": "ad23c047a385",
-  "title": "Solutions Architect - Core FSI",
-  "company": "Databricks",
-  "location": "Mumbai, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Mumbai, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:21:11Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8637781002",
-  "summary": "FEQ425R228. As a Solutions Architect, you will shape the future of the Data & AI landscape by working with the most sophisticated data engineering and data science teams in the world.",
-  "skills": [
-   "Spark / Databricks"
-  ]
- },
- {
-  "id": "b423e3996072",
-  "title": "Specialist Solutions Architect - AI/ML",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:19:12Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
-  "summary": "FEQ327R299. As an AI/ML Specialist Solutions Architect (SSA), you will be the trusted technical ML & AI expert to both Databricks customers and the Field Engineering organization.",
-  "skills": [
-   "LLM / Agents",
-   "RAG",
-   "vLLM / Inference",
-   "Spark / Databricks",
-   "Evals / Safety"
-  ]
- },
- {
-  "id": "a2e65dcd48e5",
-  "title": "Senior Solutions Architect (Lakebase)",
-  "company": "Databricks",
-  "location": "Mumbai, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Mumbai, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:15:15Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8568023002",
-  "summary": "FEQ327R245. Mission .",
-  "skills": [
-   "Spark / Databricks",
-   "Evals / Safety"
-  ]
- },
- {
-  "id": "981ef1666c18",
-  "title": "Staff Forward Deployed Engineer",
-  "company": "Databricks",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:12:38Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
-  "summary": "CSQ427R195. As a Staff FDE in our Professional Services team, you will partner with a diverse range of customers to tackle their big data challenges using the Databricks Platform.",
-  "skills": [
-   "Spark / Databricks",
-   "Evals / Safety"
-  ]
- },
- {
-  "id": "d6dbf1247664",
-  "title": "Senior Manager - Technical Solutions (Big Data / AI)",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-16T00:05:38Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8407895002",
-  "summary": "CSQ127R179. MissionThe .",
-  "skills": [
-   "Spark / Databricks"
-  ]
  },
  {
   "id": "347ab63795a3",
@@ -1213,27 +1256,6 @@
   "skills": [
    "Python",
    "SQL"
-  ]
- },
- {
-  "id": "a84dd9d76ad1",
-  "title": "Software Engineer - AI Tooling Infrastructure",
-  "company": "Supabase",
-  "location": "Anywhere",
-  "region": "remote",
-  "is_remote": true,
-  "work_mode": "Remote · Worldwide (India Eligible)",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Jobicy",
-  "posted": "2026-12-14T08:26:54Z",
-  "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
-  "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers.",
-  "skills": [
-   "LLM / Agents",
-   "MCP"
   ]
  },
  {
@@ -2022,20 +2044,20 @@
   "skills": []
  },
  {
-  "id": "95f9a5f07793",
+  "id": "71c24e8c07fa",
   "title": "Senior Solutions Architect",
   "company": "Elastic",
-  "location": "Mumbai, India",
+  "location": "Delhi, India",
   "region": "india",
   "is_remote": false,
-  "work_mode": "India · Mumbai, India",
+  "work_mode": "India · Delhi, India",
   "field": "AI Architecture & Solutions",
   "salary": "",
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-08T19:44:03Z",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8111756&gh_jid=8111756",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=7621743&gh_jid=7621743",
   "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people.",
   "skills": []
  },
@@ -2112,24 +2134,6 @@
   "posted": "2026-12-08T19:28:38Z",
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304154",
   "summary": "MongoDB is looking for an outstanding person to join our newly created Field Engineering team and take on a key role in our extended R&D organization.",
-  "skills": []
- },
- {
-  "id": "3a366c559060",
-  "title": "Data Scientist",
-  "company": "PriceLabs",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-08T17:05:49Z",
-  "url": "https://himalayas.app/companies/pricelabs-co/jobs/data-scientist?utm_source=api",
-  "summary": "About the Role: • Build and improve the pricing and demand-forecasting models behind our dynamic pricing engine.",
   "skills": []
  },
  {
@@ -3782,6 +3786,27 @@
   ]
  },
  {
+  "id": "1b62fb25a8dd",
+  "title": "Manager, Data & AI Services - IN",
+  "company": "Rackspace US, Inc.",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-11-28T06:41:35Z",
+  "url": "https://himalayas.app/companies/rackspace-us-inc/jobs/manager-data-ai-services-in?utm_source=api",
+  "summary": "Role Overview Leads the team that builds our Azure data platform and brings AI into production services.",
+  "skills": [
+   "Spark / Databricks",
+   "AWS / GCP / Azure"
+  ]
+ },
+ {
   "id": "1c8db0df85a3",
   "title": "AI Systems Administrator",
   "company": "Berry Virtual | MedVirtual | AI Virtual",
@@ -4355,24 +4380,6 @@
   ]
  },
  {
-  "id": "bf81b4b3b561",
-  "title": "AI VP- Tech",
-  "company": "Vorro",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T17:11:04Z",
-  "url": "https://himalayas.app/companies/vorro/jobs/ai-vp-tech?utm_source=api",
-  "summary": "This is a remote position. Job Description: AI VP-Technology | Vorro About Vorro Vorro (vorro.",
-  "skills": []
- },
- {
   "id": "6e56a2bf4610",
   "title": "Machine Learning Engineer - IV (Computer Vision)",
   "company": "Jumio",
@@ -4496,26 +4503,6 @@
   "summary": "ABOUT DYSRUPIT DysrupIT is a leading global-based cloud services company.",
   "skills": [
    "AWS / GCP / Azure"
-  ]
- },
- {
-  "id": "609c22a18600",
-  "title": "Data Scientist - Time series and forecasting",
-  "company": "Lingaro",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T17:03:34Z",
-  "url": "https://himalayas.app/companies/lingaro/jobs/data-scientist-time-series-and-forecasting?utm_source=api",
-  "summary": "Data Scientist - Time series, Forecasting India, Remote Growth through diversity, equity, and inclusion.",
-  "skills": [
-   "Evals / Safety"
   ]
  },
  {
@@ -4936,7 +4923,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-16T00:29:10Z",
+  "posted": "2026-11-16T10:50:25Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -5026,6 +5013,27 @@
    "Kubernetes",
    "vLLM / Inference",
    "CUDA / GPU"
+  ]
+ },
+ {
+  "id": "e834c8c0a268",
+  "title": "Software Engineer - AI Tooling Infrastructure",
+  "company": "Supabase",
+  "location": "Remote, Global",
+  "region": "remote",
+  "is_remote": true,
+  "work_mode": "Remote · Worldwide (India Eligible)",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Ashby",
+  "posted": "2026-10-31T08:47:34Z",
+  "url": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11/application",
+  "summary": "About Supabase . Supabase is the Postgres development platform, built by developers for developers.",
+  "skills": [
+   "LLM / Agents",
+   "MCP"
   ]
  },
  {
