@@ -1,5 +1,41 @@
 [
  {
+  "id": "50b92edee280",
+  "title": "Staff Machine Learning Engineer (L4)",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-22T05:31:39Z",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
+  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
+  "skills": []
+ },
+ {
+  "id": "693c0f590818",
+  "title": "Machine Learning Engineer (L3)",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-22T05:31:36Z",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
+  "skills": []
+ },
+ {
   "id": "6e56a2bf4610",
   "title": "Machine Learning Engineer - IV (Computer Vision)",
   "company": "Jumio",
@@ -170,64 +206,6 @@
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
   "summary": "GitLab is the intelligent orchestration platform for DevSecOps.",
   "skills": []
- },
- {
-  "id": "50b92edee280",
-  "title": "Staff Machine Learning Engineer (L4)",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-21T15:29:33Z",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
-  "skills": []
- },
- {
-  "id": "693c0f590818",
-  "title": "Machine Learning Engineer (L3)",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-21T15:29:23Z",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
-  "skills": []
- },
- {
-  "id": "7305f4553c17",
-  "title": "Software Engineer (Infrastructure)",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-21T09:17:45Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-  "summary": "GAQ327R265. About the Role .",
-  "skills": [
-   "Kubernetes",
-   "Spark / Databricks",
-   "AWS / GCP / Azure"
-  ]
  },
  {
   "id": "c0ec729d52c0",
@@ -692,24 +670,6 @@
   "skills": []
  },
  {
-  "id": "2148c05c04cb",
-  "title": "Product Management Director, AI SRE and Event Intelligence",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-19T02:43:49Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
   "id": "7d2e7a3f55ab",
   "title": "Developer Relations Manager - Robotics and Generative AI",
   "company": "NVIDIA",
@@ -789,6 +749,24 @@
   "posted": "2026-12-18T12:37:08Z",
   "url": "https://himalayas.app/companies/oportun/jobs/sr-staff-machine-learning-scientist-r14404?utm_source=api",
   "summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
+  "skills": []
+ },
+ {
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-18T10:26:45Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
  },
  {
@@ -1132,24 +1110,6 @@
   "posted": "2026-12-15T22:30:11Z",
   "url": "https://stripe.com/jobs/search?gh_jid=7923653",
   "summary": "Who we are. About Stripe. Stripe is a financial infrastructure platform for businesses.",
-  "skills": []
- },
- {
-  "id": "bda253536665",
-  "title": "Senior Product Designer, AI",
-  "company": "Okta",
-  "location": "Bengaluru",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-15T14:24:20Z",
-  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8468181",
-  "summary": "Secure Every Identity, from AI to Human. Identity is the key to unlocking the potential of AI.",
   "skills": []
  },
  {
@@ -2180,20 +2140,20 @@
   "skills": []
  },
  {
-  "id": "71c24e8c07fa",
+  "id": "95f9a5f07793",
   "title": "Senior Solutions Architect",
   "company": "Elastic",
-  "location": "Delhi, India",
+  "location": "Mumbai, India",
   "region": "india",
   "is_remote": false,
-  "work_mode": "India · Delhi, India",
+  "work_mode": "India · Mumbai, India",
   "field": "AI Architecture & Solutions",
   "salary": "",
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-08T19:44:03Z",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=7621743&gh_jid=7621743",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8111756&gh_jid=8111756",
   "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people.",
   "skills": []
  },
@@ -4093,7 +4053,7 @@
   "skills": []
  },
  {
-  "id": "cdb6ad32bf24",
+  "id": "7632ab12bf48",
   "title": "Forward Deployed Architect II",
   "company": "HighRadius",
   "location": "Hyderabad, Telangana, India",
@@ -4106,8 +4066,8 @@
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-11-26T05:01:47Z",
-  "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807744003",
-  "summary": "Forward Deployed Architect (Autonomous Finance) . Job Summary . About HighRadius: HighRadius guarantees Value Creation for the Office of the CFO with a single Agentic AI platform.",
+  "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807746003",
+  "summary": "Forward Deployed Architect (Autonomous Finance) . Summary . About HighRadius: HighRadius guarantees Value Creation for the Office of the CFO with a single Agentic AI platform.",
   "skills": [
    "LLM / Agents"
   ]
@@ -4335,26 +4295,6 @@
   ]
  },
  {
-  "id": "6a9cd1a1a308",
-  "title": "AI Engineer / AI Automation Specialist",
-  "company": "Pavago",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-20T08:53:49Z",
-  "url": "https://himalayas.app/companies/pavago/jobs/ai-engineer-ai-automation-specialist?utm_source=api",
-  "summary": "AI Engineer / AI Automation Specialist – LLMs, AI Agents & Workflow Automation | Remote Position Type: Full-Time, Remote Working Hours: U.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
   "id": "12fc2189251d",
   "title": "Senior Technical Consultant - AI Platform Engineer",
   "company": "AHEAD",
@@ -4432,6 +4372,28 @@
   "summary": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution.",
   "skills": [
    "LLM / Agents"
+  ]
+ },
+ {
+  "id": "95762eb73443",
+  "title": "ML/AI Engineer",
+  "company": "Lingaro",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-11-19T18:07:42Z",
+  "url": "https://himalayas.app/companies/lingaro/jobs/ml-ai-engineer-3566224246?utm_source=api",
+  "summary": "ML/AI Engineer India, Remote Job Description: Microsoft Copilot Studio / Azure AI Foundry Developer with hands-on experience in building enterprise AI agents.",
+  "skills": [
+   "LLM / Agents",
+   "RAG",
+   "AWS / GCP / Azure"
   ]
  },
  {
@@ -4863,28 +4825,6 @@
   ]
  },
  {
-  "id": "8198169549d8",
-  "title": "Data Engineer",
-  "company": "OneForma",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T16:52:08Z",
-  "url": "https://himalayas.app/companies/oneforma/jobs/data-engineer?utm_source=api",
-  "summary": "About Centific At Centific, people are at the center of our culture.",
-  "skills": [
-   "Python",
-   "Spark / Databricks",
-   "AWS / GCP / Azure"
-  ]
- },
- {
   "id": "a04c857f61a1",
   "title": "Senior Artificial Intelligence/Machine Learning Engineer",
   "company": "Description Ciklum",
@@ -5016,7 +4956,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-17T02:43:49Z",
+  "posted": "2026-11-17T10:26:45Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
