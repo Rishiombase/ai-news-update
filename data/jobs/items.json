@@ -12,9 +12,99 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-24T10:37:35Z",
+  "posted": "2026-12-24T18:54:56Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
   "summary": "Sales Compensation Associate Analyst +AI at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "c0d473c016fa",
+  "title": "Senior Partner Solutions Architect",
+  "company": "Elastic",
+  "location": "Bangalore, India",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · Bangalore, India",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-24T17:02:44Z",
+  "url": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083",
+  "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people.",
+  "skills": []
+ },
+ {
+  "id": "50b92edee280",
+  "title": "Staff Machine Learning Engineer (L4)",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-24T15:33:37Z",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
+  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
+  "skills": []
+ },
+ {
+  "id": "693c0f590818",
+  "title": "Machine Learning Engineer (L3)",
+  "company": "Twilio",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-24T15:33:17Z",
+  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
+  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
+  "skills": []
+ },
+ {
+  "id": "ec35edc10489",
+  "title": "Associate Machine Learning Scientist",
+  "company": "Wadhwani AI",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-24T12:37:17Z",
+  "url": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api",
+  "summary": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the…",
+  "skills": []
+ },
+ {
+  "id": "ba3976df2ab5",
+  "title": "Machine Learning Scientist (ASR)",
+  "company": "Wadhwani AI",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-24T12:37:16Z",
+  "url": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api",
+  "summary": "SUMMARY We are looking for a Machine Learning Scientist who is passionate about applying AI and ML to solve high-impact societal challenges.",
   "skills": []
  },
  {
@@ -118,42 +208,6 @@
   "skills": [
    "AWS / GCP / Azure"
   ]
- },
- {
-  "id": "50b92edee280",
-  "title": "Staff Machine Learning Engineer (L4)",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-23T15:30:37Z",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
-  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
-  "skills": []
- },
- {
-  "id": "693c0f590818",
-  "title": "Machine Learning Engineer (L3)",
-  "company": "Twilio",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-23T15:30:22Z",
-  "url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
-  "summary": "Who we are . At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
-  "skills": []
  },
  {
   "id": "6603e31286a1",
@@ -355,6 +409,64 @@
   "skills": []
  },
  {
+  "id": "ff8240f6c059",
+  "title": "AI Cybersecurity Analyst",
+  "company": "Cyber Managed Services Inc. (CyberMSI)",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Security, Evals & Governance",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-22T19:31:42Z",
+  "url": "https://himalayas.app/companies/cyber-managed-services-inc-cybermsi/jobs/ai-cybersecurity-analyst?utm_source=api",
+  "summary": "CyberMSI is a U. S. -based managed XDR and compliance firm built to stop cyberattacks before business disruption happens.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
+  "id": "e31d1e2f7975",
+  "title": "AI/ML Technical Architect/Senior Technical Architect",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-22T18:54:56Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "9e7d0c60ce3a",
+  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "AI Research & Fine-Tuning",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-22T18:54:56Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
   "id": "547293d69c59",
   "title": "Enterprise Applications Developer, Enterprise AI",
   "company": "GitLab",
@@ -412,20 +524,20 @@
   ]
  },
  {
-  "id": "b11d9c8e6220",
+  "id": "906e60c04faf",
   "title": "Senior Solutions Architect",
   "company": "MongoDB",
-  "location": "Mumbai",
+  "location": "Bengaluru",
   "region": "india",
   "is_remote": false,
-  "work_mode": "India · Mumbai",
+  "work_mode": "India · Bengaluru",
   "field": "AI Architecture & Solutions",
   "salary": "",
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-22T14:28:14Z",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8476006",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8484559",
   "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs…",
   "skills": [
    "Python",
@@ -433,22 +545,25 @@
   ]
  },
  {
-  "id": "6f58318ebf33",
+  "id": "3e3842fe3ea1",
   "title": "Solutions Architect",
   "company": "MongoDB",
-  "location": "Hyderabad",
+  "location": "Bengaluru",
   "region": "india",
   "is_remote": false,
-  "work_mode": "India · Hyderabad",
+  "work_mode": "India · Bengaluru",
   "field": "AI Architecture & Solutions",
   "salary": "",
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-22T14:28:14Z",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8484337",
-  "summary": "We are looking to speak to candidates who are based in Hyderabad and Chennai for our hybrid working model. The Opportunity.",
-  "skills": []
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8484523",
+  "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs…",
+  "skills": [
+   "Python",
+   "SQL"
+  ]
  },
  {
   "id": "8f4c0b43899b",
@@ -467,44 +582,6 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304154",
   "summary": "MongoDB is looking for an outstanding person to join our newly created Field Engineering team and take on a key role in our extended R&D organization.",
   "skills": []
- },
- {
-  "id": "e31d1e2f7975",
-  "title": "AI/ML Technical Architect/Senior Technical Architect",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-22T10:37:35Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "9e7d0c60ce3a",
-  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "AI Research & Fine-Tuning",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-22T10:37:35Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": [
-   "LLM / Agents"
-  ]
  },
  {
   "id": "0942b1a7a156",
@@ -786,20 +863,20 @@
   ]
  },
  {
-  "id": "b423e3996072",
+  "id": "1b66368eefe7",
   "title": "Specialist Solutions Architect - AI/ML",
   "company": "Databricks",
-  "location": "Bengaluru, India",
+  "location": "Mumbai, India",
   "region": "india",
   "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
+  "work_mode": "India · Mumbai, India",
   "field": "AI Architecture & Solutions",
   "salary": "",
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-21T08:56:11Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
   "summary": "FEQ327R299. As an AI/ML Specialist Solutions Architect (SSA), you will be the trusted technical ML & AI expert to both Databricks customers and the Field Engineering organization.",
   "skills": [
    "LLM / Agents",
@@ -1112,6 +1189,24 @@
   ]
  },
  {
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-18T18:54:56Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "20ec773e422d",
   "title": "Sr Staff Machine Learning Scientist (R14404)",
   "company": "Oportun",
@@ -1127,24 +1222,6 @@
   "posted": "2026-12-18T12:37:08Z",
   "url": "https://himalayas.app/companies/oportun/jobs/sr-staff-machine-learning-scientist-r14404?utm_source=api",
   "summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
-  "skills": []
- },
- {
-  "id": "2148c05c04cb",
-  "title": "Product Management Director, AI SRE and Event Intelligence",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-18T10:37:35Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
  },
  {
@@ -1646,27 +1723,6 @@
   "summary": "CSQ326R35 . AI Engineer - FDE (Forward Deployed Engineer) . Mission . The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks.",
   "skills": [
    "Spark / Databricks"
-  ]
- },
- {
-  "id": "f60eaea553a9",
-  "title": "Machine Learning Engineer - ML Systems",
-  "company": "Clear Demand",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-14T02:47:23Z",
-  "url": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-ml-systems?utm_source=api",
-  "summary": "Role Summary This role is suited for a candidate with deeper interest and capability in machine learning systems, model development, model evaluation, inference workflows, experimentation…",
-  "skills": [
-   "vLLM / Inference",
-   "Evals / Safety"
   ]
  },
  {
@@ -2186,27 +2242,6 @@
   ]
  },
  {
-  "id": "c0f3163ac95a",
-  "title": "Gen AI - Data Scientist",
-  "company": "Nextgen Invent Corporation",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-10T04:30:38Z",
-  "url": "https://himalayas.app/companies/nextgen-invent-corporation/jobs/gen-ai-data-scientist?utm_source=api",
-  "summary": "Experience: 2+ Years Job Location: WFH / Remote (India) No.",
-  "skills": [
-   "LLM / Agents",
-   "RAG"
-  ]
- },
- {
   "id": "afeed3f15047",
   "title": "AI Builders",
   "company": "Brillio",
@@ -2357,24 +2392,6 @@
   ]
  },
  {
-  "id": "c0d473c016fa",
-  "title": "Senior Partner Solutions Architect",
-  "company": "Elastic",
-  "location": "Bangalore, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-08T19:44:03Z",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083",
-  "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people.",
-  "skills": []
- },
- {
   "id": "95f9a5f07793",
   "title": "Senior Solutions Architect",
   "company": "Elastic",
@@ -2390,24 +2407,6 @@
   "posted": "2026-12-08T19:44:03Z",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8111756&gh_jid=8111756",
   "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people.",
-  "skills": []
- },
- {
-  "id": "3a366c559060",
-  "title": "Data Scientist",
-  "company": "PriceLabs",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-08T17:05:49Z",
-  "url": "https://himalayas.app/companies/pricelabs-co/jobs/data-scientist?utm_source=api",
-  "summary": "About the Role: • Build and improve the pricing and demand-forecasting models behind our dynamic pricing engine.",
   "skills": []
  },
  {
@@ -4328,6 +4327,27 @@
   "skills": []
  },
  {
+  "id": "4382e64abc25",
+  "title": "Senior Full-Stack AI Engineer – DeepLaw",
+  "company": "Jouster",
+  "location": "Afghanistan, Albania, Andorra, Armenia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Bhutan, Bosnia and Herzegovina, Brunei Darussalam, Bulgaria, Cambodia, China, Croatia, Cyprus, Czechia, Denmark, Egypt, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Japan, Jersey, Jordan, Kazakhstan, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Liechtenstein, Lithuania, Luxembourg, Macao, Malaysia, Maldives, Malta, Moldova, Monaco, Mongolia, Montenegro, Myanmar, Nepal, Netherlands, North Macedonia, Norway, Oman, Pakistan, Palestine, State of, Philippines, Poland, Portugal, Qatar, Romania, Russian Federation, San Marino, Saudi Arabia, Serbia, Singapore, Slovakia, Slovenia, South Korea, Spain, Sri Lanka, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Vietnam, Yemen, Åland Islands",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "$50k – $75k/yr",
+  "salary_usd": 75000,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-11-21T18:00:03Z",
+  "url": "https://himalayas.app/companies/jouster/jobs/senior-full-stack-ai-engineer-deeplaw-7265200202?utm_source=api",
+  "summary": "DeepLaw is building an intelligent AI agent that reviews contracts — not just for legal risk, but through a business lens.",
+  "skills": [
+   "LLM / Agents",
+   "RAG"
+  ]
+ },
+ {
   "id": "13d539a7d223",
   "title": "ML Engineer – Threat Detection Models",
   "company": "Pragmatike",
@@ -4391,6 +4411,42 @@
   "skills": [
    "LLM / Agents"
   ]
+ },
+ {
+  "id": "8dbfbf3abd47",
+  "title": "Solution Architect - Slack exp mandatory",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-11-19T18:54:56Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
+  "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "668484d53577",
+  "title": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences",
+  "company": "Salesforce",
+  "location": "India · Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Hyderabad",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-11-19T18:54:56Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108",
+  "summary": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
  },
  {
   "id": "12fc2189251d",
@@ -4530,69 +4586,6 @@
   "summary": "Location: India, Remote-First Employment: Full-Time Start Date: November 2026 or February 2027 Experience: 5+ years Language: Fluent English required Industry: Cybersecurity / Enterprise…",
   "skills": [
    "LLM / Agents"
-  ]
- },
- {
-  "id": "a8b97af1b3e5",
-  "title": "ML/AI Engineer - Venturesoft.ai",
-  "company": "Lingaro",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T17:04:05Z",
-  "url": "https://himalayas.app/companies/lingaro/jobs/ml-ai-engineer-venturesoft-ai?utm_source=api",
-  "summary": "Growth through diversity, equity, and inclusion.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
-  "id": "18aa7772325b",
-  "title": "Senior Data Engineer",
-  "company": "DysrupIT",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T17:03:41Z",
-  "url": "https://himalayas.app/companies/dysrupit/jobs/senior-data-engineer-8245067144?utm_source=api",
-  "summary": "ABOUT DYSRUPIT DysrupIT is a leading global-based cloud services company.",
-  "skills": [
-   "AWS / GCP / Azure"
-  ]
- },
- {
-  "id": "25d07b1ef6a9",
-  "title": "Senior Data Engineer (AI & LLM Solutions)",
-  "company": "Architecture in Motion",
-  "location": "India, Mexico, Morocco, Pakistan",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T17:03:34Z",
-  "url": "https://himalayas.app/companies/architecture-in-motion/jobs/senior-data-engineer-ai-llm-solutions-4856691908?utm_source=api",
-  "summary": "Senior Data Engineer (AI & LLM Solutions) Location: Remote(Pakistan, Mexico, India, Morocco) Department: Digital Solutions / Data Engineering & AI Reports To: Technical Lead / Director Job…",
-  "skills": [
-   "Python",
-   "LLM / Agents",
-   "Spark / Databricks",
-   "AWS / GCP / Azure"
   ]
  },
  {
@@ -4938,42 +4931,6 @@
   "skills": [
    "LLM / Agents"
   ]
- },
- {
-  "id": "8dbfbf3abd47",
-  "title": "Solution Architect - Slack exp mandatory",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-11-19T10:37:35Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
-  "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "668484d53577",
-  "title": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences",
-  "company": "Salesforce",
-  "location": "India · Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Hyderabad",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-11-19T10:37:35Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108",
-  "summary": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "cabd30249693",
