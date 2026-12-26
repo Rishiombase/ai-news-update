@@ -70,6 +70,20 @@ def build(articles: dict[str, dict], state: dict, now: datetime) -> None:
     _write(config.SITE_DATA_DIR / "papers.json", {"generated": to_utc_iso(now),
                                                   "papers": [compact(p) for p in recent_papers]})
 
+    all_news_items = [
+        {**compact(a, now, article_buzz), "focus": a.get("focus", "tech")}
+        for a in sorted(articles.values(), key=lambda x: x["published"], reverse=True)
+        if parse_iso(a["published"]) >= cutoff and a["kind"] == "news"
+    ] + [
+        {**compact(p, now, article_buzz), "focus": "tech"}
+        for p in recent_papers[:150]
+    ]
+    all_news_items.sort(key=lambda x: x["date"], reverse=True)
+    _write(config.SITE_DATA_DIR / "all_news.json", {
+        "generated": to_utc_iso(now),
+        "articles": all_news_items,
+    })
+
     # Monthly archives (news only; papers are too numerous to be useful in a month list).
     months = Counter(a["published"][:7] for a in news)
     for month in months:

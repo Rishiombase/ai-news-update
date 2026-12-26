@@ -70,7 +70,7 @@ async function route() {
   document.querySelectorAll(".nav a").forEach((a) => {
     if (a.dataset.route === name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
-  const views = { latest: LatestView, research: ResearchView, repos: ReposView, buzz: BuzzView, skills: SkillsView, jobs: JobsPortalView, newsletters: NewslettersView, sources: SourcesView, about: AboutView };
+  const views = { all: AllNewsView, latest: LatestView, research: ResearchView, repos: ReposView, buzz: BuzzView, skills: SkillsView, jobs: JobsPortalView, newsletters: NewslettersView, sources: SourcesView, about: AboutView };
   const View = views[name];
   try {
     if (!View) { main.innerHTML = `<div class="empty">This page does not exist. <a href="#/">See the latest stories</a>.</div>`; return; }
@@ -110,7 +110,11 @@ function thumb(a, cls = "") {
 const BUZZ_PLAT = { hn: ["Hacker News", "points"], lobsters: ["Lobsters", "votes"], devto: ["dev.to", "reactions"], mastodon: ["Mastodon", "engagement"], youtube: ["YouTube", "views"] };
 const buzzBadge = (b) => (b ? `<a class="buzz-badge" href="${esc(b.d)}" target="_blank" rel="noopener" title="Open the discussion">\u{1F525} ${kfmt(b.s)} ${BUZZ_PLAT[b.p][1]}${b.c ? ` &middot; ${kfmt(b.c)} comments` : ""} on ${esc(BUZZ_PLAT[b.p][0])}</a>` : "");
 const whyHTML = (a) => (a.why ? `<p class="why"><b>Why it matters</b> ${esc(a.why)} <span class="ai-tag" title="Written by an AI model from the article's own text. Check the source for details.">AI</span></p>` : "");
-const tagsHTML = (a) => (a.tags?.length ? `<span class="tags">${a.tags.map((t) => `<span class="tag" data-tag="${esc(t)}">${esc(t)}</span>`).join("")}</span>` : "");
+const tagsHTML = (a) => {
+  const list = [...(a.tags || [])];
+  if (a.focus === "off" && !list.includes("Industry & Policy")) list.unshift("Industry & Policy");
+  return list.length ? `<span class="tags">${list.map((t) => `<span class="tag" data-tag="${esc(t)}">${esc(t)}</span>`).join("")}</span>` : "";
+};
 function catStyle(id) { const c = cat(id); return c ? `--cat:${c.color}` : ""; }
 function storyHTML(a) {
   const c = cat(a.cats[0]);
@@ -137,6 +141,111 @@ main.addEventListener("click", (e) => {
     cov.setAttribute("aria-expanded", String(!open)); list.hidden = open;
   }
 });
+
+// ------------------------------------------------------------------ All Around AI News
+const AllNewsView = {
+  async mount(params) {
+    const data = await getJSON("all_news.json");
+    store.allNews = indexArticles(data.articles || []);
+    store.allNewsGenerated = data.generated;
+
+    const cats = store.meta.categories || [];
+    main.innerHTML = `
+      <header class="page-head">
+        <span class="jobs-eyebrow">All-in-One Feed &middot; Updated ${esc(relTime(data.generated))} (${esc(fmtDate(data.generated))})</span>
+        <h1>All Around AI News</h1>
+        <p>Every AI update in one feed: product launches, research papers, open-source releases, funding &amp; M&amp;A, policy &amp; regulation, and industry moves.</p>
+      </header>
+      <div class="repo-tools jobs-tools">
+        <label class="search"><span class="visually-hidden">Search all AI news</span>${searchIcon}
+          <input id="allq" type="search" placeholder="Search all AI news, funding, policy, models, companies..." autocomplete="off"></label>
+        <div class="chips" role="group" aria-label="News type">
+          <button type="button" data-allkind="all">All</button>
+          <button type="button" data-allkind="tech">Tech &amp; Releases</button>
+          <button type="button" data-allkind="industry">Business, Funding &amp; Policy</button>
+          <button type="button" data-allkind="paper">Research Papers</button>
+        </div>
+        <label class="sortbox"><span class="visually-hidden">Category</span><select class="select" id="allcat">
+          <option value="">All categories</option>
+          ${cats.map((c) => `<option value="${esc(c.id)}">${esc(c.name)}</option>`).join("")}
+        </select></label>
+        <div class="seg" role="group" aria-label="Sort stories">
+          <button type="button" data-allsort="latest">Latest</button><button type="button" data-allsort="top">Most important</button>
+        </div>
+      </div>
+      <p class="result-line" id="allresult" aria-live="polite"></p>
+      <section class="feed" id="allfeed" aria-label="All Around AI News feed"></section>`;
+
+    const q = main.querySelector("#allq");
+    let tm;
+    q.addEventListener("input", () => { clearTimeout(tm); tm = setTimeout(() => this.set({ q: q.value.trim() }), 160); });
+    main.querySelector("#allcat").addEventListener("change", (e) => this.set({ cat: e.target.value }, true));
+    main.addEventListener("click", (e) => {
+      if (current?.name !== "all") return;
+      const k = e.target.closest("[data-allkind]");
+      if (k) { this.set({ kind: k.dataset.allkind }, true); return; }
+      const s = e.target.closest("[data-allsort]");
+      if (s) { this.set({ sort: s.dataset.allsort }, true); return; }
+      const c = e.target.closest("[data-cat]");
+      if (c) { this.set({ cat: this.params.cat === c.dataset.cat ? "" : c.dataset.cat }, true); return; }
+      if (e.target.closest("#allmore")) { this.shown += PAGE; this.renderFeed(); return; }
+      if (e.target.closest("[data-allreset]")) { q.value = ""; this.set({ q: "", kind: "all", cat: "" }, true); }
+    });
+    await this.update(params);
+  },
+  set(patch, push = false) {
+    this.params = { ...this.params, ...patch };
+    setParams("/all", this.params, { push });
+    this.update(this.params);
+  },
+  update(params) {
+    this.params = { kind: "all", cat: "", sort: "latest", q: "", ...params };
+    const p = this.params;
+    const kind = ["all", "tech", "industry", "paper"].includes(p.kind) ? p.kind : "all";
+    const sort = p.sort === "top" ? "top" : "latest";
+
+    const qInput = main.querySelector("#allq");
+    if (qInput && qInput.value.trim() !== (p.q || "")) qInput.value = p.q || "";
+    const catSel = main.querySelector("#allcat");
+    if (catSel) catSel.value = p.cat || "";
+    main.querySelectorAll("[data-allkind]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.allkind === kind)));
+    main.querySelectorAll("[data-allsort]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.allsort === sort)));
+
+    let list = store.allNews || [];
+    if (kind === "tech") list = list.filter((a) => a.kind === "news" && a.focus !== "off");
+    else if (kind === "industry") list = list.filter((a) => a.focus === "off");
+    else if (kind === "paper") list = list.filter((a) => a.kind === "paper");
+    if (p.cat) list = list.filter((a) => (a.cats || []).includes(p.cat));
+
+    const terms = fold(p.q || "").split(/\s+/).filter(Boolean);
+    if (terms.length) list = list.filter((a) => matches(a, terms));
+
+    list = [...list].sort(sort === "top" ? (a, b) => b.score - a.score || b.date.localeCompare(a.date) : (a, b) => b.date.localeCompare(a.date));
+    this.list = list;
+    this.shown = PAGE;
+
+    const filtered = kind !== "all" || p.cat || terms.length;
+    main.querySelector("#allresult").innerHTML = `${plural(list.length, "story", "stories")} across all AI news` +
+      (filtered ? ` <button type="button" data-allreset>Clear filters</button>` : "");
+    this.renderFeed();
+  },
+  renderFeed() {
+    const feed = main.querySelector("#allfeed");
+    if (!this.list.length) {
+      feed.innerHTML = `<div class="empty">No stories match these filters. <button class="btn" type="button" data-allreset>Clear filters</button></div>`;
+      return;
+    }
+    const byDate = (this.params.sort || "latest") === "latest";
+    let html = "", lastDay = "";
+    for (const a of this.list.slice(0, this.shown)) {
+      const d = dayLabel(a.date);
+      if (byDate && d !== lastDay) { html += `<h2 class="day">${esc(d)}</h2>`; lastDay = d; }
+      html += storyHTML(a);
+    }
+    if (this.shown < this.list.length) html += `<button class="more" id="allmore" type="button">Show more stories (${this.list.length - this.shown} remaining)</button>`;
+    feed.innerHTML = html;
+  },
+};
 
 // ------------------------------------------------------------------ Latest
 const LatestView = {
