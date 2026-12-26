@@ -6227,14 +6227,14 @@
    "github": "https://github.com/Enderfga/PixRenderer",
    "hf_url": "https://huggingface.co/papers/2612.41443",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41443.png",
-   "upvotes": 29
+   "upvotes": 30
   },
   "fetched": "2026-12-25T10:45:31Z",
   "focus": "tech",
   "id": "b9d01f8e96b6",
   "kind": "paper",
   "published": "2026-12-24T00:00:00Z",
-  "score": 53.4,
+  "score": 53.7,
   "source_id": "hf-papers",
   "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes.",
   "tags": [
@@ -6509,7 +6509,7 @@
    ],
    "hf_url": "https://huggingface.co/papers/2612.41368",
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41368.png",
-   "upvotes": 32
+   "upvotes": 33
   },
   "fetched": "2026-12-25T10:45:31Z",
   "focus": "tech",

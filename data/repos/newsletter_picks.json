@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-26T15:40:11Z",
+  "as_of": "2026-12-26T17:44:19Z",
   "gems": [
    {
     "created": "2026-11-24T02:39:01Z",
@@ -569,7 +569,7 @@
     "permissive": true,
     "pushed": "2026-12-25T09:12:54Z",
     "quickstart": "brew install gradiated/tap/grad",
-    "reason": "Small but healthy: updated yesterday, release v0.10.0, about 1,711 new stars a month, MIT license",
+    "reason": "Small but healthy: updated yesterday, release v0.10.0, about 1,707 new stars a month, MIT license",
     "release": {
      "date": "2026-12-24T15:19:45Z",
      "tag": "v0.10.0"
@@ -587,7 +587,7 @@
     "uses": [
      "Fine-tuning"
     ],
-    "week": 399,
+    "week": 398,
     "why": null
    }
   ],
@@ -891,7 +891,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-26T15:40:11Z",
+  "as_of": "2026-12-26T17:44:19Z",
   "gems": [
    {
     "created": "2026-11-24T02:39:01Z",
@@ -1017,7 +1017,7 @@
     "permissive": true,
     "pushed": "2026-12-25T09:12:54Z",
     "quickstart": "brew install gradiated/tap/grad",
-    "reason": "Small but healthy: updated yesterday, release v0.10.0, about 1,711 new stars a month, MIT license",
+    "reason": "Small but healthy: updated yesterday, release v0.10.0, about 1,707 new stars a month, MIT license",
     "release": {
      "date": "2026-12-24T15:19:45Z",
      "tag": "v0.10.0"
@@ -1035,7 +1035,7 @@
     "uses": [
      "Fine-tuning"
     ],
-    "week": 399,
+    "week": 398,
     "why": null
    }
   ],
