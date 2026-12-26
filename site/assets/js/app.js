@@ -987,7 +987,7 @@ const SKILL_STATUS_LABEL = {
 
 const SkillsView = {
   async mount(params) {
-    if (!store.skills) store.skills = await getJSON("skills.json");
+    store.skills = await getJSON("skills.json");
     const j = store.skills;
     const skillMap = new Map(j.skills.map((s) => [s.id, s]));
     this.skillMap = skillMap;
@@ -1041,11 +1041,27 @@ const SkillsView = {
         </div>
       </section>` : "";
 
+    const lm = j.live_market || {};
+    const liveMarketHTML = lm.jobs_total ? `
+      <section class="box jobs-live" aria-label="Live job market snapshot">
+        <div class="jobs-live__head">
+          <span class="box-h">LIVE JOB MARKET SNAPSHOT</span>
+          <span>${lm.jobs_total.toLocaleString("en-GB")} active AI &amp; Data openings (${lm.jobs_remote} Remote &middot; ${lm.jobs_india} India &middot; ${lm.jobs_7d} new in 7d &middot; ${lm.companies} companies) &middot; Synced ${esc(relTime(lm.jobs_last_fetch || j.generated))} (<a href="#/jobs" class="jobs-dlink" style="font-size:inherit">View jobs &rarr;</a>)</span>
+        </div>
+        <div class="jobs-sigs">
+          ${(lm.top_job_skills || []).map((sk) => `<a class="jobs-sig" href="#/jobs?q=${encodeURIComponent(sk.name.split("/")[0].trim())}" title="Browse live jobs requiring ${esc(sk.name)}">
+            <span class="jobs-sig__name">${esc(sk.name)}</span>
+            <span class="jobs-sig__meta">${sk.count} live jobs (${sk.pct}% of market)</span>
+          </a>`).join("")}
+        </div>
+      </section>` : "";
+
     const fieldCount = new Set((j.career_mapping || []).map((m) => m.field)).size;
+    const jobsSyncMeta = lm.jobs_last_fetch ? ` · Jobs synced ${esc(relTime(lm.jobs_last_fetch))}` : "";
 
     main.innerHTML = `
       <header class="page-head">
-        <span class="jobs-eyebrow">${esc(j.report_period)} &middot; ${esc(j.week_label || "")} &middot; Updated ${esc(fmtDate(j.generated))}</span>
+        <span class="jobs-eyebrow">${esc(j.report_period)} &middot; ${esc(j.week_label || "")} &middot; Updated ${esc(relTime(j.generated))} (${esc(fmtDate(j.generated))})${jobsSyncMeta}</span>
         <h1>Skills Analytics &amp; Market Intelligence</h1>
         <p>Visual dashboard and deep career analytics for IT, Data, and AI: rising vs. declining skills, market shifts, experience-to-package ladders, and portfolio readiness. <a href="#/jobs" class="jobs-dlink" style="font-size:inherit">Browse live Remote &amp; India jobs &rarr;</a></p>
       </header>
@@ -1083,6 +1099,8 @@ const SkillsView = {
         </div>
         <div class="jobs-sigs">${sigs}</div>
       </section>
+
+      ${liveMarketHTML}
 
       <div class="repo-tabs" role="tablist" id="jtabs">
         <button type="button" role="tab" data-jtab="mapping" aria-selected="true">Data &amp; AI Career Mapping <span class="count">${fieldCount} fields</span></button>
@@ -1445,7 +1463,7 @@ const SkillsView = {
     return `<article class="box jobs-role jobs-role--${esc(r.tier)}">
       <div class="jobs-role__top">
         <div>
-          <span class="jobs-track">${esc(r.track)} &middot; ${esc(JOB_TIER_LABEL[r.tier] || r.tier)}</span>
+          <span class="jobs-track">${esc(r.track)} &middot; ${esc(JOB_TIER_LABEL[r.tier] || r.tier)}${r.live_jobs ? ` &middot; ${r.live_jobs} live jobs` : ""}</span>
           <h3 class="jobs-role__title">${esc(r.title)}</h3>
           ${r.seniority ? `<span class="jobs-seniority">${esc(r.seniority)}</span>` : ""}
         </div>
@@ -1513,6 +1531,7 @@ const SkillsView = {
           <strong class="jobs-tscore">${s.demand_score}/100</strong>
           <div class="jobs-meter jobs-meter--sm"><div class="jobs-meter__fill jobs-meter__fill--${s.status === "declining" ? "declining" : s.demand_score >= 90 ? "very-high" : "rising"}" style="width:${s.demand_score}%"></div></div>
           <span class="jobs-ttrend ${cls}">${esc(s.trend_note)}</span>
+          ${s.live_note ? `<div class="jobs-tcat">${esc(s.live_note)}</div>` : ""}
         </td>
         <td class="jobs-tproof">${esc(s.portfolio_task)}</td>
         <td class="num"><button type="button" class="jobs-check-btn" data-toggle-skill="${esc(s.id)}" aria-pressed="${has}">${has ? "&#10003; Added" : "+ Add"}</button></td>
@@ -1530,6 +1549,7 @@ const SkillsView = {
         </div>
         <h3>${esc(s.name)}</h3>
         <div class="jobs-meter jobs-meter--sm"><div class="jobs-meter__fill jobs-meter__fill--${s.status === "declining" ? "declining" : s.demand_score >= 90 ? "very-high" : "rising"}" style="width:${s.demand_score}%"></div></div>
+        ${s.live_note ? `<p class="jobs-tcat">${esc(s.live_note)}</p>` : ""}
         <p>${esc(s.why)}</p>
         <div class="jobs-ttools">${s.tools.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
         <div class="jobs-proof"><strong>Portfolio task:</strong> ${esc(s.portfolio_task)}</div>

@@ -11,9 +11,10 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from datetime import datetime, timedelta
 
-from . import config
+from . import config, job_listings
 from .textutil import parse_iso, to_utc_iso
 
 THEMES_FILE = config.DATA_DIR / "repos" / "themes.json"
@@ -1709,24 +1710,206 @@ def _enrich_mapping(rows: list[dict]) -> list[dict]:
     return [{**r, "in_range": _parse_in_range(r["pkg_in"]), "us_range": _parse_us_range(r["pkg_us"])} for r in rows]
 
 
-def site_payload(articles: dict[str, dict], now: datetime, repo_themes: dict | None = None) -> dict:
+_SKILL_SIGNAL_PATTERNS: dict[str, str] = {
+    "agent-orchestration": r"\b(agents?|agentic|langgraph|crewai|autogen|multi[- ]agent|orchestration)\b",
+    "mcp-tool-use": r"\b(mcp|model context protocol|tool use|function calling|tool calling)\b",
+    "automated-evals": r"\b(evals?|evaluation|promptfoo|deepeval|ragas|braintrust|regression test|llm[- ]as[- ]judge)\b",
+    "context-engineering": r"\b(context engineering|prompt caching|structured outputs?|memory|compaction|pydantic|zod)\b",
+    "hybrid-rag": r"\b(rag|retrieval|qdrant|pgvector|weaviate|pinecone|bm25|rerank|vector db|embeddings?)\b",
+    "python-ts-systems": r"\b(python|typescript|fastapi|asyncio|websockets?|sse)\b",
+    "observability-tracing": r"\b(observability|tracing|langfuse|arize|phoenix|opentelemetry|langsmith|helicone|telemetry)\b",
+    "agentops-replay": r"\b(agentops|temporal|circuit breaker|replay|opentelemetry)\b",
+    "inference-serving": r"\b(vllm|sglang|tensorrt|litellm|bentoml|inference|serving|kv[- ]cache)\b",
+    "mlops-pipelines": r"\b(mlops|llmops|mlflow|kubeflow|flyte|ray|feast|weights & biases|wandb|ci/cd)\b",
+    "enterprise-integration": r"\b(oauth|oidc|rbac|abac|kafka|api gateway|enterprise integration|audit trail)\b",
+    "ai-governance-compliance": r"\b(governance|eu ai act|nist|iso\s*42001|compliance|responsible ai|model card)\b",
+    "sandboxing-security": r"\b(sandbox|gvisor|e2b|nemo guardrails|lakera|prompt injection|zero[- ]trust|secops)\b",
+    "guardrails-safety": r"\b(guardrails?|pii|redaction|llama guard|safety|hallucinat)\b",
+    "ocr-doc-parsing": r"\b(ocr|docling|marker|paddleocr|unstructured|document parsing|pdf)\b",
+    "k8s-cloud-infra": r"\b(kubernetes|k8s|docker|terraform|aws|gcp|azure|bedrock|vertex)\b",
+    "critical-validation": r"\b(static analysis|code review|security audit|verification|testing)\b",
+    "quantization-local": r"\b(quantization|llama\.cpp|ollama|gguf|awq|fp8|mlx|on[- ]device)\b",
+    "post-training-rl": r"\b(fine[- ]tun|lora|qlora|distill|rlhf|grpo|dpo|unsloth|trl|axolotl|verl)\b",
+    "research-training-math": r"\b(pytorch|jax|fsdp|megatron|triton|cuda|scaling laws|pre[- ]training)\b",
+    "multimodal-voice-vision": r"\b(multimodal|voice|speech|tts|stt|asr|livekit|whisper|vlm|vision[- ]language)\b",
+    "red-teaming": r"\b(red[- ]team|garak|pyrit|mitre atlas|owasp|adversarial)\b",
+    "system-design-roi": r"\b(system design|unit economics|build[- ]vs[- ]buy|tco|finops|latency budget)\b",
+    "isolated-prompting": r"\b(prompt engineer|prompt tweaking)\b",
+    "naive-rag-wrappers": r"\b(naive rag|chunk and stuff)\b",
+    "syntax-only-coding": r"\b(boilerplate|crud)\b",
+}
+_COMPILED_SKILL_SIGNALS = {k: re.compile(v, re.I) for k, v in _SKILL_SIGNAL_PATTERNS.items()}
+
+
+def _build_live_market(
+    articles: dict[str, dict],
+    now: datetime,
+    job_items: list[dict],
+    live_signals: dict,
+) -> tuple[dict, list[dict], list[dict], list[dict]]:
+    """Compute live job/news counts and market-adjusted scores for skills, roles, and KPIs."""
+    cut_30d = now - timedelta(days=30)
+    cut_7d = now - timedelta(days=7)
+
+    article_texts = [
+        f"{a.get('title', '')} {a.get('summary', '')[:260]}"
+        for a in articles.values()
+        if parse_iso(a["published"]) >= cut_30d
+    ]
+    job_texts = [
+        f"{j.get('title', '')} {j.get('field', '')} {' '.join(j.get('skills', []))} {' '.join(j.get('tags', []))}"
+        for j in job_items
+    ]
+
+    skill_job_counts: dict[str, int] = {}
+    skill_news_counts: dict[str, int] = {}
+    for sid, pat in _COMPILED_SKILL_SIGNALS.items():
+        skill_job_counts[sid] = sum(1 for txt in job_texts if pat.search(txt))
+        skill_news_counts[sid] = sum(1 for txt in article_texts if pat.search(txt))
+
+    total_jobs = len(job_items)
+    live_skills: list[dict] = []
+    for s in SKILLS:
+        sid = s["id"]
+        j_cnt = skill_job_counts.get(sid, 0)
+        n_cnt = skill_news_counts.get(sid, 0)
+        base = int(s["demand_score"])
+        if s["status"] == "declining":
+            adj = max(15, min(35, base + (1 if j_cnt > 5 else 0)))
+        else:
+            job_boost = min(4, round((j_cnt / max(1, total_jobs)) * 18)) if total_jobs else 0
+            news_boost = min(3, n_cnt // 10)
+            cold_penalty = -2 if (total_jobs >= 50 and j_cnt == 0 and n_cnt < 3) else 0
+            adj = max(20, min(99, base + job_boost + news_boost + cold_penalty))
+
+        parts = []
+        if j_cnt:
+            parts.append(f"{j_cnt} live jobs")
+        if n_cnt:
+            parts.append(f"{n_cnt} stories (30d)")
+        live_note = " · ".join(parts) if parts else "Benchmark tracked"
+
+        live_skills.append({
+            **s,
+            "base_score": base,
+            "demand_score": adj,
+            "live_jobs": j_cnt,
+            "live_news_30d": n_cnt,
+            "live_note": live_note,
+        })
+
+    # Enrich roles with live job matches from their must-have skills & title/category keywords
+    skill_by_id = {s["id"]: s for s in live_skills}
+    live_roles: list[dict] = []
+    for r in ROLES:
+        title_pat = re.compile(re.escape(r["title"].split("(")[0].split("/")[0].strip()), re.I)
+        direct_hits = sum(1 for txt in job_texts if title_pat.search(txt))
+        must_hits = max((skill_job_counts.get(sid, 0) for sid in r.get("must_have", [])), default=0)
+        role_jobs = direct_hits if direct_hits >= 3 else must_hits
+        base_r = int(r["demand_score"])
+        adj_r = base_r if r["tier"] == "declining" else max(25, min(99, base_r + (2 if role_jobs >= 20 else 0)))
+        live_roles.append({
+            **r,
+            "demand_score": adj_r,
+            "live_jobs": role_jobs,
+        })
+
+    # Live job market summary
+    remote_n = sum(1 for x in job_items if x.get("is_remote"))
+    india_n = sum(1 for x in job_items if x.get("region") == "india")
+    jobs_7d = sum(1 for x in job_items if parse_iso(x["posted"]) >= cut_7d)
+    companies_n = len({x.get("company", "") for x in job_items if x.get("company")})
+    field_counts = Counter(x.get("field", "Other") for x in job_items)
+    raw_skill_counts = Counter(sk for x in job_items for sk in x.get("skills", []))
+    jobs_state = job_listings.load_state()
+
+    live_market = {
+        "jobs_total": total_jobs,
+        "jobs_remote": remote_n,
+        "jobs_india": india_n,
+        "jobs_7d": jobs_7d,
+        "companies": companies_n,
+        "jobs_last_fetch": jobs_state.get("last_fetch") or to_utc_iso(now),
+        "top_fields": [{"field": f, "count": c} for f, c in field_counts.most_common(6)],
+        "top_job_skills": [
+            {"name": name, "count": c, "pct": round((c / max(1, total_jobs)) * 100)}
+            for name, c in raw_skill_counts.most_common(10)
+        ],
+    }
+
+    # Live KPIs
+    top_live_skill = max(
+        (s for s in live_skills if s["status"] != "declining"),
+        key=lambda s: (s["live_jobs"], s["live_news_30d"], s["demand_score"]),
+        default=None,
+    )
+    sig_items = live_signals.get("items", [])
+    total_sig_30d = sum(x.get("mentions_30d", 0) for x in sig_items)
+    top_sig = sig_items[0] if sig_items else None
+
+    live_kpis = [
+        {
+            "label": "Live AI & Data Roles Open",
+            "value": f"{total_jobs:,}" if total_jobs else "260+",
+            "detail": (
+                f"{remote_n} Remote (India-eligible) · {india_n} India · {jobs_7d} new in 7d across {companies_n} companies"
+                if total_jobs
+                else "Active Remote & India AI/Data roles tracked across Greenhouse, Ashby & remote boards"
+            ),
+        },
+        {
+            "label": "Top Live Hiring Skill",
+            "value": top_live_skill["name"].split("(")[0].split("&")[0].strip() if top_live_skill else "Agentic AI",
+            "detail": (
+                f"{top_live_skill['live_jobs']} open jobs · {top_live_skill['live_news_30d']} news/paper mentions (30d)"
+                if top_live_skill and (top_live_skill["live_jobs"] or top_live_skill["live_news_30d"])
+                else "Highest demand across production AI engineering roles"
+            ),
+        },
+        {
+            "label": "30d Ecosystem Velocity",
+            "value": f"{total_sig_30d:,} stories" if total_sig_30d else "+260% YoY",
+            "detail": (
+                f"Led by {top_sig['label']} ({top_sig['mentions_30d']} stories, repo heat {round(top_sig['repo_heat'])})"
+                if top_sig
+                else "Agentic AI, AgentOps & AI Governance lead enterprise hiring velocity"
+            ),
+        },
+        KPIS[0],  # AI Skill Wage Premium (+55–62%)
+    ]
+    return live_market, live_kpis, live_roles, live_skills
+
+
+def site_payload(
+    articles: dict[str, dict],
+    now: datetime,
+    repo_themes: dict | None = None,
+    job_items: list[dict] | None = None,
+) -> dict:
     """Build the JSON payload consumed by the Skills and Jobs frontend tab."""
+    if job_items is None:
+        job_items = job_listings.load_items()
     iso_year, iso_week, _ = now.isocalendar()
+    live_signals = compute_live_signals(articles, now, repo_themes)
+    live_market, live_kpis, live_roles, live_skills = _build_live_market(
+        articles, now, job_items, live_signals
+    )
     return {
         "generated": to_utc_iso(now),
         "report_period": f"Q{((now.month - 1) // 3) + 1} {now.year} Market & Ecosystem Report",
         "week_label": f"{iso_year}-W{iso_week:02d}",
-        "kpis": KPIS,
-        "live_signals": compute_live_signals(articles, now, repo_themes),
+        "kpis": live_kpis,
+        "live_market": live_market,
+        "live_signals": live_signals,
         "it_market_shift": IT_MARKET_SHIFT,
         "career_mapping": _enrich_mapping(CAREER_MAPPING),
         "role_categories": ROLE_CATEGORIES,
-        "roles": ROLES,
-        "skills": SKILLS,
+        "roles": live_roles,
+        "skills": live_skills,
         "portfolios": PORTFOLIOS,
         "methodology": (
-            "Ratings (0–100), market shift summaries, and India/US experience-to-package bands synthesize 2025–2026 "
-            "IT & AI labor reports (WEF Future of Jobs, PwC AI Jobs Barometer, Coursera Global Skills, Lightcast, Levels.fyi, "
-            "and India GCC/product engineering benchmarks) combined with live 30-day velocity from our news archive and GitHub repo tracker."
+            "Ratings (0–100), market shift summaries, and India/US experience-to-package bands combine 2025–2026 "
+            "IT & AI labor benchmarks (WEF Future of Jobs, PwC AI Jobs Barometer, Levels.fyi) with live job-posting "
+            "demand from active Remote & India openings, 30-day news/paper velocity, and GitHub repo tracker heat."
         ),
     }

@@ -374,6 +374,44 @@ def test_jobs_payload_structure_and_live_signals():
     assert signals["agents-mcp"]["mentions_30d"] >= 2
     assert signals["agents-mcp"]["repo_heat"] == 700.0
 
+    sample_jobs = [
+        {
+            "title": "Senior Agentic AI Engineer (LangGraph, MCP)",
+            "company": "Acme AI",
+            "field": "Agentic & Applied AI",
+            "region": "remote",
+            "is_remote": True,
+            "posted": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "skills": ["Python", "LLM / Agents", "MCP"],
+            "tags": ["LangGraph", "MCP"],
+        },
+        {
+            "title": "AI Evals & Guardrails Engineer",
+            "company": "Beta Labs",
+            "field": "AI Security, Evals & Governance",
+            "region": "india",
+            "is_remote": False,
+            "posted": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "skills": ["Python", "Evals / Safety"],
+            "tags": ["Promptfoo"],
+        },
+    ]
+    live_payload = jobs.site_payload(
+        sample_articles,
+        NOW,
+        repo_themes={"2026-11-12": {"ai-agents": 500.0, "mcp": 200.0}},
+        job_items=sample_jobs,
+    )
+    assert live_payload["live_market"]["jobs_total"] == 2
+    assert live_payload["live_market"]["jobs_remote"] == 1
+    assert live_payload["live_market"]["jobs_india"] == 1
+    assert live_payload["live_market"]["companies"] == 2
+    assert live_payload["kpis"][0]["value"] == "2"
+    skills_by_id = {s["id"]: s for s in live_payload["skills"]}
+    assert skills_by_id["mcp-tool-use"]["live_jobs"] == 1
+    assert skills_by_id["automated-evals"]["live_jobs"] == 1
+    assert "live jobs" in skills_by_id["mcp-tool-use"]["live_note"]
+
 
 def test_job_listings_salary_region_and_relevance():
     from pipeline import job_listings as jl
