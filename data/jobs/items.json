@@ -18,29 +18,6 @@
   "skills": []
  },
  {
-  "id": "c6f5bd7d2a3e",
-  "title": "AI Platform Architect (Teradyne, India) (Remote, India, IN)",
-  "company": "Teradyne",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-27T08:33:34Z",
-  "url": "https://himalayas.app/companies/teradyne/jobs/ai-platform-architect-teradyne-india-remote-india-in?utm_source=api",
-  "summary": "Job Title: AI Platform Architect Reports to: Enterprise AI Architect Our Purpose TERADYNE, where experience meets innovation and driving excellence in every connection.",
-  "skills": [
-   "LLM / Agents",
-   "MCP",
-   "dbt / Snowflake",
-   "AWS / GCP / Azure"
-  ]
- },
- {
   "id": "3d966a6e8e8d",
   "title": "Machine Learning Engineer I",
   "company": "Clear Demand",
@@ -199,6 +176,24 @@
   ]
  },
  {
+  "id": "26debe02109d",
+  "title": "Sales Compensation Associate Analyst +AI",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-24T19:51:59Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
+  "summary": "Sales Compensation Associate Analyst +AI at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "25d07b1ef6a9",
   "title": "Senior Data Engineer (AI & LLM Solutions)",
   "company": "Architecture in Motion",
@@ -280,42 +275,6 @@
   "skills": [
    "LLM / Agents"
   ]
- },
- {
-  "id": "c0d473c016fa",
-  "title": "Senior Partner Solutions Architect",
-  "company": "Elastic",
-  "location": "Bangalore, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bangalore, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-24T17:02:44Z",
-  "url": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083",
-  "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people.",
-  "skills": []
- },
- {
-  "id": "26debe02109d",
-  "title": "Sales Compensation Associate Analyst +AI",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-24T13:34:34Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
-  "summary": "Sales Compensation Associate Analyst +AI at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "893742dfc682",
@@ -641,6 +600,24 @@
   "skills": []
  },
  {
+  "id": "e31d1e2f7975",
+  "title": "AI/ML Technical Architect/Senior Technical Architect",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-22T19:51:59Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "547293d69c59",
   "title": "Enterprise Applications Developer, Enterprise AI",
   "company": "GitLab",
@@ -698,20 +675,20 @@
   ]
  },
  {
-  "id": "906e60c04faf",
+  "id": "b11d9c8e6220",
   "title": "Senior Solutions Architect",
   "company": "MongoDB",
-  "location": "Bengaluru",
+  "location": "Mumbai",
   "region": "india",
   "is_remote": false,
-  "work_mode": "India · Bengaluru",
+  "work_mode": "India · Mumbai",
   "field": "AI Architecture & Solutions",
   "salary": "",
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-22T14:28:14Z",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8484559",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8476006",
   "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs…",
   "skills": [
    "Python",
@@ -719,7 +696,7 @@
   ]
  },
  {
-  "id": "3e3842fe3ea1",
+  "id": "c6859aa580d5",
   "title": "Solutions Architect",
   "company": "MongoDB",
   "location": "Bengaluru",
@@ -732,7 +709,7 @@
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-22T14:28:14Z",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8484523",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8432658",
   "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs…",
   "skills": [
    "Python",
@@ -756,44 +733,6 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304154",
   "summary": "MongoDB is looking for an outstanding person to join our newly created Field Engineering team and take on a key role in our extended R&D organization.",
   "skills": []
- },
- {
-  "id": "e31d1e2f7975",
-  "title": "AI/ML Technical Architect/Senior Technical Architect",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-22T13:34:34Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "9e7d0c60ce3a",
-  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "AI Research & Fine-Tuning",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-22T13:34:34Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": [
-   "LLM / Agents"
-  ]
  },
  {
   "id": "0942b1a7a156",
@@ -1081,27 +1020,6 @@
   ]
  },
  {
-  "id": "a2e65dcd48e5",
-  "title": "Senior Solutions Architect (Lakebase)",
-  "company": "Databricks",
-  "location": "Mumbai, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Mumbai, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-21T08:53:10Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8568023002",
-  "summary": "FEQ327R245. Mission .",
-  "skills": [
-   "Spark / Databricks",
-   "Evals / Safety"
-  ]
- },
- {
   "id": "981ef1666c18",
   "title": "Staff Forward Deployed Engineer",
   "company": "Databricks",
@@ -1316,7 +1234,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-18T13:34:34Z",
+  "posted": "2026-12-18T19:51:59Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
   "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
@@ -4222,7 +4140,7 @@
   "skills": []
  },
  {
-  "id": "cdb6ad32bf24",
+  "id": "5fcedbeb6105",
   "title": "Forward Deployed Architect II",
   "company": "HighRadius",
   "location": "Hyderabad, Telangana, India",
@@ -4235,8 +4153,8 @@
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-11-26T05:01:47Z",
-  "url": "https://www.highradius.com/about/careers-list/?gh_jid=7807744003",
-  "summary": "Forward Deployed Architect (Autonomous Finance) . Job Summary . About HighRadius: HighRadius guarantees Value Creation for the Office of the CFO with a single Agentic AI platform.",
+  "url": "https://www.highradius.com/about/careers-list/?gh_jid=7811494003",
+  "summary": "About Us . HighRadius provides a single Agentic AI platform for the Office of the CFO.",
   "skills": [
    "LLM / Agents"
   ]
@@ -4322,6 +4240,42 @@
   ]
  },
  {
+  "id": "8dbfbf3abd47",
+  "title": "Solution Architect - Slack exp mandatory",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-11-22T19:51:59Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
+  "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "668484d53577",
+  "title": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences",
+  "company": "Salesforce",
+  "location": "India · Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Hyderabad",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-11-22T19:51:59Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108",
+  "summary": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "483fa369f197",
   "title": "Lead Data Scientist",
   "company": "DemandMatrix",
@@ -4381,42 +4335,6 @@
    "RAG",
    "MCP"
   ]
- },
- {
-  "id": "8dbfbf3abd47",
-  "title": "Solution Architect - Slack exp mandatory",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-11-22T13:34:34Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
-  "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "668484d53577",
-  "title": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences",
-  "company": "Salesforce",
-  "location": "India · Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Hyderabad",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-11-22T13:34:34Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108",
-  "summary": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "834bf6442850",
