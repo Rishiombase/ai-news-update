@@ -1,5 +1,46 @@
 [
  {
+  "id": "0d6e3edf3498",
+  "title": "Machine Learning Engineer - Internship",
+  "company": "Clear Demand",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-27T09:09:37Z",
+  "url": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-internship?utm_source=api",
+  "summary": "Job Summary: We're looking for a Machine Learning Engineer to join our dynamic team.",
+  "skills": []
+ },
+ {
+  "id": "c6f5bd7d2a3e",
+  "title": "AI Platform Architect (Teradyne, India) (Remote, India, IN)",
+  "company": "Teradyne",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-27T08:33:34Z",
+  "url": "https://himalayas.app/companies/teradyne/jobs/ai-platform-architect-teradyne-india-remote-india-in?utm_source=api",
+  "summary": "Job Title: AI Platform Architect Reports to: Enterprise AI Architect Our Purpose TERADYNE, where experience meets innovation and driving excellence in every connection.",
+  "skills": [
+   "LLM / Agents",
+   "MCP",
+   "dbt / Snowflake",
+   "AWS / GCP / Azure"
+  ]
+ },
+ {
   "id": "3d966a6e8e8d",
   "title": "Machine Learning Engineer I",
   "company": "Clear Demand",
@@ -138,24 +179,6 @@
   "skills": []
  },
  {
-  "id": "26debe02109d",
-  "title": "Sales Compensation Associate Analyst +AI",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-25T05:57:25Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
-  "summary": "Sales Compensation Associate Analyst +AI at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
   "id": "609c22a18600",
   "title": "Data Scientist - Time series and forecasting",
   "company": "Lingaro",
@@ -274,6 +297,24 @@
   "posted": "2026-12-24T17:02:44Z",
   "url": "https://jobs.elastic.co/jobs?gh_jid=8226083&gh_jid=8226083",
   "summary": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people.",
+  "skills": []
+ },
+ {
+  "id": "26debe02109d",
+  "title": "Sales Compensation Associate Analyst +AI",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-24T13:34:34Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
+  "summary": "Sales Compensation Associate Analyst +AI at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
  },
  {
@@ -561,44 +602,6 @@
   ]
  },
  {
-  "id": "e31d1e2f7975",
-  "title": "AI/ML Technical Architect/Senior Technical Architect",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-23T05:57:25Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "9e7d0c60ce3a",
-  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "AI Research & Fine-Tuning",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-23T05:57:25Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
   "id": "bbfb893dc81f",
   "title": "Senior AI Engineer",
   "company": "Refold AI",
@@ -753,6 +756,44 @@
   "url": "https://www.mongodb.com/careers/job/?gh_jid=8304154",
   "summary": "MongoDB is looking for an outstanding person to join our newly created Field Engineering team and take on a key role in our extended R&D organization.",
   "skills": []
+ },
+ {
+  "id": "e31d1e2f7975",
+  "title": "AI/ML Technical Architect/Senior Technical Architect",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-22T13:34:34Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "9e7d0c60ce3a",
+  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "AI Research & Fine-Tuning",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-22T13:34:34Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": [
+   "LLM / Agents"
+  ]
  },
  {
   "id": "0942b1a7a156",
@@ -1220,45 +1261,6 @@
   "skills": []
  },
  {
-  "id": "2148c05c04cb",
-  "title": "Product Management Director, AI SRE and Event Intelligence",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-19T05:57:25Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "7d2e7a3f55ab",
-  "title": "Developer Relations Manager - Robotics and Generative AI",
-  "company": "NVIDIA",
-  "location": "American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-18T21:24:08Z",
-  "url": "https://himalayas.app/companies/nvidia/jobs/developer-relations-manager-robotics-and-generative-ai?utm_source=api",
-  "summary": "At NVIDIA, we’re solving the world’s most ambitious problems with our groundbreaking developments in Artificial Intelligence, High-Performance Computing, and Visualization.",
-  "skills": [
-   "LLM / Agents",
-   "CUDA / GPU"
-  ]
- },
- {
   "id": "d8deb664ffe0",
   "title": "ML Engineer",
   "company": "IDT Corporation",
@@ -1300,6 +1302,24 @@
    "LLM / Agents",
    "MCP"
   ]
+ },
+ {
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-18T13:34:34Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
  },
  {
   "id": "20ec773e422d",
@@ -4375,7 +4395,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-22T05:57:25Z",
+  "posted": "2026-11-22T13:34:34Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -4393,7 +4413,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-22T05:57:25Z",
+  "posted": "2026-11-22T13:34:34Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108",
   "summary": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
   "skills": []
@@ -4619,26 +4639,6 @@
   "skills": []
  },
  {
-  "id": "a0f702e0a09c",
-  "title": "Data Engineer (FP&A)",
-  "company": "Urban Ridge Supplies",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T17:02:23Z",
-  "url": "https://himalayas.app/companies/urban-ridge-supplies/jobs/data-engineer-fp-a?utm_source=api",
-  "summary": "Job Title: ETL / Data Engineer (FP&A Focus) Location: Remote | Full-Time About the Role We’re looking for a Data Engineer / ETL Specialist with FP&A experience to design and manage data…",
-  "skills": [
-   "SQL"
-  ]
- },
- {
   "id": "f4a30821db0e",
   "title": "Senior AI Engineer (Python)",
   "company": "Miratech",
@@ -4859,6 +4859,28 @@
   "skills": [
    "Python",
    "dbt / Snowflake"
+  ]
+ },
+ {
+  "id": "8198169549d8",
+  "title": "Data Engineer",
+  "company": "OneForma",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-11-19T16:52:08Z",
+  "url": "https://himalayas.app/companies/oneforma/jobs/data-engineer?utm_source=api",
+  "summary": "About Centific At Centific, people are at the center of our culture.",
+  "skills": [
+   "Python",
+   "Spark / Databricks",
+   "AWS / GCP / Azure"
   ]
  },
  {
