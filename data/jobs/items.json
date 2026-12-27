@@ -1,5 +1,69 @@
 [
  {
+  "id": "3d966a6e8e8d",
+  "title": "Machine Learning Engineer I",
+  "company": "Clear Demand",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-27T04:58:12Z",
+  "url": "https://himalayas.app/companies/clear-demand/jobs/machine-learning-engineer-i?utm_source=api",
+  "summary": "Role Summary: This role is well-suited to a candidate with a strong foundation in data engineering, large-scale data processing, data quality, pipeline development, and ML data preparation.",
+  "skills": [
+   "Python",
+   "vLLM / Inference",
+   "Spark / Databricks",
+   "SQL",
+   "Evals / Safety"
+  ]
+ },
+ {
+  "id": "4f27e1f8c5bf",
+  "title": "Manager - FDE (Forward Deployed Engineering)",
+  "company": "Databricks",
+  "location": "Remote - India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Greenhouse",
+  "posted": "2026-12-27T04:12:51Z",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002",
+  "summary": "CSQ227R28 As a Manager (Forward Deployed Engineering) , you will hire & manage strong technical engineers and participate in technical and design discussions with regions and customers.",
+  "skills": [
+   "Spark / Databricks"
+  ]
+ },
+ {
+  "id": "6829cb910212",
+  "title": "Senior Data Scientist (Agentic Solutions)",
+  "company": "Netomi",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-26T21:31:10Z",
+  "url": "https://himalayas.app/companies/netomi/jobs/senior-data-scientist-agentic-solutions?utm_source=api",
+  "summary": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
   "id": "59bc113d2aa5",
   "title": "Agent Operations Engineer - Fully Remote | Upto $500/task Task based",
   "company": "Mercor",
@@ -20,21 +84,21 @@
   ]
  },
  {
-  "id": "ec35edc10489",
-  "title": "Associate Machine Learning Scientist",
-  "company": "Wadhwani AI",
-  "location": "India",
-  "region": "india",
+  "id": "d5fad5ca62ee",
+  "title": "Staff Machine Learning Scientist (R14406)",
+  "company": "Oportun",
+  "location": "Worldwide",
+  "region": "remote",
   "is_remote": true,
-  "work_mode": "India · Remote",
+  "work_mode": "Remote · Worldwide (India Eligible)",
   "field": "Agentic & Applied AI",
   "salary": "",
   "salary_usd": 0,
   "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-26T11:37:36Z",
-  "url": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api",
-  "summary": "SUMMARY An Associate Machine Learning (ML) Scientist at Wadhwani AI will build scientifically rigorous and robustly evaluated AI solutions that will be deployed in order to bring AI to the…",
+  "source": "RemoteOK",
+  "posted": "2026-12-26T00:00:21Z",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+  "summary": "Who We Are . Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
   "skills": []
  },
  {
@@ -86,7 +150,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-24T21:59:54Z",
+  "posted": "2026-12-25T05:57:25Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
   "summary": "Sales Compensation Associate Analyst +AI at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
@@ -497,6 +561,44 @@
   ]
  },
  {
+  "id": "e31d1e2f7975",
+  "title": "AI/ML Technical Architect/Senior Technical Architect",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-23T05:57:25Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "9e7d0c60ce3a",
+  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
+  "company": "Salesforce",
+  "location": "India · Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Bangalore",
+  "field": "AI Research & Fine-Tuning",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-23T05:57:25Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
+  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": [
+   "LLM / Agents"
+  ]
+ },
+ {
   "id": "bbfb893dc81f",
   "title": "Senior AI Engineer",
   "company": "Refold AI",
@@ -534,44 +636,6 @@
   "url": "https://himalayas.app/companies/wikimedia-foundation/jobs/data-scientist-ii-community-growth?utm_source=api",
   "summary": "Duration: Contract: 6-month contract, with potential for extension or conversion Summary The Community Growth team at the Wikimedia Foundation works to improve knowledge equity by…",
   "skills": []
- },
- {
-  "id": "e31d1e2f7975",
-  "title": "AI/ML Technical Architect/Senior Technical Architect",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-22T21:59:54Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "9e7d0c60ce3a",
-  "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-  "company": "Salesforce",
-  "location": "India · Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Bangalore",
-  "field": "AI Research & Fine-Tuning",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-22T21:59:54Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
-  "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
-  "skills": [
-   "LLM / Agents"
-  ]
  },
  {
   "id": "547293d69c59",
@@ -1018,26 +1082,6 @@
   ]
  },
  {
-  "id": "4f27e1f8c5bf",
-  "title": "Manager, FDE (Forward Deployed Engineering)",
-  "company": "Databricks",
-  "location": "Remote - India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-21T08:51:09Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002",
-  "summary": "CSQ227R28 As a Manager (Forward Deployed Engineering) , you will hire & manage Big Data Engineers / Architects and participate in technical and design discussions with regions and customers.",
-  "skills": [
-   "Spark / Databricks"
-  ]
- },
- {
   "id": "d6dbf1247664",
   "title": "Senior Manager - Technical Solutions (Big Data / AI)",
   "company": "Databricks",
@@ -1188,7 +1232,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-18T21:59:54Z",
+  "posted": "2026-12-19T05:57:25Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
   "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
@@ -1756,47 +1800,6 @@
   ]
  },
  {
-  "id": "20a86e1ea3dc",
-  "title": "AI Engineer, AI FDE",
-  "company": "Databricks",
-  "location": "Bengaluru, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-14T12:47:06Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
-  "summary": "CSQ326R35 . Mission .",
-  "skills": [
-   "LLM / Agents",
-   "Spark / Databricks"
-  ]
- },
- {
-  "id": "7d698e31fbda",
-  "title": "Evergreen - AI Engineer, AI FDE",
-  "company": "Databricks",
-  "location": "Mumbai, India",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · Mumbai, India",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Greenhouse",
-  "posted": "2026-12-14T03:29:27Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
-  "summary": "CSQ326R35 . AI Engineer - FDE (Forward Deployed Engineer) . Mission . The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks.",
-  "skills": [
-   "Spark / Databricks"
-  ]
- },
- {
   "id": "52b7f78bd23a",
   "title": "Senior Solution Architect",
   "company": "Koantek",
@@ -1875,24 +1878,6 @@
   "posted": "2026-12-13T03:19:01Z",
   "url": "https://himalayas.app/companies/saaf-finance/jobs/senior-data-engineer-4609520236?utm_source=api",
   "summary": "About This Role Saaf AI is building the future of mortgage lending by combining cutting-edge AI with robust data infrastructure.",
-  "skills": []
- },
- {
-  "id": "a6ad5f492e15",
-  "title": "Senior Claude AI Enablement and Architecture Consultant",
-  "company": "Converge Technology Solutions",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Product & Enablement",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-12T20:18:03Z",
-  "url": "https://himalayas.app/companies/converge-technology-solutions/jobs/senior-claude-ai-enablement-and-architecture-consultant?utm_source=api",
-  "summary": "Practice/Department: Enterprise Technology & Operations Position Title: Senior Claude AI Enablement & Architecture Consultant Position Location: Remote - India Reports to: Managing…",
   "skills": []
  },
  {
@@ -4378,24 +4363,6 @@
   ]
  },
  {
-  "id": "834bf6442850",
-  "title": "Senior Data Scientist (R14369)",
-  "company": "Oportun",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-22T01:12:23Z",
-  "url": "https://himalayas.app/companies/oportun/jobs/senior-data-scientist-r14369?utm_source=api",
-  "summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
-  "skills": []
- },
- {
   "id": "8dbfbf3abd47",
   "title": "Solution Architect - Slack exp mandatory",
   "company": "Salesforce",
@@ -4408,7 +4375,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-21T21:59:54Z",
+  "posted": "2026-11-22T05:57:25Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -4426,9 +4393,27 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-21T21:59:54Z",
+  "posted": "2026-11-22T05:57:25Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108",
   "summary": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "834bf6442850",
+  "title": "Senior Data Scientist (R14369)",
+  "company": "Oportun",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-11-22T01:12:23Z",
+  "url": "https://himalayas.app/companies/oportun/jobs/senior-data-scientist-r14369?utm_source=api",
+  "summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach.",
   "skills": []
  },
  {
@@ -4632,26 +4617,6 @@
   "url": "https://himalayas.app/companies/blend360/jobs/data-engineer-2509824281?utm_source=api",
   "summary": "We are implementing a Media Mix Optimization (MMO) platform designed to analyze and optimize marketing investments across multiple channels.",
   "skills": []
- },
- {
-  "id": "f54aebe54ece",
-  "title": "Product Manager – AI Security",
-  "company": "Pragmatike",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T18:03:22Z",
-  "url": "https://himalayas.app/companies/pragmatike/jobs/product-manager-ai-security?utm_source=api",
-  "summary": "Location: India, Remote-First Employment: Full-Time Start Date: November 2026 or February 2027 Experience: 5+ years Language: Fluent English required Industry: Cybersecurity / Enterprise…",
-  "skills": [
-   "LLM / Agents"
-  ]
  },
  {
   "id": "a0f702e0a09c",
@@ -4894,28 +4859,6 @@
   "skills": [
    "Python",
    "dbt / Snowflake"
-  ]
- },
- {
-  "id": "8198169549d8",
-  "title": "Data Engineer",
-  "company": "OneForma",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "Data Engineering & Analytics",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T16:52:08Z",
-  "url": "https://himalayas.app/companies/oneforma/jobs/data-engineer?utm_source=api",
-  "summary": "About Centific At Centific, people are at the center of our culture.",
-  "skills": [
-   "Python",
-   "Spark / Databricks",
-   "AWS / GCP / Azure"
   ]
  },
  {
