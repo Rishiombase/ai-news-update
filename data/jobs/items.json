@@ -1,5 +1,23 @@
 [
  {
+  "id": "937196f67ab2",
+  "title": "MTS/SMTS/LMTS/ Software Engineer",
+  "company": "Salesforce",
+  "location": "India · Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Hyderabad",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-29T07:21:29Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/MTS-SMTS-LMTS--Software-Engineer_JR345413",
+  "summary": "MTS/SMTS/LMTS/ Software Engineer at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "f32cc9f7ff21",
   "title": "Director, Technical Consulting (Data & AI)",
   "company": "Salesforce",
@@ -12,9 +30,50 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-28T22:38:48Z",
+  "posted": "2026-12-29T07:21:29Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
   "summary": "Director, Technical Consulting (Data & AI) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "2a40ac3338cf",
+  "title": "Senior Data Engineer",
+  "company": "WOO X",
+  "location": "APAC",
+  "region": "remote",
+  "is_remote": true,
+  "work_mode": "Remote · APAC (India Eligible)",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Jobicy",
+  "posted": "2026-12-29T03:17:51Z",
+  "url": "https://jobicy.com/jobs/172968-senior-data-engineer",
+  "summary": "About WOO X WOO X is a global centralised crypto trading platform offering spot and perpetual futures trading.",
+  "skills": [
+   "Python",
+   "Spark / Databricks",
+   "Kafka",
+   "SQL"
+  ]
+ },
+ {
+  "id": "7253d2092c39",
+  "title": "Launch Lead, India: AI oral exams or AI job interviews (monthly pay + bonuses)",
+  "company": "NOUS AI, Inc.",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-28T22:55:54Z",
+  "url": "https://himalayas.app/companies/nous-ai-inc/jobs/launch-lead-india-ai-oral-exams-or-ai-job-interviews-monthly-pay-bonuses?utm_source=api",
+  "summary": "Bring AI oral exams to universities, or AI job interviews to companies, in India.",
   "skills": []
  },
  {
@@ -34,6 +93,26 @@
   "url": "https://himalayas.app/companies/treasure-ai/jobs/senior-machine-learning-engineer?utm_source=api",
   "summary": "Treasure AI: At Treasure AI, we’re on a mission to radically simplify how companies use data to create connected customer experiences.",
   "skills": []
+ },
+ {
+  "id": "bb9215eab699",
+  "title": "Conversational AI Engineering Manager",
+  "company": "Full Potential Solutions",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-28T19:33:19Z",
+  "url": "https://himalayas.app/companies/full-potential-solutions/jobs/conversational-ai-engineering-manager?utm_source=api",
+  "summary": "About Us Full Potential Solutions (FPS) is a performance-based, analytically driven omnichannel solutions organization with operations in Waltham, MA, Chennai, India, Bogota, Colombia, and…",
+  "skills": [
+   "LLM / Agents"
+  ]
  },
  {
   "id": "50b92edee280",
@@ -248,6 +327,24 @@
   "skills": []
  },
  {
+  "id": "68f4e844355a",
+  "title": "Principal Data Engineer",
+  "company": "NextGen Healthcare",
+  "location": "India",
+  "region": "india",
+  "is_remote": true,
+  "work_mode": "India · Remote",
+  "field": "Data Engineering & Analytics",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": false,
+  "source": "Himalayas",
+  "posted": "2026-12-25T21:31:52Z",
+  "url": "https://himalayas.app/companies/nextgen-healthcare/jobs/principal-data-engineer?utm_source=api",
+  "summary": "Job Description: The Principal Data Engineer defines the long-term technical vision and enterprise architecture for data platforms supporting analytics, AI/ML, and regulated healthcare…",
+  "skills": []
+ },
+ {
   "id": "26debe02109d",
   "title": "Sales Compensation Associate Analyst +AI",
   "company": "Salesforce",
@@ -260,7 +357,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-24T22:38:48Z",
+  "posted": "2026-12-25T07:21:29Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
   "summary": "Sales Compensation Associate Analyst +AI at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
@@ -513,6 +610,24 @@
   ]
  },
  {
+  "id": "e31d1e2f7975",
+  "title": "AI/ML Technical Architect/Senior Technical Architect",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-23T07:21:29Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "014e0213e6c6",
   "title": "Sr. Solutions Architect",
   "company": "Databricks",
@@ -689,24 +804,6 @@
   "posted": "2026-12-23T02:22:55Z",
   "url": "https://himalayas.app/companies/wikimedia-foundation/jobs/data-scientist-ii-community-growth?utm_source=api",
   "summary": "Duration: Contract: 6-month contract, with potential for extension or conversion Summary The Community Growth team at the Wikimedia Foundation works to improve knowledge equity by…",
-  "skills": []
- },
- {
-  "id": "e31d1e2f7975",
-  "title": "AI/ML Technical Architect/Senior Technical Architect",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-22T22:38:48Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
  },
  {
@@ -1068,20 +1165,20 @@
   ]
  },
  {
-  "id": "b423e3996072",
+  "id": "1b66368eefe7",
   "title": "Specialist Solutions Architect - AI/ML",
   "company": "Databricks",
-  "location": "Bengaluru, India",
+  "location": "Mumbai, India",
   "region": "india",
   "is_remote": false,
-  "work_mode": "India · Bengaluru, India",
+  "work_mode": "India · Mumbai, India",
   "field": "AI Architecture & Solutions",
   "salary": "",
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-21T08:56:11Z",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
   "summary": "FEQ327R299. As an AI/ML Specialist Solutions Architect (SSA), you will be the trusted technical ML & AI expert to both Databricks customers and the Field Engineering organization.",
   "skills": [
    "LLM / Agents",
@@ -1233,6 +1330,24 @@
   "skills": []
  },
  {
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-19T07:21:29Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "a062c8267e3d",
   "title": "Manager, Curriculum (AI)",
   "company": "KodeKloud",
@@ -1248,24 +1363,6 @@
   "posted": "2026-12-19T06:31:31Z",
   "url": "https://himalayas.app/companies/kodekloud/jobs/manager-curriculum-ai?utm_source=api",
   "summary": "About us: KodeKloud is a fast-growing EdTech SaaS company dedicated to transforming the way businesses upskill their teams in DevOps, Cloud Computing, and IT by offering hands-on, practical…",
-  "skills": []
- },
- {
-  "id": "2148c05c04cb",
-  "title": "Product Management Director, AI SRE and Event Intelligence",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-18T22:38:48Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
   "skills": []
  },
  {
@@ -1869,24 +1966,6 @@
   "posted": "2026-12-13T03:19:01Z",
   "url": "https://himalayas.app/companies/saaf-finance/jobs/senior-data-engineer-4609520236?utm_source=api",
   "summary": "About This Role Saaf AI is building the future of mortgage lending by combining cutting-edge AI with robust data infrastructure.",
-  "skills": []
- },
- {
-  "id": "a6ad5f492e15",
-  "title": "Senior Claude AI Enablement and Architecture Consultant",
-  "company": "Converge Technology Solutions",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Product & Enablement",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-12-12T20:18:03Z",
-  "url": "https://himalayas.app/companies/converge-technology-solutions/jobs/senior-claude-ai-enablement-and-architecture-consultant?utm_source=api",
-  "summary": "Practice/Department: Enterprise Technology & Operations Position Title: Senior Claude AI Enablement & Architecture Consultant Position Location: Remote - India Reports to: Managing…",
   "skills": []
  },
  {
@@ -4303,7 +4382,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-23T22:38:48Z",
+  "posted": "2026-11-24T07:21:29Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
   "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
   "skills": []
@@ -4321,7 +4400,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-11-23T22:38:48Z",
+  "posted": "2026-11-24T07:21:29Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108",
   "summary": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
   "skills": []
@@ -4588,26 +4667,6 @@
   "skills": []
  },
  {
-  "id": "f54aebe54ece",
-  "title": "Product Manager – AI Security",
-  "company": "Pragmatike",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "AI Security, Evals & Governance",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-19T18:03:22Z",
-  "url": "https://himalayas.app/companies/pragmatike/jobs/product-manager-ai-security?utm_source=api",
-  "summary": "Location: India, Remote-First Employment: Full-Time Start Date: November 2026 or February 2027 Experience: 5+ years Language: Fluent English required Industry: Cybersecurity / Enterprise…",
-  "skills": [
-   "LLM / Agents"
-  ]
- },
- {
   "id": "d60dddb77f37",
   "title": "AI Engineer - Voice & Agentic Systems",
   "company": "Weya AI",
@@ -4832,28 +4891,6 @@
   "summary": "Senior AI FDE We are seeking an experienced and highly technical Senior AI FDE to join our customer-facing consulting team.",
   "skills": [
    "LLM / Agents"
-  ]
- },
- {
-  "id": "b9155437e855",
-  "title": "Lead AI Engineer",
-  "company": "Bridge-it",
-  "location": "India",
-  "region": "india",
-  "is_remote": true,
-  "work_mode": "India · Remote",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": false,
-  "source": "Himalayas",
-  "posted": "2026-11-18T17:19:46Z",
-  "url": "https://himalayas.app/companies/bridge-it/jobs/lead-ai-engineer?utm_source=api",
-  "summary": "Lead AI Engineer — Bridge-it AI Team Location: Remote Experience: 4–8 years in industry Team: AI Platform (Copilot) About Bridge-it Bridge-it is an early-stage EdTech company building a…",
-  "skills": [
-   "LLM / Agents",
-   "RAG",
-   "Evals / Safety"
   ]
  },
  {
