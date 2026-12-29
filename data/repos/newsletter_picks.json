@@ -443,7 +443,7 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-29T17:23:07Z",
+  "as_of": "2026-12-29T23:45:24Z",
   "gems": [
    {
     "created": "2026-11-24T02:39:01Z",
@@ -533,7 +533,7 @@
     "permissive": true,
     "pushed": "2026-12-29T17:08:03Z",
     "quickstart": "npx @mirabase/migrate mem0 memories.json",
-    "reason": "Small but healthy: updated today, release v0.12.0, about 2,738 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.12.0, about 2,706 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-26T09:00:58Z",
      "tag": "v0.12.0"
@@ -555,7 +555,7 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 639,
+    "week": 631,
     "why": null
    },
    {
@@ -573,7 +573,7 @@
     "permissive": true,
     "pushed": "2026-12-29T16:04:34Z",
     "quickstart": "npx skills add chen9965/shift",
-    "reason": "Small but healthy: updated today, release v0.4.0, about 1,470 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.4.0, about 1,456 new stars a month, MIT license",
     "release": {
      "date": "2026-12-22T18:34:18Z",
      "tag": "v0.4.0"
@@ -593,7 +593,7 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 343,
+    "week": 339,
     "why": null
    }
   ],
@@ -649,7 +649,7 @@
     "permissive": true,
     "pushed": "2026-12-29T09:22:53Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh",
-    "reason": "26 days old with 41,763 stars, +5,784 this week",
+    "reason": "27 days old with 41,763 stars, +5,784 this week",
     "release": {
      "date": "2026-12-28T17:24:14Z",
      "tag": "v0.6.0"
@@ -687,7 +687,7 @@
     "permissive": true,
     "pushed": "2026-12-29T17:21:50Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
-    "reason": "3 days old with 4,768 stars, +4,768 this week",
+    "reason": "4 days old with 4,768 stars, +4,768 this week",
     "release": {
      "date": "2026-12-28T05:07:27Z",
      "tag": "v0.1.12"
@@ -723,7 +723,7 @@
     "permissive": true,
     "pushed": "2026-12-29T15:09:05Z",
     "quickstart": null,
-    "reason": "14 days old with 9,673 stars, +2,296 this week",
+    "reason": "15 days old with 9,673 stars, +2,296 this week",
     "release": {
      "date": "2026-12-29T08:49:06Z",
      "tag": "v0.9.20"
@@ -895,7 +895,7 @@
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-29T17:23:07Z",
+  "as_of": "2026-12-29T23:45:24Z",
   "gems": [
    {
     "created": "2026-11-24T02:39:01Z",
@@ -985,7 +985,7 @@
     "permissive": true,
     "pushed": "2026-12-29T17:08:03Z",
     "quickstart": "npx @mirabase/migrate mem0 memories.json",
-    "reason": "Small but healthy: updated today, release v0.12.0, about 2,738 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.12.0, about 2,706 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-26T09:00:58Z",
      "tag": "v0.12.0"
@@ -1007,7 +1007,7 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 639,
+    "week": 631,
     "why": null
    },
    {
@@ -1025,7 +1025,7 @@
     "permissive": true,
     "pushed": "2026-12-29T16:04:34Z",
     "quickstart": "npx skills add chen9965/shift",
-    "reason": "Small but healthy: updated today, release v0.4.0, about 1,470 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.4.0, about 1,456 new stars a month, MIT license",
     "release": {
      "date": "2026-12-22T18:34:18Z",
      "tag": "v0.4.0"
@@ -1045,7 +1045,7 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 343,
+    "week": 339,
     "why": null
    }
   ],
@@ -1101,7 +1101,7 @@
     "permissive": true,
     "pushed": "2026-12-29T09:22:53Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh",
-    "reason": "26 days old with 41,763 stars, +5,784 this week",
+    "reason": "27 days old with 41,763 stars, +5,784 this week",
     "release": {
      "date": "2026-12-28T17:24:14Z",
      "tag": "v0.6.0"
@@ -1139,7 +1139,7 @@
     "permissive": true,
     "pushed": "2026-12-29T17:21:50Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
-    "reason": "3 days old with 4,768 stars, +4,768 this week",
+    "reason": "4 days old with 4,768 stars, +4,768 this week",
     "release": {
      "date": "2026-12-28T05:07:27Z",
      "tag": "v0.1.12"
@@ -1175,7 +1175,7 @@
     "permissive": true,
     "pushed": "2026-12-29T15:09:05Z",
     "quickstart": null,
-    "reason": "14 days old with 9,673 stars, +2,296 this week",
+    "reason": "15 days old with 9,673 stars, +2,296 this week",
     "release": {
      "date": "2026-12-29T08:49:06Z",
      "tag": "v0.9.20"
