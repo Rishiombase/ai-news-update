@@ -443,11 +443,11 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-30T23:44:20Z",
+  "as_of": "2026-12-31T06:44:26Z",
   "gems": [
    {
     "created": "2025-03-30T18:33:30Z",
-    "day": 78,
+    "day": 0,
     "desc": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
     "est": false,
     "forks": 182,
@@ -460,7 +460,7 @@
     "permissive": true,
     "pushed": "2026-12-30T19:11:15Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v6.4.3, about 1,053 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v6.4.3, about 980 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-30T08:18:11Z",
      "tag": "v6.4.3"
@@ -479,50 +479,14 @@
      "Agents",
      "Local & inference"
     ],
-    "week": 245,
-    "why": null
-   },
-   {
-    "created": "2026-11-24T02:39:01Z",
-    "day": -71,
-    "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-    "est": false,
-    "forks": 187,
-    "full": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "home": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
-    "id": "brainintelli/biosignal-guided-llm-reinforcement-learning",
-    "lang": "Python",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-24T15:35:35Z",
-    "quickstart": null,
-    "reason": "Small but healthy: updated 6 days ago, release research-artifacts-v1, about 1,496 new stars a month, MIT license",
-    "release": {
-     "date": "2026-11-24T05:37:42Z",
-     "tag": "research-artifacts-v1"
-    },
-    "stars": 1768,
-    "topics": [
-     "electrophysiology",
-     "godot",
-     "language-models",
-     "microelectrode-arrays",
-     "organoid"
-    ],
-    "unverified": false,
-    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "uses": [
-     "Agents"
-    ],
-    "week": 348,
+    "week": 228,
     "why": null
    },
    {
     "created": "2026-12-07T09:34:39Z",
-    "day": 99,
+    "day": 0,
     "desc": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
-    "est": true,
+    "est": false,
     "forks": 151,
     "full": "mirabase/mirabase",
     "home": "https://mirabase.io",
@@ -533,7 +497,7 @@
     "permissive": true,
     "pushed": "2026-12-30T17:59:03Z",
     "quickstart": "npx @mirabase/migrate mem0 memories.json",
-    "reason": "Small but healthy: updated today, release v0.12.0, about 2,717 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.12.0, about 1,870 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-26T09:00:58Z",
      "tag": "v0.12.0"
@@ -555,52 +519,87 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 634,
+    "week": 435,
     "why": null
    },
    {
-    "created": "2026-11-26T23:46:06Z",
-    "day": 131,
-    "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+    "created": "2026-11-19T16:28:22Z",
+    "day": 0,
+    "desc": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
     "est": false,
-    "forks": 240,
-    "full": "sherwinvishesh/clara",
-    "home": "https://sherwinvishesh.github.io/clara/",
-    "id": "sherwinvishesh/clara",
+    "forks": 499,
+    "full": "infinitary-labs/infinitary-apps",
+    "home": "https://getinfinitary.com",
+    "id": "infinitary-labs/infinitary-apps",
     "lang": "TypeScript",
-    "license": "Apache-2.0",
-    "owner_type": "User",
+    "license": "MIT",
+    "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-25T18:45:53Z",
-    "quickstart": "npx clara-ipm demo",
-    "reason": "Small but healthy: updated 5 days ago, release v1.1.0, about 3,156 new stars a month, Apache-2.0 license",
+    "pushed": "2026-12-30T20:19:53Z",
+    "quickstart": "brew install --cask infinitary-labs/tap/infinitary",
+    "reason": "Small but healthy: updated today, release v0.8.23, about 1,165 new stars a month, MIT license",
     "release": {
-     "date": "2026-12-13T06:38:07Z",
-     "tag": "v1.1.0"
+     "date": "2026-12-28T20:36:59Z",
+     "tag": "v0.8.23"
     },
-    "stars": 1812,
+    "stars": 2147,
     "topics": [
-     "agile",
+     "agent-orchestration",
      "ai-agents",
-     "coding-agents",
-     "developer-tools",
-     "git-worktree"
+     "desktop-app",
+     "multi-agent"
     ],
     "unverified": false,
-    "url": "https://github.com/sherwinvishesh/clara",
+    "url": "https://github.com/infinitary-labs/infinitary-apps",
     "uses": [
      "Agents",
-     "MCP",
      "Coding tools"
     ],
-    "week": 734,
+    "week": 271,
+    "why": null
+   },
+   {
+    "created": "2026-11-17T02:25:25Z",
+    "day": 0,
+    "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+    "est": false,
+    "forks": 194,
+    "full": "openartifactsai/open-artifacts",
+    "home": "https://open-artifacts.ai",
+    "id": "openartifactsai/open-artifacts",
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "owner_type": "Organization",
+    "permissive": true,
+    "pushed": "2026-12-30T20:04:08Z",
+    "quickstart": "npx skills add openartifactsai/open-artifacts-skills -g",
+    "reason": "Small but healthy: updated today, release v0.41.0, about 1,152 new stars a month, Apache-2.0 license",
+    "release": {
+     "date": "2026-12-30T02:15:29Z",
+     "tag": "v0.41.0"
+    },
+    "stars": 2354,
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "artifacts",
+     "coding-agent",
+     "design-tools"
+    ],
+    "unverified": false,
+    "url": "https://github.com/openartifactsai/open-artifacts",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 268,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-12-15T00:03:35Z",
-    "day": 786,
+    "day": 0,
     "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "est": false,
     "forks": 7786,
@@ -613,7 +612,7 @@
     "permissive": true,
     "pushed": "2026-12-30T17:25:09Z",
     "quickstart": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
-    "reason": "15 days old with 47,657 stars, +6,215 this week",
+    "reason": "16 days old with 47,657 stars, +5,097 this week",
     "release": {
      "date": "2026-12-30T17:36:02Z",
      "tag": "v0.6.0"
@@ -631,12 +630,12 @@
      "MCP",
      "Multimodal"
     ],
-    "week": 6215,
+    "week": 5097,
     "why": null
    },
    {
     "created": "2026-12-02T18:09:07Z",
-    "day": 675,
+    "day": 0,
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "est": false,
     "forks": 3255,
@@ -649,7 +648,7 @@
     "permissive": true,
     "pushed": "2026-12-29T09:22:53Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh",
-    "reason": "28 days old with 42,438 stars, +5,697 this week",
+    "reason": "28 days old with 42,438 stars, +4,979 this week",
     "release": {
      "date": "2026-12-28T17:24:14Z",
      "tag": "v0.6.0"
@@ -669,12 +668,12 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 5697,
+    "week": 4979,
     "why": null
    },
    {
     "created": "2026-12-25T22:36:33Z",
-    "day": 685,
+    "day": 0,
     "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "est": false,
     "forks": 425,
@@ -687,7 +686,7 @@
     "permissive": true,
     "pushed": "2026-12-30T18:24:28Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
-    "reason": "5 days old with 5,453 stars, +5,453 this week",
+    "reason": "5 days old with 5,453 stars, +4,049 this week",
     "release": {
      "date": "2026-12-30T12:23:24Z",
      "tag": "v0.1.13"
@@ -705,12 +704,12 @@
     "uses": [
      "MCP"
     ],
-    "week": 5453,
+    "week": 4049,
     "why": null
    },
    {
     "created": "2026-12-14T22:23:08Z",
-    "day": 258,
+    "day": 0,
     "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "est": false,
     "forks": 1498,
@@ -723,7 +722,7 @@
     "permissive": true,
     "pushed": "2026-12-30T20:02:43Z",
     "quickstart": null,
-    "reason": "16 days old with 9,931 stars, +2,131 this week",
+    "reason": "16 days old with 9,931 stars, +1,836 this week",
     "release": {
      "date": "2026-12-30T19:45:35Z",
      "tag": "v0.9.22"
@@ -742,14 +741,14 @@
      "Local & inference",
      "Multimodal"
     ],
-    "week": 2131,
+    "week": 1836,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 3094,
+    "day": 0,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
     "forks": 14742,
@@ -762,7 +761,7 @@
     "permissive": true,
     "pushed": "2026-12-30T20:20:21Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+18,177 stars this week, +3,094 today",
+    "reason": "+15,237 stars this week",
     "release": {
      "date": "2026-12-30T14:57:26Z",
      "tag": "v1.4.328"
@@ -781,47 +780,12 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 18177,
-    "why": null
-   },
-   {
-    "created": "2026-10-08T21:14:39Z",
-    "day": 1790,
-    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "est": false,
-    "forks": 21432,
-    "full": "BaaRai/ARTEX",
-    "home": null,
-    "id": "baarai/artex",
-    "lang": "Go",
-    "license": "AGPL-3.0",
-    "owner_type": "User",
-    "permissive": false,
-    "pushed": "2026-12-30T19:40:50Z",
-    "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "+8,934 stars this week, +1,790 today",
-    "release": {
-     "date": "2026-12-30T19:47:18Z",
-     "tag": "v0.7.3"
-    },
-    "stars": 59568,
-    "topics": [
-     "rea",
-     "ai-agents",
-     "autonomous-agents",
-     "bug-bounty"
-    ],
-    "unverified": false,
-    "url": "https://github.com/BaaRai/ARTEX",
-    "uses": [
-     "Agents"
-    ],
-    "week": 8934,
+    "week": 15237,
     "why": null
    },
    {
     "created": "2025-06-06T12:55:02Z",
-    "day": 2032,
+    "day": 0,
     "desc": "Autonomous Hacking Agent for Red Team",
     "est": false,
     "forks": 5597,
@@ -834,7 +798,7 @@
     "permissive": true,
     "pushed": "2026-12-30T19:58:27Z",
     "quickstart": "pip install decepticon",
-    "reason": "+8,796 stars this week, +2,032 today",
+    "reason": "+8,334 stars this week",
     "release": {
      "date": "2026-10-28T05:56:43Z",
      "tag": "v2.2.2"
@@ -851,52 +815,89 @@
     "uses": [
      "Agents"
     ],
-    "week": 8796,
+    "week": 8334,
     "why": null
    },
    {
-    "created": "2026-02-08T23:46:22Z",
-    "day": 1573,
-    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "created": "2026-10-08T21:14:39Z",
+    "day": 0,
+    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 19239,
-    "full": "pingdotgg/t3code",
-    "home": "https://t3.codes",
-    "id": "pingdotgg/t3code",
-    "lang": "TypeScript",
-    "license": "MIT",
-    "owner_type": "Organization",
-    "permissive": true,
-    "pushed": "2026-12-30T20:20:14Z",
-    "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
-    "reason": "+8,588 stars this week, +1,573 today",
+    "forks": 21432,
+    "full": "BaaRai/ARTEX",
+    "home": null,
+    "id": "baarai/artex",
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "owner_type": "User",
+    "permissive": false,
+    "pushed": "2026-12-30T19:40:50Z",
+    "quickstart": "docker pull ghcr.io/baarai/artex:latest",
+    "reason": "+8,077 stars this week",
     "release": {
-     "date": "2026-12-26T00:39:33Z",
-     "tag": "v0.1.18"
+     "date": "2026-12-30T19:47:18Z",
+     "tag": "v0.7.3"
     },
-    "stars": 118263,
+    "stars": 59568,
     "topics": [
-     "agent-orchestration",
-     "agents",
-     "code"
+     "rea",
+     "ai-agents",
+     "autonomous-agents",
+     "bug-bounty"
     ],
     "unverified": false,
-    "url": "https://github.com/pingdotgg/t3code",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "uses": [
+     "Agents"
+    ],
+    "week": 8077,
+    "why": null
+   },
+   {
+    "created": "2026-02-24T02:10:24Z",
+    "day": 0,
+    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "est": false,
+    "forks": 11761,
+    "full": "Panniantong/Agent-Reach",
+    "home": "https://agent-reach.ai",
+    "id": "panniantong/agent-reach",
+    "lang": "Python",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-28T09:25:09Z",
+    "quickstart": null,
+    "reason": "+7,780 stars this week",
+    "release": {
+     "date": "2026-12-22T08:48:39Z",
+     "tag": "v1.6.3"
+    },
+    "stars": 131183,
+    "topics": [
+     "agent-infrastructure",
+     "ai-agent",
+     "ai-search",
+     "automation",
+     "bilibili"
+    ],
+    "unverified": false,
+    "url": "https://github.com/Panniantong/Agent-Reach",
     "uses": [
      "Agents",
      "Coding tools"
     ],
-    "week": 8588,
+    "week": 7780,
     "why": null
    }
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-30T23:44:20Z",
+  "as_of": "2026-12-31T06:44:26Z",
   "gems": [
    {
     "created": "2025-03-30T18:33:30Z",
-    "day": 78,
+    "day": 0,
     "desc": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
     "est": false,
     "forks": 182,
@@ -909,7 +910,7 @@
     "permissive": true,
     "pushed": "2026-12-30T19:11:15Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v6.4.3, about 1,053 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v6.4.3, about 980 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-30T08:18:11Z",
      "tag": "v6.4.3"
@@ -928,50 +929,14 @@
      "Agents",
      "Local & inference"
     ],
-    "week": 245,
-    "why": null
-   },
-   {
-    "created": "2026-11-24T02:39:01Z",
-    "day": -71,
-    "desc": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-    "est": false,
-    "forks": 187,
-    "full": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "home": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
-    "id": "brainintelli/biosignal-guided-llm-reinforcement-learning",
-    "lang": "Python",
-    "license": "MIT",
-    "owner_type": "User",
-    "permissive": true,
-    "pushed": "2026-12-24T15:35:35Z",
-    "quickstart": null,
-    "reason": "Small but healthy: updated 6 days ago, release research-artifacts-v1, about 1,496 new stars a month, MIT license",
-    "release": {
-     "date": "2026-11-24T05:37:42Z",
-     "tag": "research-artifacts-v1"
-    },
-    "stars": 1768,
-    "topics": [
-     "electrophysiology",
-     "godot",
-     "language-models",
-     "microelectrode-arrays",
-     "organoid"
-    ],
-    "unverified": false,
-    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "uses": [
-     "Agents"
-    ],
-    "week": 348,
+    "week": 228,
     "why": null
    },
    {
     "created": "2026-12-07T09:34:39Z",
-    "day": 99,
+    "day": 0,
     "desc": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
-    "est": true,
+    "est": false,
     "forks": 151,
     "full": "mirabase/mirabase",
     "home": "https://mirabase.io",
@@ -982,7 +947,7 @@
     "permissive": true,
     "pushed": "2026-12-30T17:59:03Z",
     "quickstart": "npx @mirabase/migrate mem0 memories.json",
-    "reason": "Small but healthy: updated today, release v0.12.0, about 2,717 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.12.0, about 1,870 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-26T09:00:58Z",
      "tag": "v0.12.0"
@@ -1004,52 +969,87 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 634,
+    "week": 435,
     "why": null
    },
    {
-    "created": "2026-11-26T23:46:06Z",
-    "day": 131,
-    "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+    "created": "2026-11-19T16:28:22Z",
+    "day": 0,
+    "desc": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
     "est": false,
-    "forks": 240,
-    "full": "sherwinvishesh/clara",
-    "home": "https://sherwinvishesh.github.io/clara/",
-    "id": "sherwinvishesh/clara",
+    "forks": 499,
+    "full": "infinitary-labs/infinitary-apps",
+    "home": "https://getinfinitary.com",
+    "id": "infinitary-labs/infinitary-apps",
     "lang": "TypeScript",
-    "license": "Apache-2.0",
-    "owner_type": "User",
+    "license": "MIT",
+    "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-25T18:45:53Z",
-    "quickstart": "npx clara-ipm demo",
-    "reason": "Small but healthy: updated 5 days ago, release v1.1.0, about 3,156 new stars a month, Apache-2.0 license",
+    "pushed": "2026-12-30T20:19:53Z",
+    "quickstart": "brew install --cask infinitary-labs/tap/infinitary",
+    "reason": "Small but healthy: updated today, release v0.8.23, about 1,165 new stars a month, MIT license",
     "release": {
-     "date": "2026-12-13T06:38:07Z",
-     "tag": "v1.1.0"
+     "date": "2026-12-28T20:36:59Z",
+     "tag": "v0.8.23"
     },
-    "stars": 1812,
+    "stars": 2147,
     "topics": [
-     "agile",
+     "agent-orchestration",
      "ai-agents",
-     "coding-agents",
-     "developer-tools",
-     "git-worktree"
+     "desktop-app",
+     "multi-agent"
     ],
     "unverified": false,
-    "url": "https://github.com/sherwinvishesh/clara",
+    "url": "https://github.com/infinitary-labs/infinitary-apps",
     "uses": [
      "Agents",
-     "MCP",
      "Coding tools"
     ],
-    "week": 734,
+    "week": 271,
+    "why": null
+   },
+   {
+    "created": "2026-11-17T02:25:25Z",
+    "day": 0,
+    "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+    "est": false,
+    "forks": 194,
+    "full": "openartifactsai/open-artifacts",
+    "home": "https://open-artifacts.ai",
+    "id": "openartifactsai/open-artifacts",
+    "lang": "TypeScript",
+    "license": "Apache-2.0",
+    "owner_type": "Organization",
+    "permissive": true,
+    "pushed": "2026-12-30T20:04:08Z",
+    "quickstart": "npx skills add openartifactsai/open-artifacts-skills -g",
+    "reason": "Small but healthy: updated today, release v0.41.0, about 1,152 new stars a month, Apache-2.0 license",
+    "release": {
+     "date": "2026-12-30T02:15:29Z",
+     "tag": "v0.41.0"
+    },
+    "stars": 2354,
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "artifacts",
+     "coding-agent",
+     "design-tools"
+    ],
+    "unverified": false,
+    "url": "https://github.com/openartifactsai/open-artifacts",
+    "uses": [
+     "Agents",
+     "Coding tools"
+    ],
+    "week": 268,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-12-15T00:03:35Z",
-    "day": 786,
+    "day": 0,
     "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "est": false,
     "forks": 7786,
@@ -1062,7 +1062,7 @@
     "permissive": true,
     "pushed": "2026-12-30T17:25:09Z",
     "quickstart": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
-    "reason": "15 days old with 47,657 stars, +6,215 this week",
+    "reason": "16 days old with 47,657 stars, +5,097 this week",
     "release": {
      "date": "2026-12-30T17:36:02Z",
      "tag": "v0.6.0"
@@ -1080,12 +1080,12 @@
      "MCP",
      "Multimodal"
     ],
-    "week": 6215,
+    "week": 5097,
     "why": null
    },
    {
     "created": "2026-12-02T18:09:07Z",
-    "day": 675,
+    "day": 0,
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "est": false,
     "forks": 3255,
@@ -1098,7 +1098,7 @@
     "permissive": true,
     "pushed": "2026-12-29T09:22:53Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh",
-    "reason": "28 days old with 42,438 stars, +5,697 this week",
+    "reason": "28 days old with 42,438 stars, +4,979 this week",
     "release": {
      "date": "2026-12-28T17:24:14Z",
      "tag": "v0.6.0"
@@ -1118,12 +1118,12 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 5697,
+    "week": 4979,
     "why": null
    },
    {
     "created": "2026-12-25T22:36:33Z",
-    "day": 685,
+    "day": 0,
     "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "est": false,
     "forks": 425,
@@ -1136,7 +1136,7 @@
     "permissive": true,
     "pushed": "2026-12-30T18:24:28Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
-    "reason": "5 days old with 5,453 stars, +5,453 this week",
+    "reason": "5 days old with 5,453 stars, +4,049 this week",
     "release": {
      "date": "2026-12-30T12:23:24Z",
      "tag": "v0.1.13"
@@ -1154,12 +1154,12 @@
     "uses": [
      "MCP"
     ],
-    "week": 5453,
+    "week": 4049,
     "why": null
    },
    {
     "created": "2026-12-14T22:23:08Z",
-    "day": 258,
+    "day": 0,
     "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "est": false,
     "forks": 1498,
@@ -1172,7 +1172,7 @@
     "permissive": true,
     "pushed": "2026-12-30T20:02:43Z",
     "quickstart": null,
-    "reason": "16 days old with 9,931 stars, +2,131 this week",
+    "reason": "16 days old with 9,931 stars, +1,836 this week",
     "release": {
      "date": "2026-12-30T19:45:35Z",
      "tag": "v0.9.22"
@@ -1191,14 +1191,14 @@
      "Local & inference",
      "Multimodal"
     ],
-    "week": 2131,
+    "week": 1836,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 3094,
+    "day": 0,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
     "forks": 14742,
@@ -1211,7 +1211,7 @@
     "permissive": true,
     "pushed": "2026-12-30T20:20:21Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+18,177 stars this week, +3,094 today",
+    "reason": "+15,237 stars this week",
     "release": {
      "date": "2026-12-30T14:57:26Z",
      "tag": "v1.4.328"
@@ -1230,47 +1230,12 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 18177,
-    "why": null
-   },
-   {
-    "created": "2026-10-08T21:14:39Z",
-    "day": 1790,
-    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-    "est": false,
-    "forks": 21432,
-    "full": "BaaRai/ARTEX",
-    "home": null,
-    "id": "baarai/artex",
-    "lang": "Go",
-    "license": "AGPL-3.0",
-    "owner_type": "User",
-    "permissive": false,
-    "pushed": "2026-12-30T19:40:50Z",
-    "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "+8,934 stars this week, +1,790 today",
-    "release": {
-     "date": "2026-12-30T19:47:18Z",
-     "tag": "v0.7.3"
-    },
-    "stars": 59568,
-    "topics": [
-     "rea",
-     "ai-agents",
-     "autonomous-agents",
-     "bug-bounty"
-    ],
-    "unverified": false,
-    "url": "https://github.com/BaaRai/ARTEX",
-    "uses": [
-     "Agents"
-    ],
-    "week": 8934,
+    "week": 15237,
     "why": null
    },
    {
     "created": "2025-06-06T12:55:02Z",
-    "day": 2032,
+    "day": 0,
     "desc": "Autonomous Hacking Agent for Red Team",
     "est": false,
     "forks": 5597,
@@ -1283,7 +1248,7 @@
     "permissive": true,
     "pushed": "2026-12-30T19:58:27Z",
     "quickstart": "pip install decepticon",
-    "reason": "+8,796 stars this week, +2,032 today",
+    "reason": "+8,334 stars this week",
     "release": {
      "date": "2026-10-28T05:56:43Z",
      "tag": "v2.2.2"
@@ -1300,42 +1265,79 @@
     "uses": [
      "Agents"
     ],
-    "week": 8796,
+    "week": 8334,
     "why": null
    },
    {
-    "created": "2026-02-08T23:46:22Z",
-    "day": 1573,
-    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "created": "2026-10-08T21:14:39Z",
+    "day": 0,
+    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 19239,
-    "full": "pingdotgg/t3code",
-    "home": "https://t3.codes",
-    "id": "pingdotgg/t3code",
-    "lang": "TypeScript",
-    "license": "MIT",
-    "owner_type": "Organization",
-    "permissive": true,
-    "pushed": "2026-12-30T20:20:14Z",
-    "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
-    "reason": "+8,588 stars this week, +1,573 today",
+    "forks": 21432,
+    "full": "BaaRai/ARTEX",
+    "home": null,
+    "id": "baarai/artex",
+    "lang": "Go",
+    "license": "AGPL-3.0",
+    "owner_type": "User",
+    "permissive": false,
+    "pushed": "2026-12-30T19:40:50Z",
+    "quickstart": "docker pull ghcr.io/baarai/artex:latest",
+    "reason": "+8,077 stars this week",
     "release": {
-     "date": "2026-12-26T00:39:33Z",
-     "tag": "v0.1.18"
+     "date": "2026-12-30T19:47:18Z",
+     "tag": "v0.7.3"
     },
-    "stars": 118263,
+    "stars": 59568,
     "topics": [
-     "agent-orchestration",
-     "agents",
-     "code"
+     "rea",
+     "ai-agents",
+     "autonomous-agents",
+     "bug-bounty"
     ],
     "unverified": false,
-    "url": "https://github.com/pingdotgg/t3code",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "uses": [
+     "Agents"
+    ],
+    "week": 8077,
+    "why": null
+   },
+   {
+    "created": "2026-02-24T02:10:24Z",
+    "day": 0,
+    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "est": false,
+    "forks": 11761,
+    "full": "Panniantong/Agent-Reach",
+    "home": "https://agent-reach.ai",
+    "id": "panniantong/agent-reach",
+    "lang": "Python",
+    "license": "MIT",
+    "owner_type": "User",
+    "permissive": true,
+    "pushed": "2026-12-28T09:25:09Z",
+    "quickstart": null,
+    "reason": "+7,780 stars this week",
+    "release": {
+     "date": "2026-12-22T08:48:39Z",
+     "tag": "v1.6.3"
+    },
+    "stars": 131183,
+    "topics": [
+     "agent-infrastructure",
+     "ai-agent",
+     "ai-search",
+     "automation",
+     "bilibili"
+    ],
+    "unverified": false,
+    "url": "https://github.com/Panniantong/Agent-Reach",
     "uses": [
      "Agents",
      "Coding tools"
     ],
-    "week": 8588,
+    "week": 7780,
     "why": null
    }
   ]
