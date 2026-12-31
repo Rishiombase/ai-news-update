@@ -443,11 +443,48 @@
   ]
  },
  "2026-12": {
-  "as_of": "2026-12-31T06:44:26Z",
+  "as_of": "2026-12-31T17:19:28Z",
   "gems": [
    {
-    "created": "2025-03-30T18:33:30Z",
+    "created": "2026-11-21T17:15:13Z",
     "day": 0,
+    "desc": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
+    "est": false,
+    "forks": 325,
+    "full": "blotato/contentskills",
+    "home": "https://www.blotato.com",
+    "id": "blotato/contentskills",
+    "lang": "JavaScript",
+    "license": "MIT",
+    "owner_type": "Organization",
+    "permissive": true,
+    "pushed": "2026-12-30T00:42:50Z",
+    "quickstart": null,
+    "reason": "Small but healthy: updated yesterday, release v1.0.0, about 1,060 new stars a month, MIT license",
+    "release": {
+     "date": "2026-11-23T01:16:10Z",
+     "tag": "v1.0.0"
+    },
+    "stars": 1414,
+    "topics": [
+     "agent-skills",
+     "ai-video-editing",
+     "claude-skills",
+     "video-editor"
+    ],
+    "unverified": false,
+    "url": "https://github.com/blotato/contentskills",
+    "uses": [
+     "Agents",
+     "Coding tools",
+     "Multimodal"
+    ],
+    "week": null,
+    "why": null
+   },
+   {
+    "created": "2025-03-30T18:33:30Z",
+    "day": 7,
     "desc": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
     "est": false,
     "forks": 182,
@@ -458,14 +495,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T19:11:15Z",
+    "pushed": "2026-12-31T17:23:09Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v6.4.3, about 980 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v6.5.0, about 1,010 new stars a month, Apache-2.0 license",
     "release": {
-     "date": "2026-12-30T08:18:11Z",
-     "tag": "v6.4.3"
+     "date": "2026-12-31T16:47:59Z",
+     "tag": "v6.5.0"
     },
-    "stars": 1789,
+    "stars": 1796,
     "topics": [
      "chat",
      "php",
@@ -479,15 +516,15 @@
      "Agents",
      "Local & inference"
     ],
-    "week": 228,
+    "week": 235,
     "why": null
    },
    {
     "created": "2026-12-07T09:34:39Z",
-    "day": 0,
+    "day": 57,
     "desc": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
     "est": false,
-    "forks": 151,
+    "forks": 152,
     "full": "mirabase/mirabase",
     "home": "https://mirabase.io",
     "id": "mirabase/mirabase",
@@ -495,14 +532,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T17:59:03Z",
+    "pushed": "2026-12-31T16:45:22Z",
     "quickstart": "npx @mirabase/migrate mem0 memories.json",
-    "reason": "Small but healthy: updated today, release v0.12.0, about 1,870 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.12.0, about 2,115 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-26T09:00:58Z",
      "tag": "v0.12.0"
     },
-    "stars": 2137,
+    "stars": 2194,
     "topics": [
      "agent-memory",
      "ai-agents",
@@ -519,15 +556,15 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 435,
+    "week": 492,
     "why": null
    },
    {
     "created": "2026-11-19T16:28:22Z",
-    "day": 0,
+    "day": 45,
     "desc": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
     "est": false,
-    "forks": 499,
+    "forks": 514,
     "full": "infinitary-labs/infinitary-apps",
     "home": "https://getinfinitary.com",
     "id": "infinitary-labs/infinitary-apps",
@@ -535,14 +572,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T20:19:53Z",
+    "pushed": "2026-12-31T17:25:07Z",
     "quickstart": "brew install --cask infinitary-labs/tap/infinitary",
-    "reason": "Small but healthy: updated today, release v0.8.23, about 1,165 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.8.24, about 1,358 new stars a month, MIT license",
     "release": {
-     "date": "2026-12-28T20:36:59Z",
-     "tag": "v0.8.23"
+     "date": "2026-12-31T00:58:32Z",
+     "tag": "v0.8.24"
     },
-    "stars": 2147,
+    "stars": 2192,
     "topics": [
      "agent-orchestration",
      "ai-agents",
@@ -555,54 +592,17 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 271,
-    "why": null
-   },
-   {
-    "created": "2026-11-17T02:25:25Z",
-    "day": 0,
-    "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-    "est": false,
-    "forks": 194,
-    "full": "openartifactsai/open-artifacts",
-    "home": "https://open-artifacts.ai",
-    "id": "openartifactsai/open-artifacts",
-    "lang": "TypeScript",
-    "license": "Apache-2.0",
-    "owner_type": "Organization",
-    "permissive": true,
-    "pushed": "2026-12-30T20:04:08Z",
-    "quickstart": "npx skills add openartifactsai/open-artifacts-skills -g",
-    "reason": "Small but healthy: updated today, release v0.41.0, about 1,152 new stars a month, Apache-2.0 license",
-    "release": {
-     "date": "2026-12-30T02:15:29Z",
-     "tag": "v0.41.0"
-    },
-    "stars": 2354,
-    "topics": [
-     "agent-skills",
-     "ai-agents",
-     "artifacts",
-     "coding-agent",
-     "design-tools"
-    ],
-    "unverified": false,
-    "url": "https://github.com/openartifactsai/open-artifacts",
-    "uses": [
-     "Agents",
-     "Coding tools"
-    ],
-    "week": 268,
+    "week": 316,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-12-15T00:03:35Z",
-    "day": 0,
+    "day": 527,
     "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "est": false,
-    "forks": 7786,
+    "forks": 7850,
     "full": "walidboulanouar/freefall",
     "home": "freefall.run",
     "id": "walidboulanouar/freefall",
@@ -612,12 +612,12 @@
     "permissive": true,
     "pushed": "2026-12-30T17:25:09Z",
     "quickstart": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
-    "reason": "16 days old with 47,657 stars, +5,097 this week",
+    "reason": "16 days old with 48,184 stars, +5,624 this week",
     "release": {
      "date": "2026-12-30T17:36:02Z",
      "tag": "v0.6.0"
     },
-    "stars": 47657,
+    "stars": 48184,
     "topics": [
      "ai-agent",
      "computer-use",
@@ -630,15 +630,15 @@
      "MCP",
      "Multimodal"
     ],
-    "week": 5097,
+    "week": 5624,
     "why": null
    },
    {
     "created": "2026-12-02T18:09:07Z",
-    "day": 0,
+    "day": 571,
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "est": false,
-    "forks": 3255,
+    "forks": 3303,
     "full": "wrong-nebula/sculta",
     "home": null,
     "id": "wrong-nebula/sculta",
@@ -648,12 +648,12 @@
     "permissive": true,
     "pushed": "2026-12-29T09:22:53Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh",
-    "reason": "28 days old with 42,438 stars, +4,979 this week",
+    "reason": "28 days old with 43,009 stars, +5,550 this week",
     "release": {
      "date": "2026-12-28T17:24:14Z",
      "tag": "v0.6.0"
     },
-    "stars": 42438,
+    "stars": 43009,
     "topics": [
      "3d",
      "3mf",
@@ -668,15 +668,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 4979,
+    "week": 5550,
     "why": null
    },
    {
     "created": "2026-12-25T22:36:33Z",
-    "day": 0,
+    "day": 357,
     "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "est": false,
-    "forks": 425,
+    "forks": 461,
     "full": "context-dot-dev/blood-browser",
     "home": "https://bloodbrowser.context.dev",
     "id": "context-dot-dev/blood-browser",
@@ -684,14 +684,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T18:24:28Z",
+    "pushed": "2026-12-31T17:08:02Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
-    "reason": "5 days old with 5,453 stars, +4,049 this week",
+    "reason": "5 days old with 5,810 stars, +4,406 this week",
     "release": {
-     "date": "2026-12-30T12:23:24Z",
-     "tag": "v0.1.13"
+     "date": "2026-12-31T03:14:28Z",
+     "tag": "v0.1.14"
     },
-    "stars": 5453,
+    "stars": 5810,
     "topics": [
      "automation",
      "blood",
@@ -704,54 +704,51 @@
     "uses": [
      "MCP"
     ],
-    "week": 4049,
+    "week": 4406,
     "why": null
    },
    {
-    "created": "2026-12-14T22:23:08Z",
-    "day": 0,
-    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "created": "2026-12-30T17:21:59Z",
+    "day": 2213,
+    "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
     "est": false,
-    "forks": 1498,
-    "full": "saadkamal/opensky",
-    "home": "https://saadkamal.github.io/opensky/",
-    "id": "saadkamal/opensky",
-    "lang": "JavaScript",
+    "forks": 220,
+    "full": "DeadInternetStudios/wet-pixels",
+    "home": null,
+    "id": "deadinternetstudios/wet-pixels",
+    "lang": "Python",
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-30T20:02:43Z",
+    "pushed": "2026-12-30T17:56:17Z",
     "quickstart": null,
-    "reason": "16 days old with 9,931 stars, +1,836 this week",
-    "release": {
-     "date": "2026-12-30T19:45:35Z",
-     "tag": "v0.9.22"
-    },
-    "stars": 9931,
+    "reason": "1 days old with 3,543 stars, +3,543 this week",
+    "release": null,
+    "stars": 3543,
     "topics": [
-     "desktop-automation",
-     "electron",
-     "hyprland",
-     "ollama",
-     "omarchy"
+     "2d-graphics",
+     "agent-skills",
+     "ai-agents",
+     "aseprite",
+     "dynamic-lighting"
     ],
     "unverified": false,
-    "url": "https://github.com/saadkamal/opensky",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
     "uses": [
-     "Local & inference",
-     "Multimodal"
+     "Agents",
+     "Coding tools"
     ],
-    "week": 1836,
+    "week": 3543,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 0,
+    "day": 2334,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
-    "forks": 14742,
+    "forks": 14913,
     "full": "stablyai/orca",
     "home": "https://orca.dev",
     "id": "stablyai/orca",
@@ -759,14 +756,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T20:20:21Z",
+    "pushed": "2026-12-31T17:23:59Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+15,237 stars this week",
+    "reason": "+17,571 stars this week, +2,334 today",
     "release": {
-     "date": "2026-12-30T14:57:26Z",
-     "tag": "v1.4.328"
+     "date": "2026-12-31T10:22:42Z",
+     "tag": "v1.4.329"
     },
-    "stars": 225683,
+    "stars": 228017,
     "topics": [
      "ghostty",
      "terminal",
@@ -780,15 +777,15 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 15237,
+    "week": 17571,
     "why": null
    },
    {
     "created": "2025-06-06T12:55:02Z",
-    "day": 0,
+    "day": 1083,
     "desc": "Autonomous Hacking Agent for Red Team",
     "est": false,
-    "forks": 5597,
+    "forks": 5800,
     "full": "BitterSecurity/Decepticon",
     "home": "https://decepticon.red",
     "id": "bittersecurity/decepticon",
@@ -796,14 +793,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T19:58:27Z",
-    "quickstart": "pip install decepticon",
-    "reason": "+8,334 stars this week",
+    "pushed": "2026-12-31T17:23:55Z",
+    "quickstart": "curl -fsSL https://decepticon.red/install | bash",
+    "reason": "+9,417 stars this week, +1,083 today",
     "release": {
      "date": "2026-10-28T05:56:43Z",
      "tag": "v2.2.2"
     },
-    "stars": 31871,
+    "stars": 32954,
     "topics": [
      "agent",
      "cybersecurity",
@@ -815,15 +812,15 @@
     "uses": [
      "Agents"
     ],
-    "week": 8334,
+    "week": 9417,
     "why": null
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 0,
+    "day": 1175,
     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 21432,
+    "forks": 21917,
     "full": "BaaRai/ARTEX",
     "home": null,
     "id": "baarai/artex",
@@ -831,14 +828,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-30T19:40:50Z",
+    "pushed": "2026-12-31T17:23:41Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "+8,077 stars this week",
+    "reason": "+9,252 stars this week, +1,175 today",
     "release": {
      "date": "2026-12-30T19:47:18Z",
      "tag": "v0.7.3"
     },
-    "stars": 59568,
+    "stars": 60743,
     "topics": [
      "rea",
      "ai-agents",
@@ -850,54 +847,89 @@
     "uses": [
      "Agents"
     ],
-    "week": 8077,
+    "week": 9252,
     "why": null
    },
    {
-    "created": "2026-02-24T02:10:24Z",
-    "day": 0,
-    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "created": "2026-02-08T23:46:22Z",
+    "day": 1010,
+    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
     "est": false,
-    "forks": 11761,
-    "full": "Panniantong/Agent-Reach",
-    "home": "https://agent-reach.ai",
-    "id": "panniantong/agent-reach",
-    "lang": "Python",
+    "forks": 19392,
+    "full": "pingdotgg/t3code",
+    "home": "https://t3.codes",
+    "id": "pingdotgg/t3code",
+    "lang": "TypeScript",
     "license": "MIT",
-    "owner_type": "User",
+    "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-28T09:25:09Z",
-    "quickstart": null,
-    "reason": "+7,780 stars this week",
+    "pushed": "2026-12-31T17:23:31Z",
+    "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
+    "reason": "+8,538 stars this week, +1,010 today",
     "release": {
-     "date": "2026-12-22T08:48:39Z",
-     "tag": "v1.6.3"
+     "date": "2026-12-26T00:39:33Z",
+     "tag": "v0.1.18"
     },
-    "stars": 131183,
+    "stars": 119273,
     "topics": [
-     "agent-infrastructure",
-     "ai-agent",
-     "ai-search",
-     "automation",
-     "bilibili"
+     "agent-orchestration",
+     "agents",
+     "code"
     ],
     "unverified": false,
-    "url": "https://github.com/Panniantong/Agent-Reach",
+    "url": "https://github.com/pingdotgg/t3code",
     "uses": [
      "Agents",
      "Coding tools"
     ],
-    "week": 7780,
+    "week": 8538,
     "why": null
    }
   ]
  },
  "2026-Q4": {
-  "as_of": "2026-12-31T06:44:26Z",
+  "as_of": "2026-12-31T17:19:28Z",
   "gems": [
    {
-    "created": "2025-03-30T18:33:30Z",
+    "created": "2026-11-21T17:15:13Z",
     "day": 0,
+    "desc": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
+    "est": false,
+    "forks": 325,
+    "full": "blotato/contentskills",
+    "home": "https://www.blotato.com",
+    "id": "blotato/contentskills",
+    "lang": "JavaScript",
+    "license": "MIT",
+    "owner_type": "Organization",
+    "permissive": true,
+    "pushed": "2026-12-30T00:42:50Z",
+    "quickstart": null,
+    "reason": "Small but healthy: updated yesterday, release v1.0.0, about 1,060 new stars a month, MIT license",
+    "release": {
+     "date": "2026-11-23T01:16:10Z",
+     "tag": "v1.0.0"
+    },
+    "stars": 1414,
+    "topics": [
+     "agent-skills",
+     "ai-video-editing",
+     "claude-skills",
+     "video-editor"
+    ],
+    "unverified": false,
+    "url": "https://github.com/blotato/contentskills",
+    "uses": [
+     "Agents",
+     "Coding tools",
+     "Multimodal"
+    ],
+    "week": null,
+    "why": null
+   },
+   {
+    "created": "2025-03-30T18:33:30Z",
+    "day": 7,
     "desc": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side.",
     "est": false,
     "forks": 182,
@@ -908,14 +940,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T19:11:15Z",
+    "pushed": "2026-12-31T17:23:09Z",
     "quickstart": null,
-    "reason": "Small but healthy: updated today, release v6.4.3, about 980 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v6.5.0, about 1,010 new stars a month, Apache-2.0 license",
     "release": {
-     "date": "2026-12-30T08:18:11Z",
-     "tag": "v6.4.3"
+     "date": "2026-12-31T16:47:59Z",
+     "tag": "v6.5.0"
     },
-    "stars": 1789,
+    "stars": 1796,
     "topics": [
      "chat",
      "php",
@@ -929,15 +961,15 @@
      "Agents",
      "Local & inference"
     ],
-    "week": 228,
+    "week": 235,
     "why": null
    },
    {
     "created": "2026-12-07T09:34:39Z",
-    "day": 0,
+    "day": 57,
     "desc": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
     "est": false,
-    "forks": 151,
+    "forks": 152,
     "full": "mirabase/mirabase",
     "home": "https://mirabase.io",
     "id": "mirabase/mirabase",
@@ -945,14 +977,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T17:59:03Z",
+    "pushed": "2026-12-31T16:45:22Z",
     "quickstart": "npx @mirabase/migrate mem0 memories.json",
-    "reason": "Small but healthy: updated today, release v0.12.0, about 1,870 new stars a month, Apache-2.0 license",
+    "reason": "Small but healthy: updated today, release v0.12.0, about 2,115 new stars a month, Apache-2.0 license",
     "release": {
      "date": "2026-12-26T09:00:58Z",
      "tag": "v0.12.0"
     },
-    "stars": 2137,
+    "stars": 2194,
     "topics": [
      "agent-memory",
      "ai-agents",
@@ -969,15 +1001,15 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 435,
+    "week": 492,
     "why": null
    },
    {
     "created": "2026-11-19T16:28:22Z",
-    "day": 0,
+    "day": 45,
     "desc": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
     "est": false,
-    "forks": 499,
+    "forks": 514,
     "full": "infinitary-labs/infinitary-apps",
     "home": "https://getinfinitary.com",
     "id": "infinitary-labs/infinitary-apps",
@@ -985,14 +1017,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T20:19:53Z",
+    "pushed": "2026-12-31T17:25:07Z",
     "quickstart": "brew install --cask infinitary-labs/tap/infinitary",
-    "reason": "Small but healthy: updated today, release v0.8.23, about 1,165 new stars a month, MIT license",
+    "reason": "Small but healthy: updated today, release v0.8.24, about 1,358 new stars a month, MIT license",
     "release": {
-     "date": "2026-12-28T20:36:59Z",
-     "tag": "v0.8.23"
+     "date": "2026-12-31T00:58:32Z",
+     "tag": "v0.8.24"
     },
-    "stars": 2147,
+    "stars": 2192,
     "topics": [
      "agent-orchestration",
      "ai-agents",
@@ -1005,54 +1037,17 @@
      "Agents",
      "Coding tools"
     ],
-    "week": 271,
-    "why": null
-   },
-   {
-    "created": "2026-11-17T02:25:25Z",
-    "day": 0,
-    "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-    "est": false,
-    "forks": 194,
-    "full": "openartifactsai/open-artifacts",
-    "home": "https://open-artifacts.ai",
-    "id": "openartifactsai/open-artifacts",
-    "lang": "TypeScript",
-    "license": "Apache-2.0",
-    "owner_type": "Organization",
-    "permissive": true,
-    "pushed": "2026-12-30T20:04:08Z",
-    "quickstart": "npx skills add openartifactsai/open-artifacts-skills -g",
-    "reason": "Small but healthy: updated today, release v0.41.0, about 1,152 new stars a month, Apache-2.0 license",
-    "release": {
-     "date": "2026-12-30T02:15:29Z",
-     "tag": "v0.41.0"
-    },
-    "stars": 2354,
-    "topics": [
-     "agent-skills",
-     "ai-agents",
-     "artifacts",
-     "coding-agent",
-     "design-tools"
-    ],
-    "unverified": false,
-    "url": "https://github.com/openartifactsai/open-artifacts",
-    "uses": [
-     "Agents",
-     "Coding tools"
-    ],
-    "week": 268,
+    "week": 316,
     "why": null
    }
   ],
   "new": [
    {
     "created": "2026-12-15T00:03:35Z",
-    "day": 0,
+    "day": 527,
     "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "est": false,
-    "forks": 7786,
+    "forks": 7850,
     "full": "walidboulanouar/freefall",
     "home": "freefall.run",
     "id": "walidboulanouar/freefall",
@@ -1062,12 +1057,12 @@
     "permissive": true,
     "pushed": "2026-12-30T17:25:09Z",
     "quickstart": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh",
-    "reason": "16 days old with 47,657 stars, +5,097 this week",
+    "reason": "16 days old with 48,184 stars, +5,624 this week",
     "release": {
      "date": "2026-12-30T17:36:02Z",
      "tag": "v0.6.0"
     },
-    "stars": 47657,
+    "stars": 48184,
     "topics": [
      "ai-agent",
      "computer-use",
@@ -1080,15 +1075,15 @@
      "MCP",
      "Multimodal"
     ],
-    "week": 5097,
+    "week": 5624,
     "why": null
    },
    {
     "created": "2026-12-02T18:09:07Z",
-    "day": 0,
+    "day": 571,
     "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "est": false,
-    "forks": 3255,
+    "forks": 3303,
     "full": "wrong-nebula/sculta",
     "home": null,
     "id": "wrong-nebula/sculta",
@@ -1098,12 +1093,12 @@
     "permissive": true,
     "pushed": "2026-12-29T09:22:53Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/wrong-nebula/sculta/main/scripts/install.sh | sh",
-    "reason": "28 days old with 42,438 stars, +4,979 this week",
+    "reason": "28 days old with 43,009 stars, +5,550 this week",
     "release": {
      "date": "2026-12-28T17:24:14Z",
      "tag": "v0.6.0"
     },
-    "stars": 42438,
+    "stars": 43009,
     "topics": [
      "3d",
      "3mf",
@@ -1118,15 +1113,15 @@
      "MCP",
      "Coding tools"
     ],
-    "week": 4979,
+    "week": 5550,
     "why": null
    },
    {
     "created": "2026-12-25T22:36:33Z",
-    "day": 0,
+    "day": 357,
     "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "est": false,
-    "forks": 425,
+    "forks": 461,
     "full": "context-dot-dev/blood-browser",
     "home": "https://bloodbrowser.context.dev",
     "id": "context-dot-dev/blood-browser",
@@ -1134,14 +1129,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T18:24:28Z",
+    "pushed": "2026-12-31T17:08:02Z",
     "quickstart": "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh",
-    "reason": "5 days old with 5,453 stars, +4,049 this week",
+    "reason": "5 days old with 5,810 stars, +4,406 this week",
     "release": {
-     "date": "2026-12-30T12:23:24Z",
-     "tag": "v0.1.13"
+     "date": "2026-12-31T03:14:28Z",
+     "tag": "v0.1.14"
     },
-    "stars": 5453,
+    "stars": 5810,
     "topics": [
      "automation",
      "blood",
@@ -1154,54 +1149,51 @@
     "uses": [
      "MCP"
     ],
-    "week": 4049,
+    "week": 4406,
     "why": null
    },
    {
-    "created": "2026-12-14T22:23:08Z",
-    "day": 0,
-    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "created": "2026-12-30T17:21:59Z",
+    "day": 2213,
+    "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
     "est": false,
-    "forks": 1498,
-    "full": "saadkamal/opensky",
-    "home": "https://saadkamal.github.io/opensky/",
-    "id": "saadkamal/opensky",
-    "lang": "JavaScript",
+    "forks": 220,
+    "full": "DeadInternetStudios/wet-pixels",
+    "home": null,
+    "id": "deadinternetstudios/wet-pixels",
+    "lang": "Python",
     "license": "MIT",
     "owner_type": "User",
     "permissive": true,
-    "pushed": "2026-12-30T20:02:43Z",
+    "pushed": "2026-12-30T17:56:17Z",
     "quickstart": null,
-    "reason": "16 days old with 9,931 stars, +1,836 this week",
-    "release": {
-     "date": "2026-12-30T19:45:35Z",
-     "tag": "v0.9.22"
-    },
-    "stars": 9931,
+    "reason": "1 days old with 3,543 stars, +3,543 this week",
+    "release": null,
+    "stars": 3543,
     "topics": [
-     "desktop-automation",
-     "electron",
-     "hyprland",
-     "ollama",
-     "omarchy"
+     "2d-graphics",
+     "agent-skills",
+     "ai-agents",
+     "aseprite",
+     "dynamic-lighting"
     ],
     "unverified": false,
-    "url": "https://github.com/saadkamal/opensky",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
     "uses": [
-     "Local & inference",
-     "Multimodal"
+     "Agents",
+     "Coding tools"
     ],
-    "week": 1836,
+    "week": 3543,
     "why": null
    }
   ],
   "trending": [
    {
     "created": "2026-03-17T03:28:57Z",
-    "day": 0,
+    "day": 2334,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "est": false,
-    "forks": 14742,
+    "forks": 14913,
     "full": "stablyai/orca",
     "home": "https://orca.dev",
     "id": "stablyai/orca",
@@ -1209,14 +1201,14 @@
     "license": "MIT",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T20:20:21Z",
+    "pushed": "2026-12-31T17:23:59Z",
     "quickstart": "brew install --cask stablyai/orca/orca",
-    "reason": "+15,237 stars this week",
+    "reason": "+17,571 stars this week, +2,334 today",
     "release": {
-     "date": "2026-12-30T14:57:26Z",
-     "tag": "v1.4.328"
+     "date": "2026-12-31T10:22:42Z",
+     "tag": "v1.4.329"
     },
-    "stars": 225683,
+    "stars": 228017,
     "topics": [
      "ghostty",
      "terminal",
@@ -1230,15 +1222,15 @@
      "Local & inference",
      "Coding tools"
     ],
-    "week": 15237,
+    "week": 17571,
     "why": null
    },
    {
     "created": "2025-06-06T12:55:02Z",
-    "day": 0,
+    "day": 1083,
     "desc": "Autonomous Hacking Agent for Red Team",
     "est": false,
-    "forks": 5597,
+    "forks": 5800,
     "full": "BitterSecurity/Decepticon",
     "home": "https://decepticon.red",
     "id": "bittersecurity/decepticon",
@@ -1246,14 +1238,14 @@
     "license": "Apache-2.0",
     "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-30T19:58:27Z",
-    "quickstart": "pip install decepticon",
-    "reason": "+8,334 stars this week",
+    "pushed": "2026-12-31T17:23:55Z",
+    "quickstart": "curl -fsSL https://decepticon.red/install | bash",
+    "reason": "+9,417 stars this week, +1,083 today",
     "release": {
      "date": "2026-10-28T05:56:43Z",
      "tag": "v2.2.2"
     },
-    "stars": 31871,
+    "stars": 32954,
     "topics": [
      "agent",
      "cybersecurity",
@@ -1265,15 +1257,15 @@
     "uses": [
      "Agents"
     ],
-    "week": 8334,
+    "week": 9417,
     "why": null
    },
    {
     "created": "2026-10-08T21:14:39Z",
-    "day": 0,
+    "day": 1175,
     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
     "est": false,
-    "forks": 21432,
+    "forks": 21917,
     "full": "BaaRai/ARTEX",
     "home": null,
     "id": "baarai/artex",
@@ -1281,14 +1273,14 @@
     "license": "AGPL-3.0",
     "owner_type": "User",
     "permissive": false,
-    "pushed": "2026-12-30T19:40:50Z",
+    "pushed": "2026-12-31T17:23:41Z",
     "quickstart": "docker pull ghcr.io/baarai/artex:latest",
-    "reason": "+8,077 stars this week",
+    "reason": "+9,252 stars this week, +1,175 today",
     "release": {
      "date": "2026-12-30T19:47:18Z",
      "tag": "v0.7.3"
     },
-    "stars": 59568,
+    "stars": 60743,
     "topics": [
      "rea",
      "ai-agents",
@@ -1300,44 +1292,42 @@
     "uses": [
      "Agents"
     ],
-    "week": 8077,
+    "week": 9252,
     "why": null
    },
    {
-    "created": "2026-02-24T02:10:24Z",
-    "day": 0,
-    "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "created": "2026-02-08T23:46:22Z",
+    "day": 1010,
+    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
     "est": false,
-    "forks": 11761,
-    "full": "Panniantong/Agent-Reach",
-    "home": "https://agent-reach.ai",
-    "id": "panniantong/agent-reach",
-    "lang": "Python",
+    "forks": 19392,
+    "full": "pingdotgg/t3code",
+    "home": "https://t3.codes",
+    "id": "pingdotgg/t3code",
+    "lang": "TypeScript",
     "license": "MIT",
-    "owner_type": "User",
+    "owner_type": "Organization",
     "permissive": true,
-    "pushed": "2026-12-28T09:25:09Z",
-    "quickstart": null,
-    "reason": "+7,780 stars this week",
+    "pushed": "2026-12-31T17:23:31Z",
+    "quickstart": "curl -fsSL https://t3.codes/install.sh | sh",
+    "reason": "+8,538 stars this week, +1,010 today",
     "release": {
-     "date": "2026-12-22T08:48:39Z",
-     "tag": "v1.6.3"
+     "date": "2026-12-26T00:39:33Z",
+     "tag": "v0.1.18"
     },
-    "stars": 131183,
+    "stars": 119273,
     "topics": [
-     "agent-infrastructure",
-     "ai-agent",
-     "ai-search",
-     "automation",
-     "bilibili"
+     "agent-orchestration",
+     "agents",
+     "code"
     ],
     "unverified": false,
-    "url": "https://github.com/Panniantong/Agent-Reach",
+    "url": "https://github.com/pingdotgg/t3code",
     "uses": [
      "Agents",
      "Coding tools"
     ],
-    "week": 7780,
+    "week": 8538,
     "why": null
    }
   ]
