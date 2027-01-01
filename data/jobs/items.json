@@ -435,7 +435,7 @@
   "salary_usd": 0,
   "high_comp": true,
   "source": "Workday",
-  "posted": "2026-12-30T17:34:49Z",
+  "posted": "2026-12-30T23:49:54Z",
   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
   "summary": "LMTS - Lead AI/ML Engineer (LLM Post-Training) at Salesforce (India · Bangalore). Live role on Salesforce Careers.",
   "skills": [
@@ -823,6 +823,24 @@
   "skills": []
  },
  {
+  "id": "26debe02109d",
+  "title": "Sales Compensation Associate Analyst +AI",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "Agentic & Applied AI",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-24T23:49:54Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
+  "summary": "Sales Compensation Associate Analyst +AI at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "609c22a18600",
   "title": "Data Scientist - Time series and forecasting",
   "company": "Lingaro",
@@ -947,24 +965,6 @@
   "skills": [
    "LLM / Agents"
   ]
- },
- {
-  "id": "26debe02109d",
-  "title": "Sales Compensation Associate Analyst +AI",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "Agentic & Applied AI",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-24T17:34:49Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
-  "summary": "Sales Compensation Associate Analyst +AI at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "893742dfc682",
@@ -1250,6 +1250,24 @@
   "skills": []
  },
  {
+  "id": "e31d1e2f7975",
+  "title": "AI/ML Technical Architect/Senior Technical Architect",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-22T23:49:54Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
+  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "ff8240f6c059",
   "title": "AI Cybersecurity Analyst",
   "company": "Cyber Managed Services Inc. (CyberMSI)",
@@ -1268,24 +1286,6 @@
   "skills": [
    "LLM / Agents"
   ]
- },
- {
-  "id": "e31d1e2f7975",
-  "title": "AI/ML Technical Architect/Senior Technical Architect",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-22T17:34:49Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
-  "summary": "AI/ML Technical Architect/Senior Technical Architect at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "547293d69c59",
@@ -1345,20 +1345,20 @@
   ]
  },
  {
-  "id": "906e60c04faf",
+  "id": "b11d9c8e6220",
   "title": "Senior Solutions Architect",
   "company": "MongoDB",
-  "location": "Bengaluru",
+  "location": "Mumbai",
   "region": "india",
   "is_remote": false,
-  "work_mode": "India · Bengaluru",
+  "work_mode": "India · Mumbai",
   "field": "AI Architecture & Solutions",
   "salary": "",
   "salary_usd": 0,
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-22T14:28:14Z",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8484559",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8476006",
   "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs…",
   "skills": [
    "Python",
@@ -1366,7 +1366,7 @@
   ]
  },
  {
-  "id": "6355a1d9b748",
+  "id": "a75f51d6753a",
   "title": "Solutions Architect",
   "company": "MongoDB",
   "location": "Gurugram",
@@ -1379,7 +1379,7 @@
   "high_comp": true,
   "source": "Greenhouse",
   "posted": "2026-12-22T14:28:14Z",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8432647",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8443331",
   "summary": "We are looking for passionate technologists to join our Pre-Sales organization to ensure that our growth is grounded and guided by strong technical alignment with our platform and the needs…",
   "skills": [
    "Python",
@@ -1637,6 +1637,24 @@
   "skills": []
  },
  {
+  "id": "2148c05c04cb",
+  "title": "Product Management Director, AI SRE and Event Intelligence",
+  "company": "Salesforce",
+  "location": "India - Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Hyderabad",
+  "field": "MLOps, LLMOps & Infra",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-12-18T23:49:54Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
+  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "d8deb664ffe0",
   "title": "ML Engineer",
   "company": "IDT Corporation",
@@ -1678,24 +1696,6 @@
    "LLM / Agents",
    "MCP"
   ]
- },
- {
-  "id": "2148c05c04cb",
-  "title": "Product Management Director, AI SRE and Event Intelligence",
-  "company": "Salesforce",
-  "location": "India - Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Hyderabad",
-  "field": "MLOps, LLMOps & Infra",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-12-18T17:34:49Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576",
-  "summary": "Product Management Director, AI SRE and Event Intelligence at Salesforce (India - Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "20ec773e422d",
@@ -4266,6 +4266,42 @@
   ]
  },
  {
+  "id": "8dbfbf3abd47",
+  "title": "Solution Architect - Slack exp mandatory",
+  "company": "Salesforce",
+  "location": "India - Bangalore",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India - Bangalore",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-11-27T23:49:54Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
+  "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
+  "id": "668484d53577",
+  "title": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences",
+  "company": "Salesforce",
+  "location": "India · Hyderabad",
+  "region": "india",
+  "is_remote": false,
+  "work_mode": "India · India · Hyderabad",
+  "field": "AI Architecture & Solutions",
+  "salary": "",
+  "salary_usd": 0,
+  "high_comp": true,
+  "source": "Workday",
+  "posted": "2026-11-27T23:49:54Z",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108",
+  "summary": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
+  "skills": []
+ },
+ {
   "id": "1c8db0df85a3",
   "title": "AI Systems Administrator",
   "company": "Berry Virtual | MedVirtual | AI Virtual",
@@ -4284,42 +4320,6 @@
   "skills": [
    "AWS / GCP / Azure"
   ]
- },
- {
-  "id": "8dbfbf3abd47",
-  "title": "Solution Architect - Slack exp mandatory",
-  "company": "Salesforce",
-  "location": "India - Bangalore",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India - Bangalore",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-11-27T17:34:49Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Architect---Slack-exp-mandatory_JR367014",
-  "summary": "Solution Architect - Slack exp mandatory at Salesforce (India - Bangalore). Live role on Salesforce Careers.",
-  "skills": []
- },
- {
-  "id": "668484d53577",
-  "title": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences",
-  "company": "Salesforce",
-  "location": "India · Hyderabad",
-  "region": "india",
-  "is_remote": false,
-  "work_mode": "India · India · Hyderabad",
-  "field": "AI Architecture & Solutions",
-  "salary": "",
-  "salary_usd": 0,
-  "high_comp": true,
-  "source": "Workday",
-  "posted": "2026-11-27T17:34:49Z",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Solution-Architect---Lifesciences_JR354108",
-  "summary": "Salesforce Solution Architect / Senior Solution Architect - Lifesciences at Salesforce (India · Hyderabad). Live role on Salesforce Careers.",
-  "skills": []
  },
  {
   "id": "5f4fcd310e1b",
