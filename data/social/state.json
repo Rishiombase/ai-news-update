@@ -9,26 +9,27 @@
  "status": {
   "hn": {
    "ok": true,
-   "last_success": "2027-01-01T23:49:54Z",
-   "items": 197
+   "last_success": "2027-01-02T06:42:13Z",
+   "items": 198
   },
   "lobsters": {
    "ok": true,
-   "last_success": "2027-01-01T23:49:54Z",
-   "items": 13
+   "last_success": "2027-01-02T06:42:13Z",
+   "items": 12
   },
   "devto": {
    "ok": true,
-   "last_success": "2027-01-01T23:49:54Z",
-   "items": 40
+   "last_success": "2027-01-02T06:42:13Z",
+   "items": 41
   },
   "mastodon": {
    "ok": true,
-   "last_success": "2027-01-01T23:49:54Z",
-   "items": 10
+   "last_success": "2027-01-02T06:42:13Z",
+   "items": 9
   },
   "youtube": {
-   "ok": true,
+   "ok": false,
+   "error": "RetryError: HTTPSConnectionPool(host='www.youtube.com', port=443): Max retries exceeded with url: /feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg (Caused by ResponseError('too many 503 error res",
    "last_success": "2027-01-01T23:49:54Z",
    "items": 13
   }
